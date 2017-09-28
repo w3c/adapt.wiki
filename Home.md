@@ -17,7 +17,7 @@ Welcome to the personalization-semantics wiki!
 
 ## Timelines
 
-Proposed  - mature WD at 
+Proposed  - mature WD at dec 5th (before wcag is at CR)
 
 
 ## Some useful links 
