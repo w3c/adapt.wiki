@@ -3,7 +3,8 @@ Welcome to the personalization-semantics wiki!
 
 
 ## Current work
-[Task list for semantics]
+[[Task list for semantics]]
+
 
 [user needs collections]
 
