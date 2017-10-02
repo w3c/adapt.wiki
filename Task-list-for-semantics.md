@@ -43,5 +43,5 @@ Charles: down to three items and change terms (maybe essential - yes, med, no)
 Ls: topic should be in an appendix
 ### coga-context 
 LS: merge with coga-concept and give two examples
-###Potential parts of a page
+### Potential parts of a page
 coordinate with digital publishing - on charles
