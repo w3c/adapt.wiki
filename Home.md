@@ -7,6 +7,8 @@ Welcome to the personalization-semantics wiki!
 
 [[user needs collections]]
 
+[[Architectural issues]]
+
 
 
 
