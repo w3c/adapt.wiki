@@ -5,6 +5,8 @@ can we have an attribute such as "coga-context" and allow a URI OR a fixed value
 
 should we mark section at risk such as reminders, logs, langwage related stuff Or remove for now Or adress. (LS- change to at rist with ed notes)
 
+Also more notes and implementation information is at the survey  https://www.w3.org/2002/09/wbs/101569/2017-10-12_priorities/results 
+
 ## General review items
 Harmonize with definitions from WCAG 2.1  - the conventional name of conventional form fields, conventional buttons or controls, or conventional links can be programmatically determined. see: https://www.w3.org/TR/WCAG21/#dfn-conventional-form-fields https://www.w3.org/TR/WCAG21/#dfn-conventional-buttons  https://www.w3.org/TR/WCAG21/#dfn-conventional-links
 
