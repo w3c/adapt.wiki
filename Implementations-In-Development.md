@@ -1,7 +1,7 @@
 # Implementations In Development
 Please add implementations of personalizations you are aware of here
-* (add here)
+* implement as a Table, Feature Name, URL, Type?
 
 # Working Implementation
 Please add any implementations that are currently complete here
-* (add here)
+* implement as a Table, Feature Name, URL, Type?
