@@ -13,13 +13,15 @@ Welcome to the personalization-semantics wiki!
 
 
 ## Work and priorities 
-* priority  1. semantics
+* priority  1. semantics (and we need to close the prefix)
 * priority   1.2 . user needs : a,collect and b, allow to standardize in interoprable way  user needs  do they map to  media queries what can we pick from where,
 * priority   2   do we need to look at  architectures beyond what we have
 
 ## Timelines
 
-Proposed  - mature WD at dec 5th (before wcag is at CR)
+* Proposed  - mature WD at dec 5th (before wcag is at CR)
+* Next WD in April
+* CR IN July
 
 
 ## Some useful links 
