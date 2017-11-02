@@ -3,13 +3,13 @@ NOTE: Make sure you spell out the feature names
 # Implementations In Development
 Please add implementations of personalizations you are aware of here
 * implement as a Table, Feature Name, URL, Type?
-* * Slide wiki: https://slidewiki.org/, (Field , destination , Action and hopefully more )action 
-* * ATbar
-* * EasyReader (Possibly all)
-* * diagram 
-* * Athena browser extension (Possibly all)
-* *Atos ??
-* *VodaFone (Possibly all)
+* * Slide wiki: https://slidewiki.org/, (Field , destination , Action and hopefully more )Contact EA
+* * ATbar: Contact EA
+* * EasyReader (feature : Possibly all) Contact: Lisa
+* * diagram - contact Charles :)
+* * Athena browser extension (feature Possibly all) Contact: Lisa
+* *Atos (unknown)  contact: Mark
+* *VodaFone fraimwork Mefacilyta and website at  www.conectadosporlaaccesibilidad.com a (feature : Possibly all) contact: Mari Satur
 
 # Working Implementation
 Please add any implementations that are currently complete here
