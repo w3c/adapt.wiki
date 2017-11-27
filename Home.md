@@ -19,9 +19,9 @@ Welcome to the personalization-semantics wiki!
 
 ## Timelines
 
-* Proposed  - mature WD at dec 5th (before wcag is at CR)
-* Next WD in April
-* CR IN July
+* Proposed  - mature WD at dec 5th (before wcag is at CR). Note we intend to stop any changes that affect to implementations for field , action and destination in December
+* Next WD in Feb
+* CR first module June
 
 
 ## Some useful links 
