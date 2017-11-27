@@ -4,11 +4,12 @@ NOTE: Make sure you spell out the feature names
 Please add implementations of personalizations you are aware of here
 * implement as a Table, Feature Name, URL, Type?
 * * Slide wiki: https://slidewiki.org/, (Field , destination , Action and hopefully more )Contact EA
+* * https://a11y-resources.com/developer/coga-personalisation . note dwnlodeded css can work with stylish or geasemonky
+* * *Atos (unknown)  contact: Mark
 * * ATbar: Contact EA
 * * EasyReader (feature : Possibly all) Contact: Lisa
 * * diagram - contact Charles :)
 * * Athena browser extension (feature Possibly all) Contact: Lisa
-* *Atos (unknown)  contact: Mark
 * *VodaFone fraimwork Mefacilyta and website at  www.conectadosporlaaccesibilidad.com a (feature : Possibly all) contact: Mari Satur
 
 # Working Implementation
