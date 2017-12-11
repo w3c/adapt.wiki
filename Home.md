@@ -23,6 +23,11 @@ Welcome to the personalization-semantics wiki!
 * Next WD in Feb
 * CR first module June
 
+## Key actions
+
+* Sharon:  logs (includes the steps and other related attributes)
+* Becky: help type, including moreinfo ,Extra help ,help type 
+* Thadd:  reminders and messages
 
 ## Some useful links 
 
