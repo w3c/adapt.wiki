@@ -7,7 +7,8 @@ Please add implementations of personalizations you are aware of here
 * * https://a11y-resources.com/developer/coga-personalisation . note dwnlodeded css can work with stylish or geasemonky
 * * *Atos (unknown)  contact: Mark
 * * ATbar: Contact EA
-* * EasyReader (feature : Possibly all) Contact: Lisa
+* * User Fisrst - contact Ahmichi
+* * EasyReader (feature : Possibly all) Contact: Klaus
 * * diagram - contact Charles :)
 * * Athena browser extension (feature Possibly all) Contact: Lisa
 * *VodaFone fraimwork Mefacilyta and website at  www.conectadosporlaaccesibilidad.com a (feature : Possibly all) contact: Mari Satur
