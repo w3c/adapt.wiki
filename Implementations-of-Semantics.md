@@ -1,6 +1,10 @@
 NOTE: Make sure you spell out the feature names
 # Demos
-* Open source demo https://rawgit.com/ayelet-seeman/coga.personalisation/demo/conactUs.html 
+* Open source demo https://rawgit.com/ayelet-seeman/coga.personalisation/demo/conactUs.html . This project consists of 4 parts:
+* * https://github.com/ayelet-seeman/coga.personalisation/tree/JSON-Script" -JSON files for user setting
+* * Proposal for new syntax: (This document) 
+* * An HTML page that uses some of the new syntax
+* * Scripts that a web author can use or include that read the user settings in the JSON files and adapt the page for the user needs: https://github.com/ayelet-seeman/coga.personalisation/tree/Script-Options				
 * Athena ICT (free download) http://accessibility.athena-ict.com/personlization.shtml
 * Atos DEMO page https://a11y-resources.com/developer/adaptable-ui-personalisation
 
