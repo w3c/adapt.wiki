@@ -1,4 +1,8 @@
 NOTE: Make sure you spell out the feature names
+# Demos
+* Open source demo https://rawgit.com/ayelet-seeman/coga.personalisation/demo/conactUs.html 
+* Athena ICT (free download) http://accessibility.athena-ict.com/personlization.shtml
+* Atos DEMO page https://a11y-resources.com/developer/adaptable-ui-personalisation
 
 # Implementations In Development
 Please add implementations of personalizations you are aware of here
