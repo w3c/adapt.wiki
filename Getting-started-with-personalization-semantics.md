@@ -3,14 +3,16 @@
 ## How it works
 
 The solution architecture consists  of 2 parts
-1.** Web developers ** HTML and other documents add supporting syntax that provides the extra information, help and context, The latest working draft of the semantics is at https://w3c.github.io/personalization-semantics/ and the work in progress is at https://w3c.github.io/personalization-semantics/. You can see an example page that is marked up using the semantics at: https://w3c.github.io/personalization-semantics/ or http://accessibility.athena-ict.com/personlization.shtml
+
+
+1. **Web developers** HTML and other documents add supporting syntax that provides the extra information, help and context, The latest working draft of the semantics is at https://w3c.github.io/personalization-semantics/ and the work in progress is at https://w3c.github.io/personalization-semantics/. You can see an example page that is marked up using the semantics at: https://w3c.github.io/personalization-semantics/ or http://accessibility.athena-ict.com/personlization.shtml
 
 For example:  ``<button aui-action="undo" >Revert</button>``
 
-2.**User agents** such as browser extensions and assistive technology  that use the syntax to manipulate the content to meet the user’s need. 
+2. **User agents** such as browser extensions and assistive technology  that use the syntax to manipulate the content to meet the user’s need. 
  * The user agent may also use User preferences for different interface options – either for the individual or as a popular “skin” 
 
- * The web author can also include an open source script tat enables the personization for the user such as https://github.com/ayelet-seeman/coga.personalisation 
+ * The web author can also include an open source script that enables the personization for the user such as https://github.com/ayelet-seeman/coga.personalisation 
 
 Example implementations are available at https://github.com/w3c/personalization-semantics/wiki/Implementations-of-Semantics
 
