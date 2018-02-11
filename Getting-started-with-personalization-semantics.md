@@ -9,7 +9,8 @@ For example:  ``<button aui-action="undo" >Revert</button>``
 
 2.**User agents** such as browser extensions and assistive technology  that use the syntax to manipulate the content to meet the user’s need. 
  * The user agent may also use User preferences for different interface options – either for the individual or as a popular “skin” 
- *The web author can also include an open source script tat enables the personization for the user such as https://github.com/ayelet-seeman/coga.personalisation 
+
+ * The web author can also include an open source script tat enables the personization for the user such as https://github.com/ayelet-seeman/coga.personalisation 
 
 Example implementations are available at https://github.com/w3c/personalization-semantics/wiki/Implementations-of-Semantics
 
