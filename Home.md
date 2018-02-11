@@ -1,4 +1,4 @@
-Welcome to the personalization-semantics wiki!
+Welcome to the personalization-semantics wiki! Feel free to see our [[Getting started with personalization semantics]] page 
 
 
 
