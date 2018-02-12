@@ -21,20 +21,20 @@ Example implementations are available at https://github.com/w3c/personalization-
 Personalization can enable us to really meet the individual user’s needs. 
 Some users need extra support which we can support with minimal effort from the user via personalization. This can include: 
 * Familiar symbols and graphics that the user knows
-* Tool tips ;
+* Tool tips;
 * Language they understand such as literal language or common terms;
 * Less features and options to the optimum number for the individual user;
-* Keyboard short cuts that are familiar to the user.
-* Widgets for help
+* Keyboard short cuts that are familiar to the user;
+* Widgets for help.
 
 Personalization works by having user preferences and a series of open source adaptive widgets that can supply the user with the extra support they need with minimum work for the author. It also enables to keep their original design in tack, whilst enabling a personalized experiences for different users.
 We need personalization because: 
-* Sometimes user needs conflict ;
+* Sometimes user needs conflict;
 * Learning new designs, patterns and widgets can be confusing - we want to allow users use widgets they already know;
-* Extra support can be annoying to people who do not need it ;
+* Extra support can be annoying to people who do not need it;
 * Making content predictable is necessary for accessibility for some people but can often be considered boring design for other users;
 * Ability to change levels of complexity and simplify the content is important as people skills improve or decrease over time or context. 
 
-In another use-case we would like to see interoperable symbol set codes for non-verbal people. Products for people who are non-vocal often use symbols to help users communicate. 
+In another use-case we would like to see interoperable symbol set codes for non-verbal users. Products for people who are non-vocal often use symbols to help users communicate. 
 These symbols are in fact peoples language. Unfortunately, many of these symbols are both subject to copy write and are not interoperable. That means end-users can only use one device, and can-not use apps or AT from a different company. An open set of references for symbol codes for these symbol sets however, could be interoperable. That means the end user could use an open source symbol set or buy the symbols and use them across different devices or applications. Symbols could still be proprietary but they would also be interoperable.
 
