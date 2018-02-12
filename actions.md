@@ -1,6 +1,6 @@
 For module 1
 
-* NEW] ACTION: becky review and add example to A.3
+* [NEW] ACTION: becky review and add example to A.3
 * [NEW] ACTION: lisa to ask avichia to make a more full proposal
 * [NEW] ACTION: lisa to look at A.2 and give an example
 * [NEW] ACTION: lisa, write a getting strated page
