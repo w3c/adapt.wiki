@@ -11,6 +11,7 @@ For module 1
 * [done pending review] ACTION: Lisa to check with EA, Mat and Chochai to review symbols.
 * [New] Michale to check validity of rdfa section
 * [New] Charles to add the new values and features into the document and take it though the cfc processes
+* [New] clean up exmples (also in aria example and in the content module) Unasigned
 
 for a wide review publication
 * sort out implemention section, rdfa errors and feedback from aria
