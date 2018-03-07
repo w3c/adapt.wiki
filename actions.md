@@ -10,6 +10,7 @@ For module 1
 * [done pending review] ACTION: thaddeus and lisa to make an intial proposal to address move and sociol (maybe add inverted commas if the string).
 * [done pending review] ACTION: Lisa to check with EA, Mat and Chochai to review symbols.
 * [New] Michale to check validity of rdfa section
+* [New] Charles to add the new values and features into the document and take it though the cfc processes
 
 For module 2
 
