@@ -1,14 +1,14 @@
 For module 1
 
 * done] ACTION: becky review and add example to A.3
-* [pending] ACTION: lisa to ask avichia to make a more full proposal (now send email etc)
-* [NEW] ACTION: lisa to look at A.2 and give an example
+* [done] ACTION: lisa to ask avichia to make a more full proposal (now send email etc)
+* [done = pending review] ACTION: lisa to look at A.2 and give an example
 * [done] ACTION: lisa, write a getting strated page
 * [done] ACTION: roy to cahnge aria to aui in A.2 WAI-ARIA
 * [peding] ACTION: sharon do editorial review of explianer and module 1
 * [done] ACTION: thaddeus to make a branch for rdfa sectrion
-* [NEW] ACTION: thaddeus and lisa to make an intial proposal to address move and sociol (maybe add inverted commas if the string).
-* [NEW] ACTION: Lisa to check with EA, Mat and Chochai to review symbols.
+* [done pending review] ACTION: thaddeus and lisa to make an intial proposal to address move and sociol (maybe add inverted commas if the string).
+* [done pending review] ACTION: Lisa to check with EA, Mat and Chochai to review symbols.
 * [New] Michale to check validity of rdfa section
 
 For module 2
