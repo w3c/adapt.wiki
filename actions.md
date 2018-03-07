@@ -12,6 +12,10 @@ For module 1
 * [New] Michale to check validity of rdfa section
 * [New] Charles to add the new values and features into the document and take it though the cfc processes
 
+for a wide review publication
+* sort out implemention section, rdfa errors and feedback from aria
+* review all our issues
+
 For module 2
 
 * becky: help
