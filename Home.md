@@ -9,7 +9,7 @@ Welcome to the personalization-semantics wiki! Feel free to see our [[Getting st
 
 [[Architectural issues]]
 
-
+[[Comparison of ways to use vocabulary in content]]
 
 
 ## Work and priorities 
