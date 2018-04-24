@@ -10,14 +10,17 @@ Michael to populate initial content for this page. Needs to include pros / cons 
 <td></td>
 <td></td>
 </tr>
+<tr>
 <th>Authors</th>
 <td></td>
 <td></td>
 </tr>
+<tr>
 <th>User Agents</th>
 <td></td>
 <td></td>
 </tr>
+<tr>
 <th>Users</th>
 <td></td>
 <td></td>
@@ -35,14 +38,17 @@ Michael to populate initial content for this page. Needs to include pros / cons 
 <td></td>
 <td></td>
 </tr>
+<tr>
 <th>Authors</th>
 <td></td>
 <td></td>
 </tr>
+<tr>
 <th>User Agents</th>
 <td></td>
 <td></td>
 </tr>
+<tr>
 <th>Users</th>
 <td></td>
 <td></td>
@@ -60,14 +66,17 @@ Michael to populate initial content for this page. Needs to include pros / cons 
 <td></td>
 <td></td>
 </tr>
+<tr>
 <th>Authors</th>
 <td></td>
 <td></td>
 </tr>
+<tr>
 <th>User Agents</th>
 <td></td>
 <td></td>
 </tr>
+<tr>
 <th>Users</th>
 <td></td>
 <td></td>
@@ -85,14 +94,17 @@ Michael to populate initial content for this page. Needs to include pros / cons 
 <td></td>
 <td></td>
 </tr>
+<tr>
 <th>Authors</th>
 <td></td>
 <td></td>
 </tr>
+<tr>
 <th>User Agents</th>
 <td></td>
 <td></td>
 </tr>
+<tr>
 <th>Users</th>
 <td></td>
 <td></td>
@@ -110,14 +122,17 @@ Michael to populate initial content for this page. Needs to include pros / cons 
 <td></td>
 <td></td>
 </tr>
+<tr>
 <th>Authors</th>
 <td></td>
 <td></td>
 </tr>
+<tr>
 <th>User Agents</th>
 <td></td>
 <td></td>
 </tr>
+<tr>
 <th>Users</th>
 <td></td>
 <td></td>
