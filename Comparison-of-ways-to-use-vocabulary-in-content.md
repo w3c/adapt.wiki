@@ -1,24 +1,42 @@
-Michael to populate initial content for this page. Needs to include pros / cons for host languages, authors, user agents, and users. This relates to the issue [Does personalization semantics work as an ARIA module?](https://github.com/w3c/personalization-semantics/issues/54). Proposals known at the moment:
+This relates to the issue [Does personalization semantics work as an ARIA module?](https://github.com/w3c/personalization-semantics/issues/54). Below are proposed approaches to use personalization semantics in content, with pros and cons for host languages, authors, user agents, and users. At the bottom is a direct comparison of the approaches by various characteristics.
 
 ## RDFa
+
+Use [RDFa](https://www.w3.org/TR/rdfa-lite/) to attach personalization semantics to content. Requires a namespace URI which is proposed to be `https://www.w3.org/ns/aui/`.
 
 <table>
 <thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
 <tbody>
 <tr>
 <th>Host Languages</th>
-<td></td>
-<td></td>
+<td>
+* Does not require explicit support from host language, if they support RDFa.
+</td>
+<td>
+* Not supported if RDFa not supported by host language.
+</td>
 </tr>
 <tr>
 <th>Authors</th>
-<td></td>
-<td></td>
+<td>
+* Well-defined integration with other vocabularies.
+* Allows rich relation expression.
+</td>
+<td>
+* Complex to author, requires several attributes to add a simple property.
+* Default subject is the page, more complex to annotate an element in the page.
+</td>
 </tr>
 <tr>
 <th>User Agents</th>
-<td></td>
-<td></td>
+<td>
+* May integrate easily with semantic indexing services such as search engines.
+</td>
+<td>
+* RDFa not processed in end-user agents.
+* Even simplistic processing requires looking at several attributes, and could be error-prone.
+* Namespace-aware processing (the correct way) is another layer of complexity in support, not generally available in end-user agents.
+</td>
 </tr>
 <tr>
 <th>Users</th>
