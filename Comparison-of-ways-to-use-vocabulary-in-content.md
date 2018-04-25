@@ -10,32 +10,44 @@ Use [RDFa](https://www.w3.org/TR/rdfa-lite/) to attach personalization semantics
 <tr>
 <th>Host Languages</th>
 <td>
-* Does not require explicit support from host language, if they support RDFa.
+<ul>
+<li>Does not require explicit support from host language, if they support RDFa.</li>
+</ul>
 </td>
 <td>
-* Not supported if RDFa not supported by host language.
+<ul>
+<li>Not supported if RDFa not supported by host language.</li>
+</ul>
 </td>
 </tr>
 <tr>
 <th>Authors</th>
 <td>
-* Well-defined integration with other vocabularies.
-* Allows rich relation expression.
+<ul>
+<li>Well-defined integration with other vocabularies.</li>
+<li>Allows rich relation expression.</li>
+</ul>
 </td>
 <td>
-* Complex to author, requires several attributes to add a simple property.
-* Default subject is the page, more complex to annotate an element in the page.
+<ul>
+<li>Complex to author, requires several attributes to add a simple property.</li>
+<li>Default subject is the page, more complex to annotate an element in the page.</li>
+</ul>
 </td>
 </tr>
 <tr>
 <th>User Agents</th>
 <td>
-* May integrate easily with semantic indexing services such as search engines.
+<ul>
+<li>May integrate easily with semantic indexing services such as search engines.</li>
+</ul>
 </td>
 <td>
-* RDFa not processed in end-user agents.
-* Even simplistic processing requires looking at several attributes, and could be error-prone.
-* Namespace-aware processing (the correct way) is another layer of complexity in support, not generally available in end-user agents.
+<ul>
+<li>RDFa not processed in end-user agents.</li>
+<li>Even simplistic processing requires looking at several attributes, and could be error-prone.</li>
+<li>Namespace-aware processing (the correct way) is another layer of complexity in support, not generally available in end-user agents.</li>
+</ul>
 </td>
 </tbody>
 </table>
@@ -50,19 +62,27 @@ Use [HTML Microdata](https://www.w3.org/TR/microdata/) to attach personalization
 <tr>
 <th>Host Languages</th>
 <td>
-* Does not require explicit support from host language.
+<ul>
+<li>Does not require explicit support from host language.</li>
+</ul>
 </td>
 <td>
-* Only supported by HTML.
+<ul>
+<li>Only supported by HTML.</li>
+</ul>
 </td>
 </tr>
 <tr>
 <th>Authors</th>
 <td>
-* Uses a potentially familiar language for custom semantic annotation. 
+<ul>
+<li>Uses a potentially familiar language for custom semantic annotation. </li>
+</ul>
 </td>
 <td>
-* Somewhat complex to implement, requires several attributes to attach a simple property.
+<ul>
+<li>Somewhat complex to implement, requires several attributes to attach a simple property.</li>
+</ul>
 </td>
 </tr>
 <tr>
@@ -70,8 +90,10 @@ Use [HTML Microdata](https://www.w3.org/TR/microdata/) to attach personalization
 <td>
 </td>
 <td>
-* Microdata currently not well supported.
-* Requires processing of several attributes.
+<ul>
+<li>Microdata currently not well supported.</li>
+<li>Requires processing of several attributes.</li>
+</ul>
 </td>
 </tr>
 </tbody>
@@ -87,30 +109,42 @@ Apply properties to content with attributes whose name is the property name pref
 <tr>
 <th>Host Languages</th>
 <td>
-* No special support required if already supporting ARIA.
+<ul>
+<li>No special support required if already supporting ARIA.</li>
+</ul>
 </td>
 <td>
-* Not supported if ARIA in general not supported.
-* Not an available option if the ARIA WG does not accept the vocabulary as part of ARIA.
+<ul>
+<li>Not supported if ARIA in general not supported.</li>
+<li>Not an available option if the ARIA WG does not accept the vocabulary as part of ARIA.</li>
+</ul>
 </td>
 </tr>
 <tr>
 <th>Authors</th>
 <td>
-* Relatively simple to author, one attribute per property.
-* Authors interested in accessibility may already be familiar with ARIA.
+<ul>
+<li>Relatively simple to author, one attribute per property.</li>
+<li>Authors interested in accessibility may already be familiar with ARIA.</li>
+</ul>
 </td>
 <td>
-* Potential confusion with other ARIA features.
+<ul>
+<li>Potential confusion with other ARIA features.</li>
+</ul>
 </td>
 </tr>
 <tr>
 <th>User Agents</th>
 <td>
-* Only simple attribute recognition required.
+<ul>
+<li>Only simple attribute recognition required.</li>
+</ul>
 </td>
 <td>
-* Potential confusion handling attributes since aria- attributes generally trigger accessibility API mapping response.
+<ul>
+<li>Potential confusion handling attributes since aria- attributes generally trigger accessibility API mapping response.</li>
+</ul>
 </td>
 </tr>
 </tbody>
@@ -126,30 +160,42 @@ Apply properties to content with attributes whose name is the property name pref
 <tr>
 <th>Host Languages</th>
 <td>
-* Straightforward to add attributes, or ignore unrecognized ones.
+<ul>
+<li>Straightforward to add attributes, or ignore unrecognized ones.</li>
+</ul>
 </td>
 <td>
-* Requires explicit support from host language maintainer to add in a valid way.
-* Requires negotiation with maintainers of each host language.
+<ul>
+<li>Requires explicit support from host language maintainer to add in a valid way.</li>
+<li>Requires negotiation with maintainers of each host language.</li>
+</ul>
 </td>
 </tr>
 <tr>
 <th>Authors</th>
 <td>
-* Relatively simple to author, one attribute per property.
-* Less confusion with other attributes.
+<ul>
+<li>Relatively simple to author, one attribute per property.</li>
+<li>Less confusion with other attributes.</li>
+</ul>
 </td>
 <td>
-* Another set of accessibility-specific prefixed attributes.
+<ul>
+<li>Another set of accessibility-specific prefixed attributes.</li>
+</ul>
 </td>
 </tr>
 <tr>
 <th>User Agents</th>
 <td>
-* Only simple attribute recognition required.
+<ul>
+<li>Only simple attribute recognition required.</li>
+</ul>
 </td>
 <td>
-* Requires looking for a new class of attributes.
+<ul>
+<li>Requires looking for a new class of attributes.</li>
+</ul>
 </td>
 </tr>
 </tbody>
@@ -165,32 +211,44 @@ Apply all properties to content via values of a single new attribute, placeholde
 <tr>
 <th>Host Languages</th>
 <td>
-* Easier to support adding one attribute than many.
+<ul>
+<li>Easier to support adding one attribute than many.</li>
+</ul>
 </td>
 <td>
-* Cramming both properties and values into an attribute value mean a more complex mapping from the vocabulary to language implementation.
-* Still requires negotiation of the new attribute.
-* Must be negotiated for each host language.
-* Can't support multiple properties on same element unless allowing token lists which is more complex to support.
+<ul>
+<li>Cramming both properties and values into an attribute value mean a more complex mapping from the vocabulary to language implementation.</li>
+<li>Still requires negotiation of the new attribute.</li>
+<li>Must be negotiated for each host language.</li>
+<li>Can't support multiple properties on same element unless allowing token lists which is more complex to support.</li>
+</ul>
 </td>
 </tr>
 <tr>
 <th>Authors</th>
 <td>
-* Relatively easy to support a single attribute.
+<ul>
+<li>Relatively easy to support a single attribute.</li>
+</ul>
 </td>
 <td>
-* Large set of values required for the attribute could be difficult to remember.
-* Supporting multiple properties on the same element more difficult.
+<ul>
+<li>Large set of values required for the attribute could be difficult to remember.</li>
+<li>Supporting multiple properties on the same element more difficult.</li>
+</ul>
 </td>
 </tr>
 <tr>
 <th>User Agents</th>
 <td>
-* Only one attribute to support.
+<ul>
+<li>Only one attribute to support.</li>
+</ul>
 </td>
 <td>
-* Potentially more complicated attribute value parsing.
+<ul>
+<li>Potentially more complicated attribute value parsing.</li>
+</ul>
 </td>
 </tr>
 </tbody>
