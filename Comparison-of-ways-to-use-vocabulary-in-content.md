@@ -42,23 +42,37 @@ Use [RDFa](https://www.w3.org/TR/rdfa-lite/) to attach personalization semantics
 
 ## HTML Microdata
 
+Use [HTML Microdata](https://www.w3.org/TR/microdata/) to attach personalization semantics to content. Requires a vocabulary identification URI which is proposed to be `https://www.w3.org/ns/aui/`.
+
 <table>
 <thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
 <tbody>
 <tr>
 <th>Host Languages</th>
-<td></td>
-<td></td>
+<td>
+* Does not require explicit support from host language.
+</td>
+<td>
+* Only supported by HTML.
+</td>
 </tr>
 <tr>
 <th>Authors</th>
-<td></td>
-<td></td>
+<td>
+* Uses a potentially familiar language for custom semantic annotation. 
+</td>
+<td>
+* Somewhat complex to implement, requires several attributes to attach a simple property.
+</td>
 </tr>
 <tr>
 <th>User Agents</th>
-<td></td>
-<td></td>
+<td>
+</td>
+<td>
+* Microdata currently not well supported.
+* Requires processing of several attributes.
+</td>
 </tr>
 </tbody>
 </table>
