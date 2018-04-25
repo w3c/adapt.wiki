@@ -310,18 +310,196 @@ Work with maintainers of host languages to add support for the personalization s
 
 ## Overall Summary
 
-<table>
-<thead><tr><th>Feature</th><th>RDFa</th><th>Microdata</th><th>aria-</th><th>aui-</th><th>attribute</th><th>native</th></tr></thead>
-<tbody>
-<tr>
-<th></th>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
+The table below compares approaches by various characteristics. The comparison is over-simplified to allow a binary "yes / no" for each feature, to facilitate overall coverage grokking. Features are worded, sometimes awkwardly, to result in a positive outcome being the one that gets an X for the feature.
 
+<table>
+	<thead>
+		<tr>
+			<th>Feature</th>
+			<th>RDFa</th>
+			<th>Microdata</th>
+			<th>aria-</th>
+			<th>aui-</th>
+			<th>attribute</th>
+			<th>native</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<th colspan="7">Authoring</th>
+		</tr>
+		<tr>
+			<th>Easy to author</th>
+			<td></td>
+			<td></td>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+		</tr>
+		<tr>
+			<th>No ambiguity between personalization and other features</th>
+			<td>x</td>
+			<td>x</td>
+			<td></td>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+		</tr>
+	</tbody>
+	<tbody>
+		<tr>
+			<th colspan="7">User Agents</th>
+		</tr>
+		<tr>
+			<th>Easy for user agents to find properties</th>
+			<td></td>
+			<td></td>
+			<td>x</td>
+			<td>x</td>
+			<td></td>
+			<td>x</td>
+		</tr>
+		<tr>
+			<th>Simple parsing of values</th>
+			<td></td>
+			<td></td>
+			<td>x</td>
+			<td>x</td>
+			<td></td>
+			<td>x</td>
+		</tr>
+		<tr>
+			<th>Easy path to support via browser extensions</th>
+			<td></td>
+			<td></td>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+			<td></td>
+		</tr>
+	</tbody>
+	<tbody>
+		<tr>
+			<th colspan="7">Host Languages</th>
+		</tr>
+		<tr>
+			<th>Does not require special host language support</th>
+			<td>x</td>
+			<td>x</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>x</td>
+		</tr>
+		<tr>
+			<th>Same approach works in multiple host languages</th>
+			<td></td>
+			<td></td>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+			<td></td>
+		</tr>
+		<tr>
+			<th>Integration with ARIA</th>
+			<td></td>
+			<td></td>
+			<td>x</td>
+			<td></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr>
+			<th>Easy extensibility of vocabulary</th>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+			<td></td>
+		</tr>
+		<tr>
+			<th>Doesn't overload host language with many new features</th>
+			<td>x</td>
+			<td>x</td>
+			<td></td>
+			<td></td>
+			<td>x</td>
+			<td></td>
+		</tr>
+	</tbody>
+	<tbody>
+		<tr>
+			<th colspan="7">Functionality</th>
+		</tr>
+		<tr>
+			<th>Multiple properties on same element</th>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+			<td></td>
+			<td>x</td>
+		</tr>
+		<tr>
+			<th>Integration with other vocabularies</th>
+			<td>x</td>
+			<td>x</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+		</tr>
+		<tr>
+			<th>Likely search engine support for content alternatives</th>
+			<td>x</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>x</td>
+		</tr>
+		<tr>
+			<th>Multiple properties on different elements working together</th>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+			<td></td>
+			<td>x</td>
+		</tr>
+		<tr>
+			<th>Typed value support</th>
+			<td>x</td>
+			<td>x</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>x</td>
+		</tr>
+	</tbody>
+	<tbody>
+		<tr>
+			<th colspan="7">Strategy</th>
+		</tr>
+		<tr>
+			<th>Avoid segration of "that accessibility stuff"</th>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>x</td>
+		</tr>
+		<tr>
+			<th>Clear path to joining other W3C personalization efforts</th>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>x</td>
+			<td>x</td>
+		</tr>
+	</tbody>
+</table>
