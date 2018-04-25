@@ -118,23 +118,38 @@ Apply properties to content with attributes whose name is the property name pref
 
 ## `aui-` Attributes
 
+Apply properties to content with attributes whose name is the property name prefixed by "aui-". Requires approval from the Web Platform Working Group to create these attributes. 
+
 <table>
 <thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
 <tbody>
 <tr>
 <th>Host Languages</th>
-<td></td>
-<td></td>
+<td>
+* Straightforward to add attributes, or ignore unrecognized ones.
+</td>
+<td>
+* Requires explicit support from host language maintainer to add in a valid way.
+</td>
 </tr>
 <tr>
 <th>Authors</th>
-<td></td>
-<td></td>
+<td>
+* Relatively simple to author, one attribute per property.
+* Less confusion with other attributes.
+</td>
+<td>
+* Another set of accessibility-specific prefixed attributes.
+</td>
 </tr>
 <tr>
 <th>User Agents</th>
-<td></td>
-<td></td>
+<td>
+* Only simple attribute recognition required.
+</td>
+<td>
+* Requires looking for a new class of attributes.
+</td>
 </tr>
 </tbody>
 </table>
