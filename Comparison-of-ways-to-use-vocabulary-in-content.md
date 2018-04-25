@@ -79,23 +79,39 @@ Use [HTML Microdata](https://www.w3.org/TR/microdata/) to attach personalization
 
 ## `aria-` Attributes
 
+Apply properties to content with attributes whose name is the property name prefixed by "aria-". Requires approval from the ARIA Working Group to create these attributes. 
+
 <table>
 <thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
 <tbody>
 <tr>
 <th>Host Languages</th>
-<td></td>
-<td></td>
+<td>
+* No special support required if already supporting ARIA.
+</td>
+<td>
+* Not supported if ARIA in general not supported.
+* Not an available option if the ARIA WG does not accept the vocabulary as part of ARIA.
+</td>
 </tr>
 <tr>
 <th>Authors</th>
-<td></td>
-<td></td>
+<td>
+* Relatively simple to author, one attribute per property.
+* Authors interested in accessibility may already be familiar with ARIA.
+</td>
+<td>
+* Potential confusion with other ARIA features.
+</td>
 </tr>
 <tr>
 <th>User Agents</th>
-<td></td>
-<td></td>
+<td>
+* Only simple attribute recognition required.
+</td>
+<td>
+* Potential confusion handling attributes since aria- attributes generally trigger accessibility API mapping response.
+</td>
 </tr>
 </tbody>
 </table>
