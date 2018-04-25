@@ -118,7 +118,7 @@ Apply properties to content with attributes whose name is the property name pref
 
 ## `aui-` Attributes
 
-Apply properties to content with attributes whose name is the property name prefixed by "aui-". Requires approval from the Web Platform Working Group to create these attributes. 
+Apply properties to content with attributes whose name is the property name prefixed by "aui-". Requires approval from the Web Platform Working Group to create these attributes in HTML. 
 
 <table>
 <thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
@@ -130,6 +130,7 @@ Apply properties to content with attributes whose name is the property name pref
 </td>
 <td>
 * Requires explicit support from host language maintainer to add in a valid way.
+* Requires negotiation with maintainers of each host language.
 </td>
 </tr>
 <tr>
@@ -156,23 +157,41 @@ Apply properties to content with attributes whose name is the property name pref
 
 ## Single Attribute
 
+Apply all properties to content via values of a single new attribute, placeholder name `purpose`. In order to cram both properties and values into a single attribute value, property names and values would have to be concatenated, or the vocabulary rejiggered (directly or via mapping algorithm) to avoid use of values.
+
 <table>
 <thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
 <tbody>
 <tr>
 <th>Host Languages</th>
-<td></td>
-<td></td>
+<td>
+* Easier to support adding one attribute than many.
+</td>
+<td>
+* Cramming both properties and values into an attribute value mean a more complex mapping from the vocabulary to language implementation.
+* Still requires negotiation of the new attribute.
+* Must be negotiated for each host language.
+* Can't support multiple properties on same element unless allowing token lists which is more complex to support.
+</td>
 </tr>
 <tr>
 <th>Authors</th>
-<td></td>
-<td></td>
+<td>
+* Relatively easy to support a single attribute.
+</td>
+<td>
+* Large set of values required for the attribute could be difficult to remember.
+* Supporting multiple properties on the same element more difficult.
+</td>
 </tr>
 <tr>
 <th>User Agents</th>
-<td></td>
-<td></td>
+<td>
+* Only one attribute to support.
+</td>
+<td>
+* Potentially more complicated attribute value parsing.
+</td>
 </tr>
 </tbody>
 </table>
