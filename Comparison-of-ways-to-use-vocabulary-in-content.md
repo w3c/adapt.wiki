@@ -177,12 +177,36 @@ Apply properties to content with attributes whose name is the property name pref
 </tbody>
 </table>
 
+## Native Host Language Features
+
+<table>
+<thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
+<tbody>
+<tr>
+<th>Host Languages</th>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<th>Authors</th>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<th>User Agents</th>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+
 ## Overall Summary
 
 <table>
-<thead><tr><th>Feature</th><th>RDFa</th><th>Microdata</th><th>aria-</th><th>aui-</th><th>attribute</th></tr></thead>
+<thead><tr><th>Feature</th><th>RDFa</th><th>Microdata</th><th>aria-</th><th>aui-</th><th>attribute</th><th>native</th></tr></thead>
 <tbody>
 <tr>
+<th></th>
 <td></td>
 <td></td>
 <td></td>
