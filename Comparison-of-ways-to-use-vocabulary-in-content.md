@@ -256,23 +256,54 @@ Apply all properties to content via values of a single new attribute, placeholde
 
 ## Native Host Language Features
 
+Work with maintainers of host languages to add support for the personalization semantics vocabulary directly into the host language. Most simply this would involve creating attributes named for the personalization properties, but other approaches are possible.
+
 <table>
 <thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
 <tbody>
 <tr>
 <th>Host Languages</th>
-<td></td>
-<td></td>
+<td>
+<ul>
+<li>Not asked to support an external vocabulary.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Large set of new features being asked to add.</li>
+<li>Potential for token collision between personalization features and other existing or contemplated features.</li>
+<li>Only supported on host languages which have negotiated this approach.</li>
+</ul>
+</td>
 </tr>
 <tr>
 <th>Authors</th>
-<td></td>
-<td></td>
+<td>
+<ul>
+<li>Not using features that seem ancillary to the main language.</li>
+<li>Makes personalization more mainstream.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Potential confusion between personalization and other aspects of the host language.</li>
+<li>Different host languages could support personalization in different ways, or even different subsets.</li>
+<li>Personalization not available for host languages that haven't accepted this approach.</li>
+</ul>
+</td>
 </tr>
 <tr>
 <th>User Agents</th>
-<td></td>
-<td></td>
+<td>
+<ul>
+<li>No need to process non-native features.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Increases expectation to have out-of-the-box support for personalization.</li>
+</ul>
+</td>
 </tr>
 </tbody>
 </table>
