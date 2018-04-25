@@ -411,6 +411,15 @@ The table below compares approaches by various characteristics. The comparison i
 			<td></td>
 		</tr>
 		<tr>
+			<th>Integration with HTML</th>
+			<td></td>
+			<td>x</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>x</td>
+		</tr>
+		<tr>
 			<th>Easy extensibility of vocabulary</th>
 			<td>x</td>
 			<td>x</td>
