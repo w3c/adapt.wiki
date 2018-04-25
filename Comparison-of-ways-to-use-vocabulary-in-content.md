@@ -1,4 +1,4 @@
-This relates to the issue [Does personalization semantics work as an ARIA module?](https://github.com/w3c/personalization-semantics/issues/54). Below are proposed approaches to use personalization semantics in content, with pros and cons for host languages, authors, user agents, and users. At the bottom is a direct comparison of the approaches by various characteristics.
+This relates to the issue [Does personalization semantics work as an ARIA module?](https://github.com/w3c/personalization-semantics/issues/54). Below are proposed approaches to use personalization semantics in content, with pros and cons for host languages, authors, and user agents. At the bottom is a direct comparison of the approaches by various characteristics.
 
 ## RDFa
 
@@ -37,12 +37,6 @@ Use [RDFa](https://www.w3.org/TR/rdfa-lite/) to attach personalization semantics
 * Even simplistic processing requires looking at several attributes, and could be error-prone.
 * Namespace-aware processing (the correct way) is another layer of complexity in support, not generally available in end-user agents.
 </td>
-</tr>
-<tr>
-<th>Users</th>
-<td></td>
-<td></td>
-</tr>
 </tbody>
 </table>
 
@@ -63,11 +57,6 @@ Use [RDFa](https://www.w3.org/TR/rdfa-lite/) to attach personalization semantics
 </tr>
 <tr>
 <th>User Agents</th>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<th>Users</th>
 <td></td>
 <td></td>
 </tr>
@@ -94,11 +83,6 @@ Use [RDFa](https://www.w3.org/TR/rdfa-lite/) to attach personalization semantics
 <td></td>
 <td></td>
 </tr>
-<tr>
-<th>Users</th>
-<td></td>
-<td></td>
-</tr>
 </tbody>
 </table>
 
@@ -122,11 +106,6 @@ Use [RDFa](https://www.w3.org/TR/rdfa-lite/) to attach personalization semantics
 <td></td>
 <td></td>
 </tr>
-<tr>
-<th>Users</th>
-<td></td>
-<td></td>
-</tr>
 </tbody>
 </table>
 
@@ -147,11 +126,6 @@ Use [RDFa](https://www.w3.org/TR/rdfa-lite/) to attach personalization semantics
 </tr>
 <tr>
 <th>User Agents</th>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<th>Users</th>
 <td></td>
 <td></td>
 </tr>
