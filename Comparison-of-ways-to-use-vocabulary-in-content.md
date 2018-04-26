@@ -183,11 +183,12 @@ Example: Undo action with aria attribute
 
 Apply properties to content with attributes whose name is the property name prefixed by "aui-". Requires approval from the Web Platform Working Group to create these attributes in HTML. 
 
-<table>Example: Undo action with aui attribute
+Example: Undo action with aui attribute
 ```html
 <button aui-action="undo">Revert</button>
 ```
 
+<table>
 <thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
 <tbody>
 <tr>
