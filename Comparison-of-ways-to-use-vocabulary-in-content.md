@@ -4,6 +4,24 @@ This relates to the issue [Does personalization semantics work as an ARIA module
 
 Use [RDFa](https://www.w3.org/TR/rdfa-lite/) to attach personalization semantics to content. Requires a namespace URI which is proposed to be `https://www.w3.org/ns/aui/`.
 
+Example: Action property in HTML using RDFa without prefix
+```html
+<html>
+  <body vocab="https://www.w3.org/ns/aui/">
+    <button property="action" content="undo">Revert</button>
+  </body>
+</html>
+```
+
+Example: Action property in HTML using RDFa with prefix
+```html
+<html>
+  <body prefix="aui: https://www.w3.org/ns/aui/">
+    <button property="aui:action" content="undo">Revert</button>
+  </body>
+</html>
+```
+
 <table>
 <thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
 <tbody>
@@ -56,6 +74,11 @@ Use [RDFa](https://www.w3.org/TR/rdfa-lite/) to attach personalization semantics
 
 Use [HTML Microdata](https://www.w3.org/TR/microdata/) to attach personalization semantics to content. Requires a vocabulary identification URI which is proposed to be `https://www.w3.org/ns/aui/`.
 
+Example: Action property in HTML using HTML Microdata
+```html
+<button itemscope itemtype="https://www.w3.org/ns/aui/" itemprop="action" content="undo">Revert</button>
+```
+
 <table>
 <thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
 <tbody>
@@ -102,6 +125,11 @@ Use [HTML Microdata](https://www.w3.org/TR/microdata/) to attach personalization
 ## `aria-` Attributes
 
 Apply properties to content with attributes whose name is the property name prefixed by "aria-". Requires approval from the ARIA Working Group to create these attributes. 
+
+Example: Undo action with aria attribute
+```html
+<button aria-action="undo">Revert</button>
+```
 
 <table>
 <thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
@@ -154,7 +182,11 @@ Apply properties to content with attributes whose name is the property name pref
 
 Apply properties to content with attributes whose name is the property name prefixed by "aui-". Requires approval from the Web Platform Working Group to create these attributes in HTML. 
 
-<table>
+<table>Example: Undo action with aui attribute
+```html
+<button aui-action="undo">Revert</button>
+```
+
 <thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
 <tbody>
 <tr>
@@ -204,6 +236,26 @@ Apply properties to content with attributes whose name is the property name pref
 ## Single Attribute
 
 Apply all properties to content via values of a single new attribute, placeholder name `purpose`. In order to cram both properties and values into a single attribute value, property names and values would have to be concatenated, or the vocabulary rejiggered (directly or via mapping algorithm) to avoid use of values.
+
+Example: Undo action in purpose attribute with concatenated value
+```html
+<button purpose="action-undo">Revert</button>
+```
+
+Example: Undo action in purpose attribute with came case value
+```html
+<button purpose="undoAction">Revert</button>
+```
+
+Example: Undo action in purpose attribute with valueless property as value
+```html
+<button purpose="undo">Revert</button>
+```
+
+Example: Undo action in purpose attribute with valueless property as value, and prefix
+```html
+<button purpose="aui-undo">Revert</button>
+```
 
 <table>
 <thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
@@ -257,6 +309,11 @@ Apply all properties to content via values of a single new attribute, placeholde
 ## Native Host Language Features
 
 Work with maintainers of host languages to add support for the personalization semantics vocabulary directly into the host language. Most simply this would involve creating attributes named for the personalization properties, but other approaches are possible.
+
+Example: Undo action as native feature of button element in HTML
+```html
+<button type="undo">Revert</button>
+```
 
 <table>
 <thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
