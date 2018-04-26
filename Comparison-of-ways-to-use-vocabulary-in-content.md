@@ -76,7 +76,8 @@ Use [HTML Microdata](https://www.w3.org/TR/microdata/) to attach personalization
 
 Example: Action property in HTML using HTML Microdata
 ```html
-<button itemscope itemtype="https://www.w3.org/ns/aui/" itemprop="action" content="undo">Revert</button>
+<button itemscope itemtype="https://www.w3.org/ns/aui/" 
+  itemprop="action" content="undo">Revert</button>
 ```
 
 <table>
