@@ -19,7 +19,7 @@ http://www.symbolnet.org/bliss/bliss_template+1st100+YACR-freq1000-329wl.ods
 This sheet includes comments for missing Bliss-words (rows with orange background colour). There you will also note that rows for words that are inflections of words covered by Bliss-words are marked with light yellow background colour. 
 Bliss-word entries with green text colour are duplicates of entries elsewhere in the list.
 
-Also Russell Galvin from Bliss Symbolics has worked hard getting the URIs enabled.
+Also Russell Galvin from Bliss Symbolics has worked hard getting the URIs enabled.  The current  refrence numbers are  blissymbolics.net/refnumber/xxxxx 
 
 Note that this work is being done in coordination with the Unisef group for AAC AT,  which is a great basis for support in the future.
 
