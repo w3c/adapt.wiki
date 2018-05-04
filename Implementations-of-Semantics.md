@@ -9,6 +9,21 @@ NOTE: Make sure you spell out the feature names
 * Atos DEMO page https://a11y-resources.com/developer/adaptable-ui-personalisation
 
 # Implementations In Development
+
+## For symbols
+From Mats: Now I have a first version of a Bliss lexicon with priority tagging, matched against a number of English (mostly US) core vocabulary and word frequency lists.
+you will find the tagged lexicon spreadsheet file at: 
+http://www.symbolnet.org/bliss/BCI-AV_2018-04-16_(en+sv+no+fi+hu+de+nl+af+ru+lv+po+fr+es+pt+it+dk)+derivations+tag-sorted.zip
+You will find the work sheet that I have been using to match the material at:
+http://www.symbolnet.org/bliss/bliss_template+1st100+YACR-freq1000-329wl.ods 
+This sheet includes comments for missing Bliss-words (rows with orange background colour). There you will also note that rows for words that are inflections of words covered by Bliss-words are marked with light yellow background colour. 
+Bliss-word entries with green text colour are duplicates of entries elsewhere in the list.
+
+Also Russell Galvin from Bliss Symbolics has worked hard getting the URIs enabled.
+
+Note that this work is being done in coordination with the Unisef group for AAC AT,  which is a great basis for support in the future.
+
+## General implementions 
 Please add implementations of personalizations you are aware of here
 * implement as a Table, Feature Name, URL, Type?
 * * Slide wiki: https://slidewiki.org/, (Field , destination , Action and hopefully more )Contact EA
