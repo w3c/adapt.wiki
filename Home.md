@@ -21,6 +21,8 @@ Welcome to the personalization-semantics wiki! Feel free to see our [[Getting st
 note we want to make a publication every three months if possible, but there are our committed publications
 our last publication was in April, and hope that the next will be module 1 and explainer in July
 
+
+committed publications
 * Oct 2018 (WD Module 1 & Explainer) - note can make a  second WD Module 1 & Explainer if needed 2 month later (dec 2018 - so if we have not worked out implementations we have more time
 * Oct 2018 (FPWD Module 2&3) - note These  need to be published with the explainer next draft  (These are still early drafts so we  do not think we need to worry too much.
 
