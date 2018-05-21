@@ -18,10 +18,22 @@ Welcome to the personalization-semantics wiki! Feel free to see our [[Getting st
 * priority   2   do we need to look at  architectures beyond what we have
 
 ## Timelines
+note we want to make a publication every three months if possible, but there are our committed publications
+our last publication was in April, and hope that the next will be module 1 and explainer in July
 
-* Proposed  - mature WD at dec 5th (before wcag is at CR). Note we intend to stop any changes that affect to implementations for field , action and destination in December
-* Next WD in Feb
-* CR first module June
+* Oct 2018 (WD Module 1 & Explainer) - note can make a  second WD Module 1 & Explainer if needed 2 month later (dec 2018 - so if we have not worked out implementations we have more time
+* Oct 2018 (FPWD Module 2&3) - note These  need to be published with the explainer next draft  (These are still early drafts so we  do not think we need to worry too much.
+
+* Feb 2019 (CR Module 1 & Explainer)
+* June 2019 (PR Module 1 & Explainer)
+* Nov 2019 (CR Module 2)
+
+* April 2020 (PR Module 2)
+* Nov 2020 (CR Module 3)
+
+* April 2021 (PR Module 3)
+
+
 
 ## Key actions
 
