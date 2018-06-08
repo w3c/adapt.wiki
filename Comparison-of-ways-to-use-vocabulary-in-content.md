@@ -67,6 +67,20 @@ Example: Action property in HTML using RDFa with prefix
 <li>Namespace-aware processing (the correct way) is another layer of complexity in support, not generally available in end-user agents.</li>
 </ul>
 </td>
+</tr>
+<tr>
+<th>support for diffrent attributes</th>
+<td>
+<ul>
+<li>support sting terms and value pairs  <meta property="og:title" content="The Trouble with Bob" /> </li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Not sure how you can implement everything such as <img aui-symbol="http://blisssymbolics.org/refnumber/001" href="mysymb.bmp" > may be complex for the author</li>
+</ul>
+</td>
+</tr>
 </tbody>
 </table>
 
