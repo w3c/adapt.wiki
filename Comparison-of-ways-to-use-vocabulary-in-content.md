@@ -69,15 +69,15 @@ Example: Action property in HTML using RDFa with prefix
 </td>
 </tr>
 <tr>
-<th>support for diffrent attributes</th>
+<th>Support for diffrent fetures </th>
 <td>
 <ul>
-<li>support sting terms and value pairs  <meta property="og:title" content="The Trouble with Bob" /> </li>
+<li>support sting terms and value pairs  eg: meta property="og:title" content="The Trouble with Bob"  - HTML only allows the content attribute on the meta element.  </li>
 </ul>
 </td>
 <td>
 <ul>
-<li>Not sure how you can implement everything such as <img aui-symbol="http://blisssymbolics.org/refnumber/001" href="mysymb.bmp" > may be complex for the author</li>
+<li>Not sure how you can implement everything such as <img aui-symbol="http://blisssymbolics.org/refnumber/001" href="mysymb.bmp" > as value paires are only in meta data</li>
 </ul>
 </td>
 </tr>
@@ -134,6 +134,19 @@ Example: Action property in HTML using HTML Microdata
 </ul>
 </td>
 </tr>
+<tr>
+<th>Support for diffrent fetures </th>
+<td>
+<ul>
+<li>more support sting terms and value pairs  </li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Not sure how you can implement everything such as <img aui-symbol="http://blisssymbolics.org/refnumber/001" href="mysymb.bmp" > may be complex for the author, name vlaue spairs follow stict alogithm see https://www.w3.org/TR/microdata/#values. Very limited solution space for tools and help. how to provide inline alteritive text?</li>
+</ul>
+</td>
+</tr>
 </tbody>
 </table>
 
@@ -187,6 +200,18 @@ Example: Undo action with aria attribute
 <td>
 <ul>
 <li>Potential confusion handling attributes since aria- attributes generally trigger accessibility API mapping response.</li>
+</ul>
+</td>
+</tr>
+<th>Support for diffrent fetures </th>
+<td>
+<ul>
+<li>full support as we define it  </li>
+</ul>
+</td>
+<td>
+<ul>
+<li>NA</li>
 </ul>
 </td>
 </tr>
@@ -319,6 +344,31 @@ Example: Undo action in purpose attribute with valueless property as value, and 
 </ul>
 </td>
 </tr>
+<tr>
+<th>User Agents</th>
+<td>
+<ul>
+<li>Only simple attribute recognition required.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Potential confusion handling attributes since aria- attributes generally trigger accessibility API mapping response.</li>
+</ul>
+</td>
+</tr>
+<th>Support for diffrent fetures </th>
+<td>
+<ul>
+<li>only supports ome featues </li>
+</ul>
+</td>
+<td>
+<ul>
+<li>no idea how to support for  text values. How to implement larger context such as symbol without making the modle untestable</li>
+</ul>
+</td>
+</tr>
 </tbody>
 </table>
 
@@ -378,6 +428,19 @@ Example: Undo action as native feature of button element in HTML
 </ul>
 </td>
 </tr>
+<th>Support for diffrent fetures </th>
+<td>
+<ul>
+<li>support for negotiate d featues</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>many fetures are likly to not be supported</li>
+</ul>
+</td>
+</tr>
+
 </tbody>
 </table>
 
