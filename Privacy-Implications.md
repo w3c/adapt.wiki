@@ -1,1 +1,1 @@
-This is a working document used to tracking privacy implications associated with in progress and future semantics.
+This is a working document used to tracking privacy implications associated with work in progress and future semantics.
