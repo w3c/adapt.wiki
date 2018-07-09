@@ -11,6 +11,8 @@ Welcome to the personalization-semantics wiki! Feel free to see our [[Getting st
 
 [[Comparison of ways to use vocabulary in content]]
 
+[[Privacy Concerns]]
+
 
 ## Work and priorities 
 * priority  1. semantics (and we need to close the prefix)
