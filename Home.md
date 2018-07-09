@@ -11,7 +11,7 @@ Welcome to the personalization-semantics wiki! Feel free to see our [[Getting st
 
 [[Comparison of ways to use vocabulary in content]]
 
-[[Privacy Concerns]]
+[[Privacy Implications]]
 
 
 ## Work and priorities 
