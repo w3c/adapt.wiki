@@ -464,6 +464,20 @@ Taken from [Issue #84](https://github.com/w3c/personalization-semantics/issues/8
 
 Input from Jason White - "A tool (e.g., custom user agent, proxy, browser extension) could maintain a list of trusted annotation providers, and match each page that the user accesses with a list of URIs of pages for which annotations are available."
 
+## Additional Resources
+
+The following are interpreted to be the resources which may be of interest in researching methods of implementation and are more specific to taxonomy.
+
+Taken from [Issue #74](https://github.com/w3c/personalization-semantics/issues/74)
+
+* [Activity Streams](https://www.w3.org/TR/activitystreams-core/)
+* [schema.org actions](https://schema.org/Action) - [Related research](http://blog.sgo.to/2014/02/a-taxonomy-for-verbs.html)
+* [Open Graph - Actions](https://developers.facebook.com/docs/sharing/opengraph/using-actions)
+* [Gmail Actions](https://developers.google.com/gmail/markup/actions/actions-overview)
+* [FrameNet](https://framenet.icsi.berkeley.edu/fndrupal/)
+* [VerbNet](https://verbs.colorado.edu/~mpalmer/projects/verbnet.html)
+* [WordNet](https://wordnet.princeton.edu/)
+
 ## Overall Summary
 
 The table below compares approaches by various characteristics. The comparison is over-simplified to allow a binary "yes / no" for each feature, to facilitate overall coverage grokking. Features are worded, sometimes awkwardly, to result in a positive outcome being the one that gets an X for the feature.
