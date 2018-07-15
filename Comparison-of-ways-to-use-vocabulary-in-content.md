@@ -444,7 +444,7 @@ Example: Undo action as native feature of button element in HTML
 </tbody>
 </table>
 
-## External Implementations 
+# External Implementations 
 
 Decouples semantics from the DOM/presentation layer
 
@@ -457,6 +457,10 @@ Taken from [Issue #73](https://github.com/w3c/personalization-semantics/issues/7
 Gives access to lower level APIs and enables the author to define bindings to HTML
 
 Taken from [Issue #73](https://github.com/w3c/personalization-semantics/issues/73) Low level imperative API 
+
+## Web Annotation
+
+Taken from [Issue #84](https://github.com/w3c/personalization-semantics/issues/84)
 
 ## Overall Summary
 
