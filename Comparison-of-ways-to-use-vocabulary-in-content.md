@@ -466,7 +466,7 @@ Input from Jason White - "A tool (e.g., custom user agent, proxy, browser extens
 
 ## Additional Resources
 
-The following are interpreted to be suggested resources which may be of interest in the research of implementations. These references are more specific to establishing definition of the taxonomy and/or semantics.
+The following are interpreted to be suggested resources which may be of interest in the research of implementations. These references are more specific to defining taxonomy and/or semantics.
 
 Taken from [Issue #74](https://github.com/w3c/personalization-semantics/issues/74)
 
