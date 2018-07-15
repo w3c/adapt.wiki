@@ -444,6 +444,20 @@ Example: Undo action as native feature of button element in HTML
 </tbody>
 </table>
 
+## External Implementations 
+
+Decouples semantics from the DOM/presentation layer
+
+## JSON-LD - JSON-based format to serialize Linked Data
+
+Taken from [Issue #73](https://github.com/w3c/personalization-semantics/issues/73) Low level imperative API 
+
+## JavaScript API - The Accessibility Object Model
+
+Gives access to lower level APIs and enables the author to define bindings to HTML
+
+Taken from [Issue #73](https://github.com/w3c/personalization-semantics/issues/73) Low level imperative API 
+
 ## Overall Summary
 
 The table below compares approaches by various characteristics. The comparison is over-simplified to allow a binary "yes / no" for each feature, to facilitate overall coverage grokking. Features are worded, sometimes awkwardly, to result in a positive outcome being the one that gets an X for the feature.
