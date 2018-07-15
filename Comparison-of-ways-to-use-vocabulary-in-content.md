@@ -462,6 +462,8 @@ Taken from [Issue #73](https://github.com/w3c/personalization-semantics/issues/7
 
 Taken from [Issue #84](https://github.com/w3c/personalization-semantics/issues/84)
 
+Input from Jason White - "A tool (e.g., custom user agent, proxy, browser extension) could maintain a list of trusted annotation providers, and match each page that the user accesses with a list of URIs of pages for which annotations are available."
+
 ## Overall Summary
 
 The table below compares approaches by various characteristics. The comparison is over-simplified to allow a binary "yes / no" for each feature, to facilitate overall coverage grokking. Features are worded, sometimes awkwardly, to result in a positive outcome being the one that gets an X for the feature.
