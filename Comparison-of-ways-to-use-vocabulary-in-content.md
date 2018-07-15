@@ -452,7 +452,7 @@ Decouples semantics from the DOM/presentation layer
 
 Taken from [Issue #73](https://github.com/w3c/personalization-semantics/issues/73) Low level imperative API 
 
-## JavaScript API - The Accessibility Object Model
+## JavaScript API - Accessibility Object Model
 
 Gives access to lower level APIs and enables the author to define bindings to HTML
 
