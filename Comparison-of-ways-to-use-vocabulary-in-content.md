@@ -4,6 +4,8 @@ This relates to the issue [Does personalization semantics work as an ARIA module
 
 Use [RDFa](https://www.w3.org/TR/rdfa-lite/) to attach personalization semantics to content. Requires a namespace URI which is proposed to be `https://www.w3.org/ns/aui/`.
 
+Associated Issue [#53](https://github.com/w3c/personalization-semantics/issues/53)
+
 Example: Action property in HTML using RDFa without prefix
 ```html
 <html>
@@ -154,6 +156,8 @@ Example: Action property in HTML using HTML Microdata
 
 Apply properties to content with attributes whose name is the property name prefixed by "aria-". Requires approval from the ARIA Working Group to create these attributes. 
 
+Associated Issue [54](https://github.com/w3c/personalization-semantics/issues/54)
+
 Example: Undo action with aria attribute
 ```html
 <button aria-action="undo">Revert</button>
@@ -221,6 +225,8 @@ Example: Undo action with aria attribute
 ## `aui-` Attributes
 
 Apply properties to content with attributes whose name is the property name prefixed by "aui-". Requires approval from the Web Platform Working Group to create these attributes in HTML. 
+
+Associated Issue [#33](https://github.com/w3c/personalization-semantics/issues/33) - I believe this Issue may be able to be closed.
 
 Example: Undo action with aui attribute
 ```html
