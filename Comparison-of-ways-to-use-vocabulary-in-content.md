@@ -363,15 +363,15 @@ Example: Undo action in purpose attribute with valueless property as value, and 
 </ul>
 </td>
 </tr>
-<th>Support for diffrent fetures </th>
+<th>Support for diffrent features </th>
 <td>
 <ul>
-<li>only supports ome featues </li>
+<li>only supports ome features </li>
 </ul>
 </td>
 <td>
 <ul>
-<li>no idea how to support for  text values. How to implement larger context such as symbol without making the modle untestable</li>
+<li>no idea how to support for  text values. How to implement larger context such as symbol without making the model untestable</li>
 </ul>
 </td>
 </tr>
@@ -402,6 +402,7 @@ Example: Undo action as native feature of button element in HTML
 <li>Large set of new features being asked to add.</li>
 <li>Potential for token collision between personalization features and other existing or contemplated features.</li>
 <li>Only supported on host languages which have negotiated this approach.</li>
+<li>(CL?) Can't support multiple properties on same element unless allowing token lists which is more complex to support.</li>
 </ul>
 </td>
 </tr>
@@ -418,6 +419,7 @@ Example: Undo action as native feature of button element in HTML
 <li>Potential confusion between personalization and other aspects of the host language.</li>
 <li>Different host languages could support personalization in different ways, or even different subsets.</li>
 <li>Personalization not available for host languages that haven't accepted this approach.</li>
+<li>(CL?) Supporting multiple properties on the same element more difficult.</li>
 </ul>
 </td>
 </tr>
@@ -434,15 +436,15 @@ Example: Undo action as native feature of button element in HTML
 </ul>
 </td>
 </tr>
-<th>Support for diffrent fetures </th>
+<th>Support for diffrent features </th>
 <td>
 <ul>
-<li>support for negotiate d featues</li>
+<li>support for negotiated features</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>many fetures are likly to not be supported</li>
+<li>many features are likly to not be supported</li>
 </ul>
 </td>
 </tr>
