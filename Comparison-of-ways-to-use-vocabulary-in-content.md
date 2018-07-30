@@ -137,7 +137,7 @@ Example: Action property in HTML using HTML Microdata
 </td>
 </tr>
 <tr>
-<th>Support for diffrent fetures </th>
+<th>Support for diffrent features</th>
 <td>
 <ul>
 <li>more support sting terms and value pairs  </li>
@@ -402,7 +402,7 @@ Example: Undo action as native feature of button element in HTML
 <li>Large set of new features being asked to add.</li>
 <li>Potential for token collision between personalization features and other existing or contemplated features.</li>
 <li>Only supported on host languages which have negotiated this approach.</li>
-<li>(CL?) Can't support multiple properties on same element unless allowing token lists which is more complex to support.</li>
+</li>
 </ul>
 </td>
 </tr>
@@ -412,6 +412,7 @@ Example: Undo action as native feature of button element in HTML
 <ul>
 <li>Not using features that seem ancillary to the main language.</li>
 <li>Makes personalization more mainstream.</li>
+<li>(CL?) Supports multiple properties on the same element</li>
 </ul>
 </td>
 <td>
@@ -419,7 +420,7 @@ Example: Undo action as native feature of button element in HTML
 <li>Potential confusion between personalization and other aspects of the host language.</li>
 <li>Different host languages could support personalization in different ways, or even different subsets.</li>
 <li>Personalization not available for host languages that haven't accepted this approach.</li>
-<li>(CL?) Supporting multiple properties on the same element more difficult.</li>
+<li>(CL?) Supports multiple properties on the same element</li>
 </ul>
 </td>
 </tr>
