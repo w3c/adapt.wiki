@@ -3,18 +3,22 @@
 general
 * implemetion issue
 * respond to issues
+
 explainer
 * redo implemetion 
 * Introduction
 * Usecases
+
 Module 1
 * redo implemetion 
 * Introduction
 * Usecases
+
 Module 2 
 * Introduction
 * Usecases
 * Agree on terms
+
 Module 3 
 * Introduction
 * Usecases
