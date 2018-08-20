@@ -1,28 +1,26 @@
 
-## For October 2018
+## For 11th - 16th October 2018
+(request to apa sent 
 general
 * implemetion issue
 * respond to issues
+* Usecases from all moved to the requirments documet - michael (deadline  sept 7) 
 
 explainer
+* redo implemetion (mature draft)
+* Introduction - michael (deadline  sept 7) 
+
+Module 1 (mature draft)
 * redo implemetion 
-* Introduction
-* Usecases
+* Introduction- michael (deadline  sept 7) 
 
-Module 1
-* redo implemetion 
-* Introduction
-* Usecases
+Module 2 (early draft)
+* Introduction - michael (deadline  sept 7) 
+* Agree on terms 
 
-Module 2 
-* Introduction
-* Usecases
-* Agree on terms
-
-Module 3 
-* Introduction
-* Usecases
-* Agree on terms
+Module 3 (early draft)
+* Introduction - michael (deadline  sept 7) 
+* Agree on terms 
 
 
 ## previous publications
