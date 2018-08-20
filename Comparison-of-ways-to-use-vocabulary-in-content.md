@@ -37,6 +37,7 @@ Example: Action property in HTML using RDFa with prefix
 <td>
 <ul>
 <li>Not supported if RDFa not supported by host language.</li>
+<li>Weak multi platform support. Not well bound to the DOM and can not support simple implementations such as  CSS selectors or media queries.</li>
 </ul>
 </td>
 </tr>
@@ -52,6 +53,8 @@ Example: Action property in HTML using RDFa with prefix
 <ul>
 <li>Complex to author, requires several attributes to add a simple property.</li>
 <li>Default subject is the page, more complex to annotate an element in the page.</li>
+
+<li>Authors have a lot more attributes to fill in. This also adds to the likelyhood of errors.</li>
 </ul>
 </td>
 </tr>
@@ -109,6 +112,7 @@ Example: Action property in HTML using HTML Microdata
 <td>
 <ul>
 <li>Only supported by HTML.</li>
+<li>Weak multi-platform support. Not well bound to the DOM and can not support simple implementations such as  CSS selectors or media queries.</li>
 </ul>
 </td>
 </tr>
@@ -122,6 +126,8 @@ Example: Action property in HTML using HTML Microdata
 <td>
 <ul>
 <li>Somewhat complex to implement, requires several attributes to attach a simple property.</li>
+
+<li>Authors have a lot more attributes to fill in. This also adds to the likelyhood of errors.</li>
 </ul>
 </td>
 </tr>
@@ -177,6 +183,7 @@ Example: Undo action with aria attribute
 <ul>
 <li>Not supported if ARIA in general not supported.</li>
 <li>Not an available option if the ARIA WG does not accept the vocabulary as part of ARIA.</li>
+<li>ARIA WG is unlikely to accept anything that is not part of their current direction including mapping the the accessibility API of the operating system and not changing the interface. They may accept compatible parts such as additional landmark roles. </li>
 </ul>
 </td>
 </tr>
@@ -186,11 +193,13 @@ Example: Undo action with aria attribute
 <ul>
 <li>Relatively simple to author, one attribute per property.</li>
 <li>Authors interested in accessibility may already be familiar with ARIA.</li>
+
 </ul>
 </td>
 <td>
 <ul>
 <li>Potential confusion with other ARIA features.</li>
+<li>Authors have a lot more attributes to fill in. This also adds to the likelyhood of errors.</li>
 </ul>
 </td>
 </tr>
@@ -245,7 +254,7 @@ Example: Undo action with aui attribute
 </td>
 <td>
 <ul>
-<li>Requires explicit support from host language maintainer to add in a valid way.</li>
+<li>Requires explicit support from host language maintainer to add in a valid way and discusion with web platforms.</li>
 <li>Requires negotiation with maintainers of each host language.</li>
 </ul>
 </td>
@@ -261,6 +270,7 @@ Example: Undo action with aui attribute
 <td>
 <ul>
 <li>Another set of accessibility-specific prefixed attributes.</li>
+<li>Authors have a lot more attributes to fill in. This also adds to the likelyhood of errors.</li>
 </ul>
 </td>
 </tr>
@@ -372,6 +382,84 @@ Example: Undo action in purpose attribute with valueless property as value, and 
 <td>
 <ul>
 <li>no idea how to support for  text values. How to implement larger context such as symbol without making the model untestable</li>
+</ul>
+</td>
+</tr>
+</tbody>
+</table>
+
+## value pairs
+
+Apply  properties to content via values of a value pairs , such as  clarificationType = "easylang", ClarificationValue= "xyz "
+
+<table>
+<thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
+<tbody>
+<tr>
+<th>Host Languages</th>
+<td>
+<ul>
+<li>Easier to support adding one attribute than many.</li>
+</ul>
+</td>
+<td>
+<ul>
+
+<li>Still requires negotiation of the new attribute.</li>
+<li>Must be negotiated for each host language.</li>
+<li>Can't support multiple properties on same element unless allowing token lists which is more complex to support.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<th>Authors</th>
+<td>
+<ul>
+<li>Relatively easy to support a single attribute.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>this is slightly  more compex then filling in a value to an attribute so it does add barria to entry (but not as much as rdf-a or microdata.</li>
+<li>Supporting multiple properties on the same element more difficult.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<th>User Agents</th>
+<td>
+<ul>
+<li>Only one attribute to support.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Potentially more complicated attribute value parsing (slightly).</li>
+</ul>
+</td>
+</tr>
+<tr>
+<th>User Agents</th>
+<td>
+<ul>
+<li>Only simple attribute recognition required.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Potential confusion handling attributes since aria- attributes generally trigger accessibility API mapping response.</li>
+</ul>
+</td>
+</tr>
+<th>Support for diffrent features </th>
+<td>
+<ul>
+<li></li>
+</ul>
+</td>
+<td>
+<ul>
+<li>only supports one value pair per element</li>
 </ul>
 </td>
 </tr>
