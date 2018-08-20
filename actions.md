@@ -1,3 +1,27 @@
+
+## For October 2018
+general
+* implemetion issue
+* respond to issues
+explainer
+* redo implemetion 
+* Introduction
+* Usecases
+Module 1
+* redo implemetion 
+* Introduction
+* Usecases
+Module 2 
+* Introduction
+* Usecases
+* Agree on terms
+Module 3 
+* Introduction
+* Usecases
+* Agree on terms
+
+
+## previous publications
 For module 1
 
 * done] ACTION: becky review and add example to A.3
