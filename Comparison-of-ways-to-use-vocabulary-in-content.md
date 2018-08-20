@@ -399,7 +399,7 @@ Apply  properties to content via values of a value pairs , such as  clarificatio
 <th>Host Languages</th>
 <td>
 <ul>
-<li>Easier to support adding one attribute than many.</li>
+<li>Easier to support adding two attributes than many.</li>
 </ul>
 </td>
 <td>
@@ -429,25 +429,12 @@ Apply  properties to content via values of a value pairs , such as  clarificatio
 <th>User Agents</th>
 <td>
 <ul>
-<li>Only one attribute to support.</li>
+<li>Only two attributes to support.</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>Potentially more complicated attribute value parsing (slightly).</li>
-</ul>
-</td>
-</tr>
-<tr>
-<th>User Agents</th>
-<td>
-<ul>
-<li>Only simple attribute recognition required.</li>
-</ul>
-</td>
-<td>
-<ul>
-<li>Potential confusion handling attributes since aria- attributes generally trigger accessibility API mapping response.</li>
+<li>Potentially more complicated attribute value parsing (for example CSS selectors become more complex).</li>
 </ul>
 </td>
 </tr>
