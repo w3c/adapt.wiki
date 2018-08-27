@@ -462,7 +462,7 @@ Example: Undo action as native feature of button element in HTML
 ```html
 <button type="undo">Revert</button>
 ```
-
+We discussed having this as a long term goal and making an additional note on how the vocablary could b supported in host languages. However we do not expect to achive the full usecases in the native hosts and we will need implemention before we go to groups like HTML. 
 <table>
 <thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
 <tbody>
