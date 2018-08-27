@@ -495,7 +495,6 @@ Example: Undo action as native feature of button element in HTML
 <li>Potential confusion between personalization and other aspects of the host language.</li>
 <li>Different host languages could support personalization in different ways, or even different subsets.</li>
 <li>Personalization not available for host languages that haven't accepted this approach.</li>
-<li>(CL?) Supports multiple properties on the same element</li>
 </ul>
 </td>
 </tr>
