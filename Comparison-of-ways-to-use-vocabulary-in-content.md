@@ -337,13 +337,14 @@ Example: Undo action in purpose attribute with valueless property as value, and 
 <th>Authors</th>
 <td>
 <ul>
-<li>Relatively easy to support a single attribute.</li>
+<li>Maybe relatively easy to support a single attribute.</li>
 </ul>
 </td>
 <td>
 <ul>
 <li>Large set of values required for the attribute could be difficult to remember.</li>
 <li>Supporting multiple properties on the same element more difficult.</li>
+<li>We have seen implemetions get confuced when an attribute is overoaded and they do it incorrectly (As happened with our first implementions).</li>
 </ul>
 </td>
 </tr>
@@ -528,6 +529,7 @@ Example: Undo action as native feature of button element in HTML
 </table>
 
 # External Implementations 
+**Resolved (27/08/2018) that this discussion is not needed to decide how to put vocabulary in content. However, it should be discussed later and there is a request for clear usecases and demo implementations.**
 
 Decouples semantics from the DOM/presentation layer
 
