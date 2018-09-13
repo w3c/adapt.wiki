@@ -749,6 +749,16 @@ The table below compares approaches by various characteristics. The comparison i
 					<td>x</td>
 			<td>x</td>
 		</tr>
+				<tr>
+					<th>Likely stable approach not requiring later change to authored content</th>
+					<td>x</td>
+					<td>x</td>
+					<td>x</td>
+					<td></td>
+					<td>x</td>
+					<td>x</td>
+					<td>x</td>
+				</tr>
 	</tbody>
 </table>
 
