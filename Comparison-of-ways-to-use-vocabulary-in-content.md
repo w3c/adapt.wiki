@@ -74,7 +74,7 @@ Example: Action property in HTML using RDFa with prefix
 </td>
 </tr>
 <tr>
-<th>Support for diffrent fetures </th>
+<th>Support for different fetures </th>
 <td>
 <ul>
 <li>support sting terms and value pairs  eg: meta property="og:title" content="The Trouble with Bob"  - HTML only allows the content attribute on the meta element.  </li>
@@ -143,7 +143,7 @@ Example: Action property in HTML using HTML Microdata
 </td>
 </tr>
 <tr>
-<th>Support for diffrent features</th>
+<th>Support for different features</th>
 <td>
 <ul>
 <li>more support sting terms and value pairs  </li>
@@ -216,7 +216,7 @@ Example: Undo action with aria attribute
 </ul>
 </td>
 </tr>
-<th>Support for diffrent fetures </th>
+<th>Support for different fetures </th>
 <td>
 <ul>
 <li>full support as we define it  </li>
@@ -374,15 +374,15 @@ Example: Undo action in purpose attribute with valueless property as value, and 
 </ul>
 </td>
 </tr>
-<th>Support for diffrent features </th>
+<th>Support for different features </th>
 <td>
 <ul>
-<li>only supports ome features </li>
+<li>only supports some features </li>
 </ul>
 </td>
 <td>
 <ul>
-<li>no idea how to support for  text values. How to implement larger context such as symbol without making the model untestable</li>
+<li>no idea how to support for text values. How to implement larger context such as symbol without making the model untestable</li>
 </ul>
 </td>
 </tr>
@@ -391,7 +391,7 @@ Example: Undo action in purpose attribute with valueless property as value, and 
 
 ## value pairs
 
-Apply  properties to content via values of a value pairs , such as  clarificationType = "easylang", ClarificationValue= "xyz "
+Apply  properties to content via values of a value pairs , such as  clarificationType = "easylang", clarificationValue= "xyz "
 
 <table>
 <thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
@@ -416,13 +416,13 @@ Apply  properties to content via values of a value pairs , such as  clarificatio
 <th>Authors</th>
 <td>
 <ul>
-<li>Relatively easy to support a single attribute.</li>
+<li>Relatively easy to support a pair of attributes.</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>this is slightly  more compex then filling in a value to an attribute so it does add barria to entry (but not as much as rdf-a or microdata.</li>
-<li>Supporting multiple properties on the same element more difficult.</li>
+<li>More complex than single attribute.</li>
+<li>May not be feasible to support multiple properties on the same element.</li>
 </ul>
 </td>
 </tr>
@@ -439,7 +439,7 @@ Apply  properties to content via values of a value pairs , such as  clarificatio
 </ul>
 </td>
 </tr>
-<th>Support for diffrent features </th>
+<th>Support for different features. </th>
 <td>
 <ul>
 <li></li>
@@ -447,7 +447,7 @@ Apply  properties to content via values of a value pairs , such as  clarificatio
 </td>
 <td>
 <ul>
-<li>only supports one value pair per element</li>
+<li>Only supports one value pair per element</li>
 </ul>
 </td>
 </tr>
@@ -512,7 +512,7 @@ We discussed having this as a long term goal and making an additional note on ho
 </ul>
 </td>
 </tr>
-<th>Support for diffrent features </th>
+<th>Support for different features </th>
 <td>
 <ul>
 <li>support for negotiated features</li>
@@ -526,6 +526,230 @@ We discussed having this as a long term goal and making an additional note on ho
 </tr>
 
 </tbody>
+</table>
+
+## Overall Summary
+
+The table below compares approaches by various characteristics. The comparison is over-simplified to allow a binary "yes / no" for each feature, to facilitate overall coverage grokking. Features are worded, sometimes awkwardly, to result in a positive outcome being the one that gets an X for the feature.
+
+<table>
+	<thead>
+		<tr>
+			<th>Feature</th>
+			<th>RDFa</th>
+			<th>Microdata</th>
+			<th>aria-</th>
+			<th>aui-</th>
+			<th>attribute</th>
+					<th>attribute pair</th>
+			<th>native</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<th colspan="8">Authoring</th>
+		</tr>
+		<tr>
+			<th>Easy to author</th>
+			<td></td>
+			<td></td>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+					<td>x</td>
+			<td>x</td>
+		</tr>
+		<tr>
+			<th>No ambiguity between personalization and other features</th>
+			<td>x</td>
+			<td>x</td>
+			<td></td>
+			<td>x</td>
+			<td>x</td>
+					<td>x</td>
+			<td>x</td>
+		</tr>
+	</tbody>
+	<tbody>
+		<tr>
+			<th colspan="8">User Agents</th>
+		</tr>
+		<tr>
+			<th>Easy for user agents to find properties</th>
+			<td></td>
+			<td></td>
+			<td>x</td>
+			<td>x</td>
+			<td></td>
+					<td>x</td>
+			<td>x</td>
+		</tr>
+		<tr>
+			<th>Simple parsing of values</th>
+			<td></td>
+			<td></td>
+			<td>x</td>
+			<td>x</td>
+			<td></td>
+					<td>x</td>
+			<td>x</td>
+		</tr>
+		<tr>
+			<th>Easy path to support via browser extensions</th>
+			<td></td>
+			<td></td>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+					<td>x</td>
+			<td>x</td>
+		</tr>
+	</tbody>
+	<tbody>
+		<tr>
+			<th colspan="8">Host Languages</th>
+		</tr>
+		<tr>
+			<th>Does not require special host language support</th>
+			<td>x</td>
+			<td>x</td>
+			<td></td>
+			<td></td>
+			<td></td>
+					<td></td>
+			<td>x</td>
+		</tr>
+		<tr>
+			<th>Same approach works in multiple host languages</th>
+			<td></td>
+			<td></td>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+					<td>x</td>
+			<td></td>
+		</tr>
+		<tr>
+			<th>Integration with ARIA</th>
+			<td></td>
+			<td></td>
+			<td>x</td>
+			<td></td>
+			<td></td>
+					<td></td>
+			<td></td>
+		</tr>
+		<tr>
+			<th>Integration with HTML</th>
+			<td></td>
+			<td>x</td>
+			<td></td>
+			<td></td>
+			<td></td>
+					<td></td>
+			<td>x</td>
+		</tr>
+		<tr>
+			<th>Easy extensibility of vocabulary</th>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+					<td>x</td>
+			<td></td>
+		</tr>
+		<tr>
+			<th>Doesn't overload host language with many new features</th>
+			<td>x</td>
+			<td>x</td>
+			<td></td>
+			<td></td>
+			<td>x</td>
+					<td>x</td>
+			<td></td>
+		</tr>
+	</tbody>
+	<tbody>
+		<tr>
+			<th colspan="8">Functionality</th>
+		</tr>
+		<tr>
+			<th>Multiple properties on same element</th>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+			<td></td>
+					<td></td>
+			<td>x</td>
+		</tr>
+		<tr>
+			<th>Integration with other vocabularies</th>
+			<td>x</td>
+			<td>x</td>
+			<td></td>
+			<td></td>
+			<td></td>
+					<td></td>
+			<td></td>
+		</tr>
+		<tr>
+			<th>Likely search engine support for content alternatives</th>
+			<td>x</td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+					<td></td>
+			<td>x</td>
+		</tr>
+		<tr>
+			<th>Multiple properties on different elements working together</th>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+			<td></td>
+					<td></td>
+			<td>x</td>
+		</tr>
+		<tr>
+			<th>Typed value support</th>
+			<td>x</td>
+			<td>x</td>
+			<td></td>
+			<td></td>
+			<td></td>
+					<td></td>
+			<td>x</td>
+		</tr>
+	</tbody>
+	<tbody>
+		<tr>
+			<th colspan="8">Strategy</th>
+		</tr>
+		<tr>
+			<th>Avoid segration of "that accessibility stuff"</th>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+					<td></td>
+			<td>x</td>
+		</tr>
+		<tr>
+			<th>Clear path to joining other W3C personalization efforts</th>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td></td>
+			<td>x</td>
+					<td>x</td>
+			<td>x</td>
+		</tr>
+	</tbody>
 </table>
 
 # External Implementations 
@@ -563,207 +787,3 @@ Taken from [Issue #74](https://github.com/w3c/personalization-semantics/issues/7
 * [VerbNet](https://verbs.colorado.edu/~mpalmer/projects/verbnet.html)
 * [WordNet](https://wordnet.princeton.edu/)
 
-## Overall Summary
-
-The table below compares approaches by various characteristics. The comparison is over-simplified to allow a binary "yes / no" for each feature, to facilitate overall coverage grokking. Features are worded, sometimes awkwardly, to result in a positive outcome being the one that gets an X for the feature.
-
-<table>
-	<thead>
-		<tr>
-			<th>Feature</th>
-			<th>RDFa</th>
-			<th>Microdata</th>
-			<th>aria-</th>
-			<th>aui-</th>
-			<th>attribute</th>
-			<th>native</th>
-		</tr>
-	</thead>
-	<tbody>
-		<tr>
-			<th colspan="7">Authoring</th>
-		</tr>
-		<tr>
-			<th>Easy to author</th>
-			<td></td>
-			<td></td>
-			<td>x</td>
-			<td>x</td>
-			<td>x</td>
-			<td>x</td>
-		</tr>
-		<tr>
-			<th>No ambiguity between personalization and other features</th>
-			<td>x</td>
-			<td>x</td>
-			<td></td>
-			<td>x</td>
-			<td>x</td>
-			<td>x</td>
-		</tr>
-	</tbody>
-	<tbody>
-		<tr>
-			<th colspan="7">User Agents</th>
-		</tr>
-		<tr>
-			<th>Easy for user agents to find properties</th>
-			<td></td>
-			<td></td>
-			<td>x</td>
-			<td>x</td>
-			<td></td>
-			<td>x</td>
-		</tr>
-		<tr>
-			<th>Simple parsing of values</th>
-			<td></td>
-			<td></td>
-			<td>x</td>
-			<td>x</td>
-			<td></td>
-			<td>x</td>
-		</tr>
-		<tr>
-			<th>Easy path to support via browser extensions</th>
-			<td></td>
-			<td></td>
-			<td>x</td>
-			<td>x</td>
-			<td>x</td>
-			<td></td>
-		</tr>
-	</tbody>
-	<tbody>
-		<tr>
-			<th colspan="7">Host Languages</th>
-		</tr>
-		<tr>
-			<th>Does not require special host language support</th>
-			<td>x</td>
-			<td>x</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td>x</td>
-		</tr>
-		<tr>
-			<th>Same approach works in multiple host languages</th>
-			<td></td>
-			<td></td>
-			<td>x</td>
-			<td>x</td>
-			<td>x</td>
-			<td></td>
-		</tr>
-		<tr>
-			<th>Integration with ARIA</th>
-			<td></td>
-			<td></td>
-			<td>x</td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<th>Integration with HTML</th>
-			<td></td>
-			<td>x</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td>x</td>
-		</tr>
-		<tr>
-			<th>Easy extensibility of vocabulary</th>
-			<td>x</td>
-			<td>x</td>
-			<td>x</td>
-			<td>x</td>
-			<td>x</td>
-			<td></td>
-		</tr>
-		<tr>
-			<th>Doesn't overload host language with many new features</th>
-			<td>x</td>
-			<td>x</td>
-			<td></td>
-			<td></td>
-			<td>x</td>
-			<td></td>
-		</tr>
-	</tbody>
-	<tbody>
-		<tr>
-			<th colspan="7">Functionality</th>
-		</tr>
-		<tr>
-			<th>Multiple properties on same element</th>
-			<td>x</td>
-			<td>x</td>
-			<td>x</td>
-			<td>x</td>
-			<td></td>
-			<td>x</td>
-		</tr>
-		<tr>
-			<th>Integration with other vocabularies</th>
-			<td>x</td>
-			<td>x</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-		</tr>
-		<tr>
-			<th>Likely search engine support for content alternatives</th>
-			<td>x</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td>x</td>
-		</tr>
-		<tr>
-			<th>Multiple properties on different elements working together</th>
-			<td>x</td>
-			<td>x</td>
-			<td>x</td>
-			<td>x</td>
-			<td></td>
-			<td>x</td>
-		</tr>
-		<tr>
-			<th>Typed value support</th>
-			<td>x</td>
-			<td>x</td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td>x</td>
-		</tr>
-	</tbody>
-	<tbody>
-		<tr>
-			<th colspan="7">Strategy</th>
-		</tr>
-		<tr>
-			<th>Avoid segration of "that accessibility stuff"</th>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td>x</td>
-		</tr>
-		<tr>
-			<th>Clear path to joining other W3C personalization efforts</th>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td></td>
-			<td>x</td>
-			<td>x</td>
-		</tr>
-	</tbody>
-</table>
