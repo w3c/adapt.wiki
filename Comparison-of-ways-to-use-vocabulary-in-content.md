@@ -532,6 +532,8 @@ We discussed having this as a long term goal and making an additional note on ho
 
 The table below compares approaches by various characteristics. The comparison is over-simplified to allow a binary "yes / no" for each feature, to facilitate overall coverage grokking. Features are worded, sometimes awkwardly, to result in a positive outcome being the one that gets an X for the feature.
 
+###Michaels table
+
 <table>
 	<thead>
 		<tr>
@@ -761,6 +763,101 @@ The table below compares approaches by various characteristics. The comparison i
 				</tr>
 	</tbody>
 </table>
+
+###Lisas t'able
+
+<table>
+	<thead>
+		<tr>
+			<th>issue</th>
+			<th>RDFa</th>
+			<th>Microdata</th>
+			<th>aria-</th>
+			<th>aui-</th>
+			<th>attribute</th>
+					<th>attribute pair</th>
+			<th>native</th>
+		</tr>
+	</thead>
+	<tbody>
+		<tr>
+			<th colspan="8">require explicit support from host language</th>
+			<td></td>
+					<td></td>
+					<td>x - via aria</td>
+					<td>x </td>
+					<td>x</td>
+					<td>x</td>
+					<td></td>
+		</tr>
+	<tr>
+			<th colspan="8">bound to the dom - so will work with easy user agents like css</th>
+			
+					<td></td>
+					<td></td>
+					<td>x</td>
+					<td>x</td>
+					<td>mid</td>
+					<td>mid</td>
+                                       <td>x</td>
+		</tr>
+	<tr>
+			<th colspan="8">multi platform support</th>
+			<td></td>
+					<td></td>
+					<td>x</td>
+					<td>x</td>
+					<td>x</td>
+					<td>x</td>
+					<td>x</td>
+		</tr>
+	<tr>
+			<th colspan="8">authors - mistake prone</th>
+			                 <td>XX</td>
+					<td>xx</td>
+					<td></td>
+					<td></td>
+					<td>x</td>
+					<td>x</td>
+					<td></td>
+		</tr>
+	<tr>
+			<th colspan="8">author effort</th>
+			                <td>xx</td>
+					<td>xx</td>
+					<td>x</td>
+					<td>x</td>
+					<td></td>
+					<td>x</td>
+					<td>x</td>
+		</tr>
+	<tr>
+			<th colspan="8">user agent error prone</th>
+			                <td>xx</td>
+					<td>xx</td>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+		</tr>
+
+	<tr>
+			<th colspan="8">full feture support</th>
+			                <td></td>
+					<td></td>
+					<td>theroticaly possibe</td>
+					<td>XX</td>
+					<td>with pairs</td>
+					<td>X</td>
+					<td>theroticaly possibe</td>
+		</tr>
+
+
+	</tbody>
+</table>
+	
+
 
 # External Implementations 
 **Resolved (27/08/2018) that this discussion is not needed to decide how to put vocabulary in content. However, it should be discussed later and there is a request for clear usecases and demo implementations.**
