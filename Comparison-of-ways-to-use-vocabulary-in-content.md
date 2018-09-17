@@ -393,6 +393,8 @@ Example: Undo action in purpose attribute with valueless property as value, and 
 
 Apply all properties to content via values of a single new attribute, placeholder name `purpose`. To accomodatge the different types of values (which can be one of "string value", "token" (from a fixed list), or "URI") using notation similar to inline CSS. While a completely new idea, text strings would be enclosed in () as part of the proposed new notation, and urls would borrow from the same pattern as CSS: <code> url('path to file')</code> with or without the single '.
 
+This idea was informed, in part, by an idea that has floated around W3C for at least 5 or 6 years, and documented at the following blog post: [Cascading Attribute Sheets](https://www.xanthir.com/blog/b4K_0)
+
 Example: Undo action in purpose attribute with concatenated values
 ```html
 <button purpose="action:undo; easylang:(Undo)">Return to the previous design</button>
