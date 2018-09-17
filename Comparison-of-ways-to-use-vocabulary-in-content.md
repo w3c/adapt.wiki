@@ -781,9 +781,8 @@ The table below compares approaches by various characteristics. The comparison i
 	
 		<tr>
 		<th>require explicit support from host language</th>
-		<td> </td>
-	<td> </td>
-		<td>x - via aria</td>
+		<td> </td><td> </td>
+<td>x - via aria</td>
 		<td>x </td>
 		<td>x</td>
 		<td>x</td>
