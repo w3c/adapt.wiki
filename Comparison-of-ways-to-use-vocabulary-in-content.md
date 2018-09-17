@@ -768,7 +768,7 @@ The table below compares approaches by various characteristics. The comparison i
 ### Lisa's table
 
 <table>
-		<tr>
+		<thead><tr>
 		<th>issue</th>
 		<th>RDFa</th>
 		<th>Microdata</th>
@@ -777,8 +777,8 @@ The table below compares approaches by various characteristics. The comparison i
 		<th>attribute</th>
 		<th>attribute pair</th>
 		<th>native</th>
-		</tr>
-	
+		</tr></thead>
+		<tbody>
 		<tr>
 		<th>require explicit support from host language</th>
 		<td> </td><td> </td>
@@ -849,6 +849,7 @@ The table below compares approaches by various characteristics. The comparison i
 		<td>X</td>
 		<td>theroticaly possibe</td>
 		</tr>
+	</tbody>
 </table>
 	
 
