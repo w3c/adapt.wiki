@@ -768,91 +768,88 @@ The table below compares approaches by various characteristics. The comparison i
 ### Lisa's table
 
 <table>
-	
 		<tr>
-			<th>issue</th>
-			<th>RDFa</th>
-			<th>Microdata</th>
-			<th>aria-</th>
-			<th>aui-</th>
-			<th>attribute</th>
-					<th>attribute pair</th>
-			<th>native</th>
+		<th>issue</th>
+		<th>RDFa</th>
+		<th>Microdata</th>
+		<th>aria-</th>
+		<th>aui-</th>
+		<th>attribute</th>
+		<th>attribute pair</th>
+		<th>native</th>
 		</tr>
 	
 		<tr>
-			<th >require explicit support from host language</th>
-			<td></td>
-					<td></td>
-					<td>x - via aria</td>
-					<td>x </td>
-					<td>x</td>
-					<td>x</td>
-					<td></td>
+		<th>require explicit support from host language</th>
+		<td> </td>
+	<td> </td>
+		<td>x - via aria</td>
+		<td>x </td>
+		<td>x</td>
+		<td>x</td>
+		<td> </td>
 		</tr>
 	<tr>
-			<th>bound to the dom - so will work with easy user agents like css</th>
-			
-					<td></td>
-					<td></td>
-					<td>x</td>
-					<td>x</td>
-					<td>mid</td>
-					<td>mid</td>
-                                       <td>x</td>
+	<th>bound to the dom - so will work with easy user agents like css</th>
+		<td> </td>
+		<td> </td>
+		<td>x</td>
+		<td>x</td>
+		<td>mid</td>
+		<td>mid</td>
+<td>x</td>
 		</tr>
 	<tr>
 			<th >multi platform support</th>
-			<td></td>
-					<td></td>
-					<td>x</td>
-					<td>x</td>
-					<td>x</td>
-					<td>x</td>
-					<td>x</td>
+			<td> </td>
+			<td> </td>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
+			<td>x</td>
 		</tr>
 	<tr>
-			<th >authors - mistake prone</th>
-			                 <td>XX</td>
-					<td>xx</td>
-					<td></td>
-					<td></td>
-					<td>x</td>
-					<td>x</td>
-					<td></td>
+			<th>authors - mistake prone</th>
+	                 <td>XX</td>
+			<td>xx</td>
+			<td> </td>
+			<td> </td>
+			<td>x</td>
+			<td>x</td>
+			<td> </td>
 		</tr>
 	<tr>
-			<th >author effort</th>
-			                <td>xx</td>
-					<td>xx</td>
-					<td>x</td>
-					<td>x</td>
-					<td></td>
-					<td>x</td>
-					<td>x</td>
+			<th>author effort</th>
+	                <td>xx</td>
+			<td>xx</td>
+			<td>x</td>
+			<td>x</td>
+			<td> </td>
+			<td>x</td>
+			<td>x</td>
 		</tr>
 	<tr>
-			<th >user agent error prone</th>
-			                <td>xx</td>
-					<td>xx</td>
-					<td></td>
-					<td></td>
-					<td></td>
-					<td></td>
-					<td></td>
+			<th>user agent error prone</th>
+	                <td>xx</td>
+			<td>xx</td>
+			<td> </td>
+			<td> </td>
+			<td> </td>
+			<td> </td>
+			<td> </td>
 		</tr>
 
 	<tr>
-			<th >full feture support</th>
-			                <td></td>
-					<td></td>
-					<td>theroticaly possibe</td>
-					<td>XX</td>
-					<td>with pairs</td>
-					<td>X</td>
-					<td>theroticaly possibe</td>
+		<th>full feture support</th>
+                <td> </td>
+		<td> </td>
+		<td>theroticaly possibe</td>
+		<td>XX</td>
+		<td>with pairs</td>
+		<td>X</td>
+		<td>theroticaly possibe</td>
 		</tr>
-
 </table>
 	
 
