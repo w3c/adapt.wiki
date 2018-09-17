@@ -768,7 +768,7 @@ The table below compares approaches by various characteristics. The comparison i
 ### Lisa's table
 
 <table>
-	<thead>
+	
 		<tr>
 			<th>issue</th>
 			<th>RDFa</th>
@@ -779,10 +779,9 @@ The table below compares approaches by various characteristics. The comparison i
 					<th>attribute pair</th>
 			<th>native</th>
 		</tr>
-	</thead>
-	<tbody>
+	
 		<tr>
-			<th colspan="8">require explicit support from host language</th>
+			<th >require explicit support from host language</th>
 			<td></td>
 					<td></td>
 					<td>x - via aria</td>
@@ -792,7 +791,7 @@ The table below compares approaches by various characteristics. The comparison i
 					<td></td>
 		</tr>
 	<tr>
-			<th colspan="8">bound to the dom - so will work with easy user agents like css</th>
+			<th>bound to the dom - so will work with easy user agents like css</th>
 			
 					<td></td>
 					<td></td>
@@ -803,7 +802,7 @@ The table below compares approaches by various characteristics. The comparison i
                                        <td>x</td>
 		</tr>
 	<tr>
-			<th colspan="8">multi platform support</th>
+			<th >multi platform support</th>
 			<td></td>
 					<td></td>
 					<td>x</td>
@@ -813,7 +812,7 @@ The table below compares approaches by various characteristics. The comparison i
 					<td>x</td>
 		</tr>
 	<tr>
-			<th colspan="8">authors - mistake prone</th>
+			<th >authors - mistake prone</th>
 			                 <td>XX</td>
 					<td>xx</td>
 					<td></td>
@@ -823,7 +822,7 @@ The table below compares approaches by various characteristics. The comparison i
 					<td></td>
 		</tr>
 	<tr>
-			<th colspan="8">author effort</th>
+			<th >author effort</th>
 			                <td>xx</td>
 					<td>xx</td>
 					<td>x</td>
@@ -833,7 +832,7 @@ The table below compares approaches by various characteristics. The comparison i
 					<td>x</td>
 		</tr>
 	<tr>
-			<th colspan="8">user agent error prone</th>
+			<th >user agent error prone</th>
 			                <td>xx</td>
 					<td>xx</td>
 					<td></td>
@@ -844,7 +843,7 @@ The table below compares approaches by various characteristics. The comparison i
 		</tr>
 
 	<tr>
-			<th colspan="8">full feture support</th>
+			<th >full feture support</th>
 			                <td></td>
 					<td></td>
 					<td>theroticaly possibe</td>
@@ -854,8 +853,6 @@ The table below compares approaches by various characteristics. The comparison i
 					<td>theroticaly possibe</td>
 		</tr>
 
-
-	</tbody>
 </table>
 	
 
