@@ -764,7 +764,8 @@ The table below compares approaches by various characteristics. The comparison i
 	</tbody>
 </table>
 
-###Lisas t'able
+
+### Lisa's table
 
 <table>
 	<thead>
