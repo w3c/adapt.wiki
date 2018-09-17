@@ -389,6 +389,101 @@ Example: Undo action in purpose attribute with valueless property as value, and 
 </tbody>
 </table>
 
+## Single Attribute (alernative notation) NEW!
+
+Apply all properties to content via values of a single new attribute, placeholder name `purpose`. To accomodatge the different types of values (which can be one of "string value", "token" (from a fixed list), or "URI") using notation similar to inline CSS. While a completely new idea, text strings would be enclosed in () as part of the proposed new notation, and urls would borrow from the same pattern as CSS: <code> url('path to file') with or without the single '.
+
+Example: Undo action in purpose attribute with concatenated values
+```html
+<button purpose="action:undo; easylang:(Undo)">Return to the previous design</button>
+```
+Example: Form input(s)
+```html
+<input type="text" name="telnum" aria-required="true" purpose="field:password; moreinfo:url(PasswordFAQ.html); symbol:url(images/helpicon.png); importance:critical;"/>
+```
+
+Example: Link to more help (with alternative icon support)
+```html
+<a href="" purpose="destination:help; easylang:(Get Help); messageimportance:critical; symbol:url(images/helpicon.png); extrahelp:url(extrahelp.html);">Still having trouble?</button>
+```
+
+
+
+<table>
+<thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
+<tbody>
+<tr>
+<th>Host Languages</th>
+<td>
+<ul>
+<li>Easier to support adding one attribute than many.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Cramming both properties and values into an attribute value mean a more complex mapping from the vocabulary to language implementation.</li>
+<li>Still requires negotiation of the new attribute.</li>
+<li>Must be negotiated for each host language.</li>
+
+</ul>
+</td>
+</tr>
+<tr>
+<th>Authors</th>
+<td>
+<ul>
+<li>Maybe relatively easy to support a single attribute.</li>
+<li>Replicates common authoring pattern from CSS</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Large set of values/value-pairs required for the attribute could be difficult to remember.</li>
+<li>We have seen implemetions get confuced when an attribute is overoaded and they do it incorrectly (As happened with our first implementions).</li>
+<li>May be difficult to support in WYSIWYG editors
+</ul>
+</td>
+</tr>
+<tr>
+<th>User Agents</th>
+<td>
+<ul>
+<li>Only one attribute to support.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Potentially more complicated attribute value parsing.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<th>User Agents</th>
+<td>
+<ul>
+<li>Only simple attribute recognition required.</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>Potential confusion handling attributes since aria- attributes generally trigger accessibility API mapping response.</li>
+</ul>
+</td>
+</tr>
+<th>Support for different features </th>
+<td>
+<ul>
+<li>only supports some features </li>
+</ul>
+</td>
+<td>
+
+</td>
+</tr>
+</tbody>
+</table>
+
+
 ## value pairs
 
 Apply  properties to content via values of a value pairs , such as  clarificationType = "easylang", clarificationValue= "xyz "
