@@ -399,12 +399,15 @@ Example: Undo action in purpose attribute with concatenated values
 ```
 Example: Form input(s)
 ```html
-<input type="text" name="telnum" aria-required="true" purpose="field:password; moreinfo:url(PasswordFAQ.html); symbol:url(images/helpicon.png); importance:critical;"/>
+<input type="text" name="telnum" aria-required="true" 
+purpose="field:password; moreinfo:url(PasswordFAQ.html); symbol:url(images/helpicon.png); importance:critical;"/>
 ```
 
 Example: Link to more help (with alternative icon support)
 ```html
-<a href="" purpose="destination:help; easylang:(Get Help); messageimportance:critical; symbol:url(images/helpicon.png); extrahelp:url(extrahelp.html);">Still having trouble?</button>
+<a href="" purpose="destination:help; easylang:(Get Help); 
+messageimportance:critical; symbol:url(images/helpicon.png); 
+extrahelp:url(extrahelp.html);">Still having trouble?</button>
 ```
 
 
