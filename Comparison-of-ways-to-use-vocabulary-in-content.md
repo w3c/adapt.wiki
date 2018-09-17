@@ -391,24 +391,26 @@ Example: Undo action in purpose attribute with valueless property as value, and 
 
 ## Single Attribute (alternative notation) NEW!
 
-Apply all properties to content via values of a single new attribute, placeholder name `purpose`. To accomodatge the different types of values (which can be one of "string value", "token" (from a fixed list), or "URI") using notation similar to inline CSS. While a completely new idea, text strings would be enclosed in () as part of the proposed new notation, and urls would borrow from the same pattern as CSS: <code> url('path to file')</code> with or without the single '.
+Apply all properties to content via values of a single new attribute, placeholder name `purpose`. 
+
+To accommodate the different types of values (which can be one of "string value", "token" (from a fixed list), or "URI"), this ideas proposes to use notation similar to inline CSS. While a completely new idea, text strings would be enclosed in ('text string') as part of the proposed new notation, and urls would borrow from the same pattern as CSS: <code> url('path to file')</code>; in either instance with or without the single '.
 
 Example: Undo action in purpose attribute with concatenated values
 ```html
-<button purpose="action:undo; easylang:(Undo)">Return to the previous design</button>
+<button purpose="action:undo; easylang:('Undo')">Return to the previous design</button>
 ```
 Example: Form input(s)
 ```html
 <input type="text" name="telnum" aria-required="true" 
-purpose="field:password; moreinfo:url(PasswordFAQ.html); 
-symbol:url(images/helpicon.png); importance:critical;"/>
+purpose="field:password; moreinfo:url('PasswordFAQ.html'); 
+symbol:url('images/helpicon.png'); importance:critical;"/>
 ```
 
 Example: Link to more help (with alternative icon support)
 ```html
-<a href="" purpose="destination:help; easylang:(Get Help); 
-messageimportance:critical; symbol:url(images/helpicon.png); 
-extrahelp:url(extrahelp.html);">Still having trouble?</button>
+<a href="" purpose="destination:help; easylang:('Get Help'); 
+messageimportance:critical; symbol:url('images/helpicon.png'); 
+extrahelp:url('extrahelp.html');">Still having trouble?</button>
 ```
 
 
