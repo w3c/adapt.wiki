@@ -839,17 +839,16 @@ The table below compares approaches by various characteristics. The comparison i
 			<td> </td>
 		</tr>
 
-	<tr>
-		<th>full feture support</th>
-                <td> </td>
-		<td> </td>
-		<td>theroticaly possibe</td>
-		<td>XX</td>
-		<td>with pairs</td>
-		<td>X</td>
-		<td>theroticaly possibe</td>
-		</tr>
-	</tbody>
+<tr><th>full feture support</th>
+<td> </td>
+<td> </td>
+<td>theroticaly possibe</td>
+<td>XX</td>
+<td>with pairs</td>
+<td>X</td>
+<td>theroticaly possibe</td>
+</tr>
+</tbody>
 </table>
 	
 
