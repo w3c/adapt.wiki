@@ -400,7 +400,8 @@ Example: Undo action in purpose attribute with concatenated values
 Example: Form input(s)
 ```html
 <input type="text" name="telnum" aria-required="true" 
-purpose="field:password; moreinfo:url(PasswordFAQ.html); symbol:url(images/helpicon.png); importance:critical;"/>
+purpose="field:password; moreinfo:url(PasswordFAQ.html); 
+symbol:url(images/helpicon.png); importance:critical;"/>
 ```
 
 Example: Link to more help (with alternative icon support)
