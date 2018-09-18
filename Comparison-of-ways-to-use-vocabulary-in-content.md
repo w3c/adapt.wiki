@@ -460,6 +460,7 @@ extrahelp:url('extrahelp.html');">Still having trouble?</button>
 <td>
 <ul>
 <li>Potentially more complicated attribute value parsing.</li>
+<li>slow performance due to parsing.</li>
 </ul>
 </td>
 </tr>
@@ -467,12 +468,15 @@ extrahelp:url('extrahelp.html');">Still having trouble?</button>
 <th>User Agents</th>
 <td>
 <ul>
-<li>Only simple attribute recognition required.</li>
+<li>Only simple? attribute recognition required.</li>\
+
 </ul>
 </td>
 <td>
 <ul>
-<li>Potential confusion handling attributes since aria- attributes generally trigger accessibility API mapping response.</li>
+<li>Potential confusion handling attributes since aria- attributes generally trigger accessibility API mapping response.
+<li>attribute parsing required. not all implmentions may support this</li>
+</li>
 </ul>
 </td>
 </tr>
