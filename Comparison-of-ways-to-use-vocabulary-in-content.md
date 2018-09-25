@@ -568,6 +568,80 @@ Example: Undo action as native feature of button element in HTML
 <button type="undo">Revert</button>
 ```
 We discussed having this as a long term goal and making an additional note on how the vocablary could b supported in host languages. However we do not expect to achive the full usecases in the native hosts and we will need implemention before we go to groups like HTML. 
+
+
+## New Example showing AUI-Attributes, Single AUI Attribute+microSyntax and 3 AUI Attributes
+
+This is a contribed example of how a form might be marked up to allow for personalization.  Here we show different possible approaches.  With reference to the original form without any markup, the following examples all use the same personalization semantics:
+
+* EasyLang: Replace Given name with "First name"
+* EasyLang: Replace Surname with "Last name"
+* EasyLang: Replace Revert with "Clear Information"
+* EasyLang: Replace Submit with "Send Information"
+* Symbols: provide link to a "discard" symbol
+* Simplification: Set First/Last/Submit as Critical
+
+```html
+    <h2>Original - No Personalization</h2>
+    <form>
+      <label for="first">Given name:</label>   
+      <input type="text" id="given" name="givenname">   <br>
+      <label for="last">Surname:</label>
+      <input type="text" id="sur" name="surname">       <br>
+      <input type="button" value="Revert">  
+      <input type="submit" value="Submit">
+    </form>
+
+
+<h2>Individual Attributes</h2>
+    <form>
+      <label for="given" aui-simplification="critical" aui-easylang="First name">Given name:</label>   
+      <input type="text" id="given" name="givenname">   
+        <br>
+      <label for="sur" aui-simplification="critical" aui-easylang="Last name">Surname name:</label>   
+      <input type="text" id="sur" name="surname">       
+        <br>
+      <input type="button" value="Revert" aui-easylang="Clear Information" aui-symbol="http://blisssymbolics.org/refnumber/18043">  
+      <input type="submit" value="Submit" aui-simplification="critical" aui-easylang="Send Information">
+    </form>
+
+<h2>1 Attribute + microSyntax (Without Quotes)</h2>
+    <form>
+      <label for="given" aui="simplification:critical; easylang:(First name)">Given name:</label>   
+      <input type="text" id="given" name="givenname">   
+        <br>
+      <label for="sur" aui="simplification:critical; easylang:(Last name)">Surname:</label>
+      <input type="text" id="sur" name="surname">       
+        <br>
+      <input type="button" value="Revert" aui="easylang:(Clear Information); aui-symbol=url(http://blisssymbolics.org/refnumber/18043)">  
+      <input type="submit" value="Submit" aui="simplification:critical; easylang=(Send Information)">
+    </form>
+    
+<h2>1 Attribute + microSyntax (With Quotes)</h2>
+     <form>
+      <label for="given" aui="simplification:critical; easylang:('First name')">Given name:</label>   
+      <input type="text" id="given" name="givenname">   
+        <br>
+      <label for="sur" aui="simplification:critical; easylang:('Last name')">Surname:</label>
+      <input type="text" id="sur" name="surname">       
+        <br>
+      <input type="button" value="Revert" aui="easylang:('Clear Information'); aui-symbol=url('http://blisssymbolics.org/refnumber/18043')">  
+      <input type="submit" value="Submit" aui="simplification:critical; easylang=('Send Information')">
+    </form>
+ 
+<h2>3 Attributes</h2>
+    <form>
+      <label for="given" aui="simplification:critical" easylang="First name">Given name:</label>   
+      <input type="text" id="given" name="givenname">   
+        <br>
+      <label for="sur" aui="simplification:critical" easylang="Last name">Surname:</label>
+      <input type="text" id="sur" name="surname">       
+        <br>
+      <input type="button" value="Revert" aui="symbolurl('http://blisssymbolics.org/refnumber/18043')" easylang="Clear Information">  
+      <input type="submit" value="Submit" aui="simplification:critical" easylang="Send Information">
+    </form>
+```
+
 <table>
 <thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
 <tbody>
@@ -992,4 +1066,3 @@ Taken from [Issue #74](https://github.com/w3c/personalization-semantics/issues/7
 * [FrameNet](https://framenet.icsi.berkeley.edu/fndrupal/)
 * [VerbNet](https://verbs.colorado.edu/~mpalmer/projects/verbnet.html)
 * [WordNet](https://wordnet.princeton.edu/)
-
