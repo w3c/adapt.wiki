@@ -581,6 +581,8 @@ This is a contribed example of how a form might be marked up to allow for person
 * Symbols: provide link to a "discard" symbol
 * Simplification: Set First/Last/Submit as Critical
 
+Note: In the 3 attribute example 'aui' will still contain microSyntax for all other possible attributes, and only aui-numbersFree and aui-EasyLang are split out due to their potential complexity requiring multiple sentences.  In my example I do have EasyLang but didn't include aui-numbersFree but it would match the same pattern.
+
 ```html
     <h2>Original - No Personalization</h2>
     <form>
