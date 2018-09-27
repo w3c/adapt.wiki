@@ -445,8 +445,8 @@ extrahelp:url('extrahelp.html');">Still having trouble?</button>
 <td>
 <ul>
 <li>Large set of values/value-pairs required for the attribute could be difficult to remember.</li>
-<li>We have seen implemetions get confuced when an attribute is overoaded and they do it incorrectly (As happened with our first implementions).</li>
-<li>May be difficult to support in WYSIWYG editors
+<li>We have seen implemetions get confuced when an attribute is overoaded and they do it incorrectly (As happened with our first implementions). (unverified)</li>
+<li>May be difficult to support in WYSIWYG editors (unverified)</li>
 </ul>
 </td>
 </tr>
@@ -460,7 +460,7 @@ extrahelp:url('extrahelp.html');">Still having trouble?</button>
 <td>
 <ul>
 <li>Potentially more complicated attribute value parsing.</li>
-<li>slow performance due to parsing.</li>
+<li>slow performance due to parsing. (unverified)</li>
 </ul>
 </td>
 </tr>
@@ -468,28 +468,17 @@ extrahelp:url('extrahelp.html');">Still having trouble?</button>
 <th>User Agents</th>
 <td>
 <ul>
-<li>Only simple? attribute recognition required.</li>\
+<li>One simple? attribute recognition required.</li>
 
 </ul>
 </td>
 <td>
 <ul>
-<li>Potential confusion handling attributes since aria- attributes generally trigger accessibility API mapping response.
 <li>attribute parsing required. not all implmentions may support this</li>
 </li>
 </ul>
 </td>
-</tr>
-<th>Support for different features </th>
-<td>
-<ul>
-<li>only supports some features </li>
-</ul>
-</td>
-<td>
 
-</td>
-</tr>
 </tbody>
 </table>
 
