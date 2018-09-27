@@ -597,10 +597,10 @@ Note: In the 3 attribute example 'aui' will still contain microSyntax for all ot
 
 <h2>Individual Attributes</h2>
     <form>
-      <label for="given" aui-simplification="critical" aui-easylang="First name">Given name:</label>   
+      <label for="given" aui-simplification="critical" aui-easylang="First name" aui-field="givenName">Given name:</label>   
       <input type="text" id="given" name="givenname">   
         <br>
-      <label for="sur" aui-simplification="critical" aui-easylang="Last name">Surname name:</label>   
+      <label for="sur" aui-simplification="critical" aui-easylang="Last name" aui-field="familyName">Surname name:</label>   
       <input type="text" id="sur" name="surname">       
         <br>
       <input type="button" value="Revert" aui-easylang="Clear Information" aui-symbol="http://blisssymbolics.org/refnumber/18043">  
@@ -609,10 +609,10 @@ Note: In the 3 attribute example 'aui' will still contain microSyntax for all ot
 
 <h2>1 Attribute + microSyntax (Without Quotes)</h2>
     <form>
-      <label for="given" aui="simplification:critical; easylang:(First name)">Given name:</label>   
+      <label for="given" aui="simplification:critical; easylang:(First name); field:givenName>Given name:</label>   
       <input type="text" id="given" name="givenname">   
         <br>
-      <label for="sur" aui="simplification:critical; easylang:(Last name)">Surname:</label>
+      <label for="sur" aui="simplification:critical; easylang:(Last name); field:familyName">Surname:</label>
       <input type="text" id="sur" name="surname">       
         <br>
       <input type="button" value="Revert" aui="easylang:(Clear Information); aui-symbol=url(http://blisssymbolics.org/refnumber/18043)">  
@@ -621,10 +621,10 @@ Note: In the 3 attribute example 'aui' will still contain microSyntax for all ot
     
 <h2>1 Attribute + microSyntax (With Quotes)</h2>
      <form>
-      <label for="given" aui="simplification:critical; easylang:('First name')">Given name:</label>   
+      <label for="given" aui="simplification:critical; easylang:('First name'); field:givenName">Given name:</label>   
       <input type="text" id="given" name="givenname">   
         <br>
-      <label for="sur" aui="simplification:critical; easylang:('Last name')">Surname:</label>
+      <label for="sur" aui="simplification:critical; easylang:('Last name'); field:familyName">Surname:</label>
       <input type="text" id="sur" name="surname">       
         <br>
       <input type="button" value="Revert" aui="easylang:('Clear Information'); aui-symbol=url('http://blisssymbolics.org/refnumber/18043')">  
@@ -633,10 +633,10 @@ Note: In the 3 attribute example 'aui' will still contain microSyntax for all ot
  
 <h2>3 Attributes</h2>
     <form>
-      <label for="given" aui="simplification:critical" easylang="First name">Given name:</label>   
+      <label for="given" aui="simplification:critical; field:givenName" easylang="First name">Given name:</label>   
       <input type="text" id="given" name="givenname">   
         <br>
-      <label for="sur" aui="simplification:critical" easylang="Last name">Surname:</label>
+      <label for="sur" aui="simplification:critical; field:familyName" easylang="Last name">Surname:</label>
       <input type="text" id="sur" name="surname">       
         <br>
       <input type="button" value="Revert" aui="symbolurl('http://blisssymbolics.org/refnumber/18043')" easylang="Clear Information">  
@@ -644,6 +644,7 @@ Note: In the 3 attribute example 'aui' will still contain microSyntax for all ot
     </form>
 ```
 
+<h2>Overview</h2>
 <table>
 <thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
 <tbody>
