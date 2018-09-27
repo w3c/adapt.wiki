@@ -592,8 +592,8 @@ Note: In the 3 attribute example 'aui' will still contain microSyntax for all ot
       <label for="sur" aui-simplification="critical" aui-easylang="Last name" aui-field="familyName">Surname name:</label>   
       <input type="text" id="sur" name="surname">       
         <br>
-      <input type="button" value="Revert" aui-easylang="Clear Information" aui-symbol="http://blisssymbolics.org/refnumber/18043">  
-      <input type="submit" value="Submit" aui-simplification="critical" aui-easylang="Send Information">
+      <input type="button" value="Revert" aui-easylang="Clear Information" aui-symbol="http://blisssymbolics.org/refnumber/18043" aui-action="undo">  
+      <input type="submit" value="Submit" aui-simplification="critical" aui-easylang="Send Information" aui-action="submit">
     </form>
 
 <h2>1 Attribute + microSyntax (Without Quotes)</h2>
@@ -604,8 +604,8 @@ Note: In the 3 attribute example 'aui' will still contain microSyntax for all ot
       <label for="sur" aui="simplification:critical; easylang:(Last name); field:familyName">Surname:</label>
       <input type="text" id="sur" name="surname">       
         <br>
-      <input type="button" value="Revert" aui="easylang:(Clear Information); aui-symbol=url(http://blisssymbolics.org/refnumber/18043)">  
-      <input type="submit" value="Submit" aui="simplification:critical; easylang=(Send Information)">
+      <input type="button" value="Revert" aui="easylang:(Clear Information); symbol=url(http://blisssymbolics.org/refnumber/18043); action:(undo)">  
+      <input type="submit" value="Submit" aui="simplification:critical; easylang=(Send Information); action:(submit)">
     </form>
     
 <h2>1 Attribute + microSyntax (With Quotes)</h2>
@@ -616,8 +616,8 @@ Note: In the 3 attribute example 'aui' will still contain microSyntax for all ot
       <label for="sur" aui="simplification:critical; easylang:('Last name'); field:familyName">Surname:</label>
       <input type="text" id="sur" name="surname">       
         <br>
-      <input type="button" value="Revert" aui="easylang:('Clear Information'); aui-symbol=url('http://blisssymbolics.org/refnumber/18043')">  
-      <input type="submit" value="Submit" aui="simplification:critical; easylang=('Send Information')">
+      <input type="button" value="Revert" aui="easylang:('Clear Information'); aui-symbol=url('http://blisssymbolics.org/refnumber/18043'); action:('undo')">  
+      <input type="submit" value="Submit" aui="simplification:critical; easylang=('Send Information'); action('submit')">
     </form>
  
 <h2>3 Attributes</h2>
@@ -628,8 +628,8 @@ Note: In the 3 attribute example 'aui' will still contain microSyntax for all ot
       <label for="sur" aui="simplification:critical; field:familyName" easylang="Last name">Surname:</label>
       <input type="text" id="sur" name="surname">       
         <br>
-      <input type="button" value="Revert" aui="symbolurl('http://blisssymbolics.org/refnumber/18043')" easylang="Clear Information">  
-      <input type="submit" value="Submit" aui="simplification:critical" easylang="Send Information">
+      <input type="button" value="Revert" aui="symbol:url('http://blisssymbolics.org/refnumber/18043'); action=undo" easylang="Clear Information">  
+      <input type="submit" value="Submit" aui="simplification:critical; action:submit" easylang="Send Information">
     </form>
 ```
 
