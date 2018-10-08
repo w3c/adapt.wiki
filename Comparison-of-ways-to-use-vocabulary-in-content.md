@@ -1,6 +1,6 @@
 This relates to the issue [Does personalization semantics work as an ARIA module?](https://github.com/w3c/personalization-semantics/issues/54). Below are proposed approaches to use personalization semantics in content, with pros and cons for host languages, authors, and user agents. At the bottom is a direct comparison of the approaches by various characteristics.
 
-* [RDFa] (#1)
+* [RDFa](#1) 
 * HTML Microdata
 * ARIA-* Attributes
 * AUI-* Attributes
