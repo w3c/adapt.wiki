@@ -1,5 +1,20 @@
 This relates to the issue [Does personalization semantics work as an ARIA module?](https://github.com/w3c/personalization-semantics/issues/54). Below are proposed approaches to use personalization semantics in content, with pros and cons for host languages, authors, and user agents. At the bottom is a direct comparison of the approaches by various characteristics.
 
+<div style="width:300px; float:right; margin:20px;">
+* RDFa
+* HTML Microdata
+* ARIA-* Attributes
+* AUI-* Attributes
+* Single Attribute
+* Single Attribute (alternative (CSS-style) notation)
+* Value Pairs
+* Native Host language Features
+* JavaScript Object
+* Dataset(s)
+
+</div>
+
+
 ## RDFa
 
 Use [RDFa](https://www.w3.org/TR/rdfa-lite/) to attach personalization semantics to content. Requires a namespace URI which is proposed to be `https://www.w3.org/ns/aui/`.
