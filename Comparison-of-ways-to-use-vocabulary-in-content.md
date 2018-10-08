@@ -413,7 +413,7 @@ Example: Undo action in purpose attribute with valueless property as value, and 
 </tbody>
 </table>
 
-## <a name="6"></a>Single Attribute (alternative notation: CSS-Style declaration of key/value pairs) NEW!
+## <a name="6"></a>Single Attribute <br>(alternative notation: CSS-Style declaration of key/value pairs) 
 
 Apply all properties to content via values of a single new attribute, placeholder name `purpose`. 
 
@@ -590,14 +590,16 @@ NOTE: This could be in JSON format as well (it'd look almost identical to the be
 
 ### Code sample
 
-`{`
+```html
+{`
   `'.foobar': {`
     `field: "password";`
     `moreinfo: url('PasswordFAQ.html'); `
     `symbol: url('images/helpicon.png'); `
     `importance: critical;`
   `}`
-`}`
+`}
+```
 
 <table>
 <thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
@@ -644,12 +646,14 @@ NOTE: This could be in JSON format as well (it'd look almost identical to the be
 
 ### Code sample
 
-`<div`
+```html
+<div`
   `data-aui-field="password"`
   `data-aui-moreinfo="PasswordFAQ.html"`
   `data-aui-symbol="images/helpicon.png"`
   `data-aui-importance="critical"`
-`/>`
+`/>
+```
 
 <table>
 <thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
@@ -663,7 +667,7 @@ NOTE: This could be in JSON format as well (it'd look almost identical to the be
 </td>
 <td>
 <ul>
-<li>All of the cons for the "AUI attributes (aui-*)"</li>
+<li>All of the cons for the "[AUI attributes (aui-*)](#4)"</li>
 </ul>
 </td>
 </tr>
