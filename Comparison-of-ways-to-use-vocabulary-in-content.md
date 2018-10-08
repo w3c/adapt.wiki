@@ -16,7 +16,7 @@ This relates to the issue [Does personalization semantics work as an ARIA module
 </div>
 
 
-<a name="1"></a>## RDFa
+## <a name="1"></a>RDFa
 
 Use [RDFa](https://www.w3.org/TR/rdfa-lite/) to attach personalization semantics to content. Requires a namespace URI which is proposed to be `https://www.w3.org/ns/aui/`.
 
@@ -105,7 +105,7 @@ Example: Action property in HTML using RDFa with prefix
 </tbody>
 </table>
 
-<a name="2"></a>## HTML Microdata
+## <a name="2"></a>HTML Microdata
 
 Use [HTML Microdata](https://www.w3.org/TR/microdata/) to attach personalization semantics to content. Requires a vocabulary identification URI which is proposed to be `https://www.w3.org/ns/aui/`.
 
