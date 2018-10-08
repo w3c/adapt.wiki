@@ -174,7 +174,7 @@ Example: Action property in HTML using HTML Microdata
 </tbody>
 </table>
 
-<a name="3"></a>## `aria-` Attributes
+## <a name="3"></a>`aria-` Attributes
 
 Apply properties to content with attributes whose name is the property name prefixed by "aria-". Requires approval from the ARIA Working Group to create these attributes. 
 
@@ -247,7 +247,7 @@ Example: Undo action with aria attribute
 </tbody>
 </table>
 
-<a name="4"></a>## `aui-` Attributes
+## <a name="4"></a>`aui-` Attributes
 
 Apply properties to content with attributes whose name is the property name prefixed by "aui-". Requires approval from the Web Platform Working Group to create these attributes in HTML. 
 
@@ -306,7 +306,7 @@ Example: Undo action with aui attribute
 </tbody>
 </table>
 
-<a name="5"></a>## Single Attribute
+## <a name="5"></a>Single Attribute
 
 Apply all properties to content via values of a single new attribute, placeholder name `purpose`. In order to cram both properties and values into a single attribute value, property names and values would have to be concatenated, or the vocabulary rejiggered (directly or via mapping algorithm) to avoid use of values.
 
@@ -405,7 +405,7 @@ Example: Undo action in purpose attribute with valueless property as value, and 
 </tbody>
 </table>
 
-<a name="6"></a>## Single Attribute (alternative notation) NEW!
+## <a name="6"></a>Single Attribute (alternative notation) NEW!
 
 Apply all properties to content via values of a single new attribute, placeholder name `purpose`. 
 
@@ -499,7 +499,7 @@ extrahelp:url('extrahelp.html');">Still having trouble?</button>
 </table>
 
 
-<a name="7"></a>## value pairs
+## <a name="7"></a>value pairs
 
 Apply  properties to content via values of a value pairs , such as  clarificationType = "easylang", clarificationValue= "xyz "
 
@@ -564,7 +564,7 @@ Apply  properties to content via values of a value pairs , such as  clarificatio
 </tbody>
 </table>
 
-<a name="8"></a>## Native Host Language Features
+## <a name="8"></a>Native Host Language Features
 
 Work with maintainers of host languages to add support for the personalization semantics vocabulary directly into the host language. Most simply this would involve creating attributes named for the personalization properties, but other approaches are possible.
 
@@ -574,9 +574,9 @@ Example: Undo action as native feature of button element in HTML
 ```
 We discussed having this as a long term goal and making an additional note on how the vocabulary could b supported in host languages. However we do not expect to achieve the full use-cases in the native hosts and we will need implementation before we go to groups like HTML. 
 
-<a name="9"></a>## JavaScript Object
+## <a name="9"></a> JavaScript Object
 
-<a name="10"></a>## Data Set
+## <a name="10"></a> Data Set
 
 
 
