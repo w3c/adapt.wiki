@@ -583,15 +583,116 @@ Example: Undo action as native feature of button element in HTML
 ```html
 <button type="undo">Revert</button>
 ```
-We discussed having this as a long term goal and making an additional note on how the vocabulary could b supported in host languages. However we do not expect to achieve the full use-cases in the native hosts and we will need implementation before we go to groups like HTML. 
+We discussed having this as a long term goal and making an additional note on how the vocabulary could be supported in host languages. However we do not expect to achieve the full use-cases in the native hosts and we will need implementation before we go to groups like HTML. 
 
 ## <a name="9"></a> JavaScript Object
+NOTE: This could be in JSON format as well (it'd look almost identical to the below code sample)
 
-## <a name="10"></a> Data Set
+### Code sample
+
+`{`
+  `'.foobar': {`
+    `field: "password";`
+    `moreinfo: url('PasswordFAQ.html'); `
+    `symbol: url('images/helpicon.png'); `
+    `importance: critical;`
+  `}`
+`}`
+
+<table>
+<thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
+<tbody>
+<tr>
+<th>Host Languages</th>
+<td>
+<ul>
+<li>All of the pros for the "[CSS-Style declaration of key/value pairs](#6)"</li>
+<li>Already in JavaScript which assumes would be the language consuming this anyway</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>All of the cons for the "[CSS-Style declaration of key/value pairs](#6)"</li>
+</ul>
+</td>
+</tr>
+<tr>
+<th>Authors</th>
+<td>
+<ul>
+<li>Developers are familiar with JavaScript so they'd be comfortable with the syntax</li></ul>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<th>User Agents</th>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+
+</tbody>
+</table>
 
 
+## <a name="10"></a> Data Set (data-* or data-aui-* attributes)
+
+### Code sample
+
+`<div`
+  `data-aui-field="password"`
+  `data-aui-moreinfo="PasswordFAQ.html"`
+  `data-aui-symbol="images/helpicon.png"`
+  `data-aui-importance="critical"`
+`/>`
+
+<table>
+<thead><tr><td></td><th>Pros</th><th>Cons</th></tr></thead>
+<tbody>
+<tr>
+<th>Host Languages</th>
+<td>
+<ul>
+<li>Modern frameworks all support passing data attributes through to the rendered html (react wouldn't throw any warnings)</li>
+</ul>
+</td>
+<td>
+<ul>
+<li>All of the cons for the "AUI attributes (aui-*)"</li>
+</ul>
+</td>
+</tr>
+<tr>
+<th>Authors</th>
+<td>
+<ul>
+<li>This is a very common convention which means less push-back/resistance from developers implementing this</li>
+</ul>
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<th>User Agents</th>
+<td>
+
+</td>
+<td>
+
+</td>
+</tr>
+
+</tbody>
+</table>
 
 
+***
 
 ## New Example showing AUI-Attributes, Single AUI Attribute+microSyntax and 3 AUI Attributes
 
