@@ -592,7 +592,7 @@ NOTE: This could be in JSON format as well (it'd look almost identical to the be
 
 ```html
 {
-  '.foobar': {
+  .foobar: {
     field: "password";
     moreinfo: url('PasswordFAQ.html'); 
     symbol: url('images/helpicon.png'); 
@@ -608,13 +608,13 @@ NOTE: This could be in JSON format as well (it'd look almost identical to the be
 <th>Host Languages</th>
 <td>
 <ul>
-<li>All of the pros for the [CSS-Style declaration of key/value pairs](#6) </li>
+<li>All of the pros for the CSS-Style declaration of key/value pairs </li>
 <li>Already in JavaScript which assumes would be the language consuming this anyway</li>
 </ul>
 </td>
 <td>
 <ul>
-<li>All of the cons for the [CSS-Style declaration of key/value pairs](#6) </li>
+<li>All of the cons for the CSS-Style declaration of key/value pairs </li>
 </ul>
 </td>
 </tr>
@@ -667,7 +667,7 @@ NOTE: This could be in JSON format as well (it'd look almost identical to the be
 </td>
 <td>
 <ul>
-<li>All of the cons for the [AUI attributes (aui-*)](#4) </li>
+<li>All of the cons for the AUI attributes (aui-*)</li>
 </ul>
 </td>
 </tr>
