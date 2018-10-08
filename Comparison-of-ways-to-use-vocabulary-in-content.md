@@ -266,12 +266,18 @@ Example: Undo action with aui attribute
 <td>
 <ul>
 <li>Straightforward to add attributes, or ignore unrecognized ones.</li>
+<li>Attribute values are "cleaner" than the above option (no awkward semi-colon delimitation)</li>
+<li>This will seem familiar to developers used to implementing aria-* style attributes</li>
+<li>This will seem very familiar to angular developers (`<div ng-bind="..." />`)</li>
+<li>Great for modern frameworks (react, angular, etc) in which the "template" is built in a JavaScript file where relevant data will be available</li>
 </ul>
 </td>
 <td>
 <ul>
 <li>Requires explicit support from host language maintainer to add in a valid way and discusion with web platforms.</li>
 <li>Requires negotiation with maintainers of each host language.</li>
+<li>Attribute bloat</li>
+<li>A lot of attributes to remember (although character delimited key/value pairs have the same problem only within the purpose attribute's value)</li>
 </ul>
 </td>
 </tr>
@@ -338,6 +344,7 @@ Example: Undo action in purpose attribute with valueless property as value, and 
 <td>
 <ul>
 <li>Easier to support adding one attribute than many.</li>
+<li>Less attribute namespace to be taken</li>
 </ul>
 </td>
 <td>
@@ -346,6 +353,7 @@ Example: Undo action in purpose attribute with valueless property as value, and 
 <li>Still requires negotiation of the new attribute.</li>
 <li>Must be negotiated for each host language.</li>
 <li>Can't support multiple properties on same element unless allowing token lists which is more complex to support.</li>
+<li>On the surface this has less "attribute bloat" but it doesn't really offer any advantages over separating these out into their own attributes</li>
 </ul>
 </td>
 </tr>
@@ -405,7 +413,7 @@ Example: Undo action in purpose attribute with valueless property as value, and 
 </tbody>
 </table>
 
-## <a name="6"></a>Single Attribute (alternative notation) NEW!
+## <a name="6"></a>Single Attribute (alternative notation: CSS-Style declaration of key/value pairs) NEW!
 
 Apply all properties to content via values of a single new attribute, placeholder name `purpose`. 
 
@@ -439,6 +447,8 @@ extrahelp:url('extrahelp.html');">Still having trouble?</button>
 <td>
 <ul>
 <li>Easier to support adding one attribute than many.</li>
+<li>Utilizing a selector allows elements to share configuration (an attribute approach would force a lot of repeating assuming multiple elements would require identical config)</li>
+<li>No attribute bloat whatsoever</li>
 </ul>
 </td>
 <td>
@@ -446,7 +456,8 @@ extrahelp:url('extrahelp.html');">Still having trouble?</button>
 <li>Cramming both properties and values into an attribute value mean a more complex mapping from the vocabulary to language implementation.</li>
 <li>Still requires negotiation of the new attribute.</li>
 <li>Must be negotiated for each host language.</li>
-
+<li>Separation of markup and configuration</li>
+<li>Requires a separate entity? (assuming this would be either within a special "tag" (like css in `<style />`), or a separate file all together</li>
 </ul>
 </td>
 </tr>
