@@ -5,13 +5,13 @@ This relates to the issue [Does personalization semantics work as an ARIA module
 * [RDFa](#1) 
 * [HTML Microdata](#2)
 * [ARIA-* Attributes](#3)
-* [AUI-* Attributes](#4)
+* **[AUI-* Attributes](#4) - shortlist item **
 * [Single Attribute](#5)
-* [Single Attribute (alternative (CSS-style) notation)](#6)
+* **[Single Attribute (alternative (CSS-style) notation)](#6) - shortlist item **
 * [Value Pairs](#7)
-* [Native Host language Features](#8)
+* [Native Host language Features](#8) - long term preference 
 * [JavaScript Object](#9)
-* [Dataset(s)](#10)
+* **[Dataset(s)](#10) - shortlist item? **
 
 </div>
 
@@ -622,11 +622,17 @@ NOTE: This could be in JSON format as well (it'd look almost identical to the be
 <th>Authors</th>
 <td>
 <ul>
-<li>Developers are familiar with JavaScript so they'd be comfortable with the syntax</li></ul>
+<li>Developers are familiar with JavaScript so they'd be comfortable with the syntax (although not all web devlopers are JavaScript devlopers) </li>
+<li>Much longer/more to write  then the aui- multiple attribute</li>
+
+
+</ul>
 </td>
 <td>
+<ul>
+<li>Not all web devlopers are JavaScript devlopers, and this is much harder / possible barrier for non Json/JavaScript  devlopers, unless it is set up genericly and these become phudo css class names. </li>
 
-</td>
+<li>For each menu item (such as the link to the home page, and the link to contact us page) the author needs to create a separate object with a separate name.  Much  more to write for authors  then any other option unless it has all been set up. If it has been set up there may also be errors where it is not set up correctly for this specific case. (We may/have used this for the user settings and prefrences but that is a very diffrent case). </li> </ul>
 </tr>
 <tr>
 <th>User Agents</th>
@@ -668,6 +674,8 @@ NOTE: This could be in JSON format as well (it'd look almost identical to the be
 <td>
 <ul>
 <li>All of the cons for the AUI attributes (aui-*)</li>
+<li>What is the populer fraimworks change, so although this is populer now we do not know if it will be in the future</li>
+<li> The data-* attributes is typicaly used to store custom data private to the  application. This is not private and not custom -  it seems to brake the data-* pardyme</li>
 </ul>
 </td>
 </tr>
@@ -679,7 +687,8 @@ NOTE: This could be in JSON format as well (it'd look almost identical to the be
 </ul>
 </td>
 <td>
-
+<li>longer/more to write  then the aui- multiple attribute</li>
+<li>It is a common convention for some groups of developers but not for all, and not for less intence devlopers, who are our first implemetions, and we want to continue to meet them. </li>
 </td>
 </tr>
 <tr>
