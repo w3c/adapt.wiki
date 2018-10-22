@@ -8,7 +8,7 @@ This relates to the issue [Does personalization semantics work as an ARIA module
 * **[AUI-* Attributes](#4) - shortlist item **
 * [Single Attribute](#5)
 * **[Single Attribute (alternative (CSS-style) notation)](#6) - shortlist item **
-* **[Single Attribute plus (alternative (CSS-style) notation and extra attributes for text or when needed)](#6) - shortlist item **
+* **[Single Attribute plus (alternative (CSS-style) notation and extra attributes for text or when needed)](#6b) - shortlist item **
 * [Value Pairs](#7)
 * [Native Host language Features](#8) - long term preference 
 * [JavaScript Object](#9)
@@ -509,6 +509,17 @@ extrahelp:url('extrahelp.html');">Still having trouble?</button>
 
 </tbody>
 </table>
+
+## <a name="6b"></a>Single Attribute with extra attributes for text content <br>(alternative notation: CSS-Style declaration of key/value pairs) 
+
+Apply all properties that give tokens to content via values of a single new attribute, placeholder name `purpose`. 
+
+ aui="simplification:critical; field:familyName"        easylang="Last name"
+     
+
+To accommodate the different types of values fromm  "token" (from a fixed list), or "URI"), this ideas proposes to use notation similar to inline CSS. While a completely new idea, text strings would be enclosed in ('text string') as part of the proposed new notation, and urls would borrow from the same pattern as CSS: <code> url('path to file')</code>; in either instance with or without the single '.
+
+However  string values may have a separate attribute
 
 
 ## <a name="7"></a>value pairs
