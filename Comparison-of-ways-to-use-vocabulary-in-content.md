@@ -517,9 +517,9 @@ Apply all properties that give tokens to content via values of a single new attr
  aui="simplification:critical; field:familyName"        easylang="Last name"
      
 
-To accommodate the different types of values fromm  "token" (from a fixed list), or "URI"), this ideas proposes to use notation similar to inline CSS. While a completely new idea, text strings would be enclosed in ('text string') as part of the proposed new notation, and urls would borrow from the same pattern as CSS: <code> url('path to file')</code>; in either instance with or without the single '.
+To accommodate the different types of values fromm  "token" (from a fixed list), or "URI"), this ideas proposes to use notation similar to inline CSS. Like  the idea above, and urls would borrow from the same pattern as CSS: <code> url('path to file')</code>; in either instance with or without the single '.
 
-However  string values may have a separate attribute
+However, unlike the above option   string values may have a separate attribute
 
 
 ## <a name="7"></a>value pairs
