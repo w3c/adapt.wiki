@@ -8,7 +8,7 @@ This relates to the issue [Does personalization semantics work as an ARIA module
 * **[AUI-* Attributes](#4) - shortlist item **
 * [Single Attribute](#5)
 * **[Single Attribute (alternative (CSS-style) notation)](#6) - shortlist item **
-* **[Single Attribute for toKans  plus extra attribute for text (alternative (CSS-style) notation and extra attributes for text or when needed)](#6b) - shortlist item **
+* **[Single Attribute for tokens  plus extra attribute for text (alternative (CSS-style) notation and extra attributes for text or when needed)](#6b) - shortlist item **
 * [Value Pairs](#7)
 * [Native Host language Features](#8) - long term preference 
 * [JavaScript Object](#9)
