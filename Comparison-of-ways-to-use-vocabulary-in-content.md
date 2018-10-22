@@ -514,14 +514,14 @@ extrahelp:url('extrahelp.html');">Still having trouble?</button>
 
 Apply all properties that give tokens to content via values of a single new attribute, placeholder name `purpose`. 
 
- aui="simplification:critical; field:familyName"        easylang="Last name"
+ aui="simplification:critical; field:familyName"           easylang="Last name"
      
 
 To accommodate the different types of values fromm  "token" (from a fixed list), or "URI"), this ideas proposes to use notation similar to inline CSS. Like  the idea above, and urls would borrow from the same pattern as CSS: <code> url('path to file')</code>; in either instance with or without the single '.
 
 However, unlike the above option   string values may have a separate attribute
 
-
+This has the advatage of making it easy to add a simple text or number free equivelent text. (a concern for the single attribute is that it is easy to make errors - This may be more of a problem for content authors with learning disabilities 
 ## <a name="7"></a>value pairs
 
 Apply  properties to content via values of a value pairs , such as  clarificationType = "easylang", clarificationValue= "xyz "
