@@ -758,7 +758,7 @@ Note: In the 3 attribute example 'aui' will still contain microSyntax for all ot
 
 <h2>1 Attribute + microSyntax (Without Quotes)</h2>
     <form>
-      <label for="given" aui="simplification:critical; easylang:(First name); field:givenName>Given name:</label>   
+      <label for="given" aui="simplification:critical; easylang:(First name); field:givenName">Given name:</label>   
       <input type="text" id="given" name="givenname">   
         <br>
       <label for="sur" aui="simplification:critical; easylang:(Last name); field:familyName">Surname:</label>
