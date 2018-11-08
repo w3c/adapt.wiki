@@ -1,3 +1,8 @@
+## Current action items
+(Please add item, the person assigned  and due date)
+
+* Page on the vocablary ---  ----- add due date 
+* get back intouch with web plat ---  ----- a week after {Page on the vocablary} 
 
 ## For 11th - 16th October 2018
 (request to apa sent 
