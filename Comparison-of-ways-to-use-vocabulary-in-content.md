@@ -5,10 +5,11 @@ This relates to the issue [Does personalization semantics work as an ARIA module
 * [RDFa](#1) 
 * [HTML Microdata](#2)
 * [ARIA-* Attributes](#3)
-* **[AUI-* Attributes](#4) - shortlist item **
+* **[AUI-* Attributes](#4) A change may be to have the same attributes without the prefex - shortlist item **
 * [Single Attribute](#5)
-* **[Single Attribute (alternative (CSS-style) notation)](#6) - shortlist item **
-* **[Single Attribute for tokens  plus extra attribute for text (alternative (CSS-style) notation and extra attributes for text or when needed)](#6b) - shortlist item **
+* [Single Attribute (alternative (CSS-style) notation)](#6) - was shortlist item  - removed from short list from tpac
+* [Single Attribute for tokens  plus extra attribute for text (alternative (CSS-style) notation and extra attributes for text or when needed)](#6b) - was shortlist item  - removed from short list from tpac
+* **NEW [3 attributes](#6c) - one for tokens, one for text, one for URI - similar too  above but without the css notation **
 * [Value Pairs](#7)
 * [Native Host language Features](#8) - long term preference 
 * [JavaScript Object](#9)
@@ -522,6 +523,49 @@ To accommodate the different types of values fromm  "token" (from a fixed list),
 However, unlike the above option   string values may have a separate attribute
 
 This has the advatage of making it easy to add a simple text or number free equivelent text. (a concern for the single attribute is that it is easy to make errors - This may be more of a problem for content authors with learning disabilities 
+
+## <a name="6c"></a>3 attributes
+
+3 attributes: Attribute for tokens, attribute for URIs and attribute for text 
+
+Apply all properties that give tokens to content via values of a single new attribute, placeholder name `context`. 
+All text is added in a second attribute placeholder name `easylang`. more then one entery can be seperated by a space
+URIs are in a a third attribute placeholder name `refrences`.
+ context="critical fieldFamilyName"    easylang="Last name" refrences="blis.org/1046236"
+     
+Issues: does it fit with all the bellow? Is it confusing and will make author errors
+
+Tokens (from  https://raw.githack.com/w3c/personalization-semantics/value-list/vocabulary-list/index.html )
+
+* 2.1.1 action
+* 2.1.2.destination
+* 2.1.3field
+* 2.1.4simplification
+* 2.1.5distraction
+* 2.2.1.1Values for alternative content and content accessibility support
+* 2.2.1.2Values for types of help
+* Status (from Step Indicator Usage)
+* 2.3.2.1messageimportance
+
+URI’s
+
+* 2.1.6symbol
+* 2.2.2.2.6moreinfo
+* 2.2.2.2.7extrahelp
+* 2.2.2.2.7.1Description
+*  Steplocation – could we use href instied?  (from Step Indicator Usage)
+
+Text
+* 2.2.2.2.1literal
+* 2.2.2.2.2numerfree
+* 2.2.2.2.4explain
+* 2.2.2.2.5feedback 
+* 2.2.2.2.3easylang
+* 2.3.2.2messagefrom
+* 2.3.2.3messagecontext
+* 2.3.2.4messagetime (restricted)
+*  Step  (from Step Indicator Usage) numeric
+
 ## <a name="7"></a>value pairs
 
 Apply  properties to content via values of a value pairs , such as  clarificationType = "easylang", clarificationValue= "xyz "
