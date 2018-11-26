@@ -5,7 +5,7 @@ This relates to the issue [Does personalization semantics work as an ARIA module
 * [RDFa](#1) 
 * [HTML Microdata](#2)
 * [ARIA-* Attributes](#3)
-* **[AUI-* Attributes](#4) A change may be to have the same attributes without the prefex - shortlist item **
+* **[AUI-* Attributes](#4) A change may be to have the same attributes without the prefex or will change the prefix - shortlist item **
 * [Single Attribute](#5)
 * [Single Attribute (alternative (CSS-style) notation)](#6) - was shortlist item  - removed from short list from tpac
 * [Single Attribute for tokens  plus extra attribute for text (alternative (CSS-style) notation and extra attributes for text or when needed)](#6b) - was shortlist item  - removed from short list from tpac
