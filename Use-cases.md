@@ -3,8 +3,12 @@ This page is for creating use cases
 Each use case should have a description, link to the requirement or easy language requirement and two code examples.
 Code example should include the AUI attributes and an example with the minim attributes possible.
 
-**Content Filtering (inception)**
-Given a string or strings | suppress the string and nearest neighbor
+**Content Filtering (inception)** - User may have sensitivity to certain words or topics; based on personal preference, culture or disability which are expressed on a page using text, images or video.
+
+Given one or more strings representing a specified word or category, for example, content marked as explicit, violent, etc., hide or remove that string and associated elements from the DOM. 
+
+* aui-action = hide
+* URI = _text file of words_
 
 links:
 * the specification: https://w3c.github.io/personalization-semantics/#vocabulary-identification
