@@ -8,7 +8,7 @@ Code example should include the AUI attributes and an example with the minim att
 Given one or more strings representing a specified word or category, for example, content marked as explicit, violent, etc., hide or remove that string and associated elements from the DOM. 
 
 * aui-action = hide
-* URI = _text file of words_
+* URI = _JSON file of words_
 
 links:
 * the specification: https://w3c.github.io/personalization-semantics/#vocabulary-identification
