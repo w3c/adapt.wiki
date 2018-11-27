@@ -4,7 +4,7 @@ Each use case should have a description, link to the requirement or easy languag
 Code example should include the AUI attributes and an example with the minim attributes possible.
 
 **Content Filtering (inception)**
-Given a string or strings | suppress the string and nearest neighbor
+- Given a string or strings | suppress the string and nearest neighbor
 links:
 * the specification: https://w3c.github.io/personalization-semantics/#vocabulary-identification
 * requirements: https://rawgit.com/w3c/personalization-semantics/requirements/requirements/index.html#abstract
