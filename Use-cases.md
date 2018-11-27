@@ -37,3 +37,5 @@ Given one or more strings representing a specified word or category, for example
 
 * aui-action = hide
 * URI = _JSON file of words_
+
+Consideration: How are we bringing in data sets to support use cases that depend on external data, for example, symbols or simple language vocabularies? Is this through separate JS or is the vision to have that abstracted by the implementation.
