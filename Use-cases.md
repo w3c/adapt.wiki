@@ -39,3 +39,44 @@ The user needs content that does not use numbers and needs extra help and inform
       <span aui-numberfree="Most people"> 7 out of 10 people</span> order pizza with some kind of meat topping. 
       <span aui-extrahelp="href-to-simplifiedInstructions">Select the toppings below in order of preference that you would order on pizza.</span>
     </div>
+
+## Numberfree and easylang 
+Use case: The user prefers alternative text that does not use numerical concepts as well content that is 
+easier to read and understand.
+
+### Original 
+    <p>Comparing the present clock-reported time which is 5 minutes after 09:00 AM with what we previously discussed 
+    yesterday, and made an agreement about, it seems that I myself may not be exactly on schedule</p>
+
+### AUI Attributes
+    <div>
+        <span easylang="I'm running late">Comparing the present clock-reported time which is <span aui-numberfree="midmorning">5 minutes after 09:00 AM</span> with what we previously discussed 
+        yesterday, and made an agreement about, it seems that I myself may not be exactly on schedule</span>
+    </div>
+
+## Simplification and field
+Use case: The user would prefer to see only the critical information and required fields to complete a task. In addition, 
+the user would like to have symbols added that make it easier to understand what is needed in the input field. 
+
+### Original 
+<form action="#" method="post"><br /> 
+    <p>Enter your e-mail address to subscribe to our mailing list.</p>
+        <br /> 
+    <label for="address">Enter email address:</label>
+    <input type="text" id="address" name="address"/></p>
+        <br />
+    <input type="submit" value="Subscribe" />
+    <br /> 
+</form>
+
+### AUI Attributes
+<form action="#" method="post"><br /> 
+    <p>Note: [*]denotes mandatory field</p>
+    <p>Enter your e-mail address to subscribe to our mailing list.</p>
+        <br /> 
+    <label for="address">Enter email address:</label>
+    <input type="text" id="address" name="address" aui-field="email" aui-simplification="critical" aria-required="true"/>[*]</p>
+        <br />
+    <input type="submit" aui-simplification="critical" value="Subscribe" />
+    <br /> 
+</form>
