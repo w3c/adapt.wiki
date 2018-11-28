@@ -9,6 +9,17 @@ links:
 * wiki on implemetion : https://github.com/w3c/personalization-semantics/wiki/Comparison-of-ways-to-use-vocabulary-in-content
 * wiki on implemetion for 3 attributes : https://github.com/w3c/personalization-semantics/wiki/Comparison-of-ways-to-use-vocabulary-in-content#6c
 
+## **Content Filtering (inception)** 
+
+User may have sensitivity to certain words or topics; based on personal preference, culture or disability which are expressed on a page using text, images or video.
+
+Given one or more strings representing a specified word or category, for example, content marked as explicit, violent, etc., hide or remove that string and associated elements from the DOM. 
+
+* aui-action = hide
+* URI = _JSON file of words_
+
+Consideration: How are we bringing in data sets to support use cases that depend on external data, for example, symbols or simple language vocabularies? Is this through separate JS or is the vision to have that abstracted by the implementation.
+
 ## Numberfree and extrahelp
 _This example proved much harder to create than I expected. I will admit that I am still confused at how to create the examples and am not confident that these are correct.  I also intended to have this be an example that needed two types of replacement but when I implemented it, I realized I could split it into two separate substitutions. becky_
 
@@ -28,14 +39,3 @@ The user needs content that does not use numbers and needs extra help and inform
       <span aui-numberfree="Most people"> 7 out of 10 people</span> order pizza with some kind of meat topping. 
       <span aui-extrahelp="href-to-simplifiedInstructions">Select the toppings below in order of preference that you would order on pizza.</span>
     </div>
-
-## **Content Filtering (inception)** 
-
-User may have sensitivity to certain words or topics; based on personal preference, culture or disability which are expressed on a page using text, images or video.
-
-Given one or more strings representing a specified word or category, for example, content marked as explicit, violent, etc., hide or remove that string and associated elements from the DOM. 
-
-* aui-action = hide
-* URI = _JSON file of words_
-
-Consideration: How are we bringing in data sets to support use cases that depend on external data, for example, symbols or simple language vocabularies? Is this through separate JS or is the vision to have that abstracted by the implementation.
