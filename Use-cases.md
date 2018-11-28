@@ -67,6 +67,7 @@ the user would like to have symbols added that make it easier to understand what
      <input type="submit" value="Subscribe" />
     </form>
  </div>
+
 ### AUI Attributes
  <div>
    <form action="#" method="post"><br /> 
