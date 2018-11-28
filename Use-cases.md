@@ -59,20 +59,17 @@ Use case: The user would prefer to see only the critical information and require
 the user would like to have symbols added that make it easier to understand what is needed in the input field. 
 
 ### Original 
-<div>
-<form action="#" method="post"><br /> 
-    <p>Enter your e-mail address to subscribe to our mailing list.</p>
-        <br /> 
-    <label for="address">Enter email address:</label>
-    <input type="text" id="address" name="address"/></p>
-        <br />
-    <input type="submit" value="Subscribe" />
-    <br /> 
-</form>
-</div>
+  <div>
+     <form action="#" method="post"><br /> 
+       <p>Enter your e-mail address to subscribe to our mailing list.</p><br /> 
+     <label for="address">Enter email address:</label>
+     <input type="text" id="address" name="address"/></p><br />
+     <input type="submit" value="Subscribe" />
+    </form>
+ </div>
 ### AUI Attributes
-<div>
-<form action="#" method="post"><br /> 
+ <div>
+   <form action="#" method="post"><br /> 
     <p>Note: [*]denotes mandatory field</p>
     <p>Enter your e-mail address to subscribe to our mailing list.</p>
         <br /> 
@@ -82,5 +79,5 @@ the user would like to have symbols added that make it easier to understand what
         <br />
     <input type="submit" aui-simplification="critical" value="Subscribe" />
     <br /> 
-</form>
-</div>
+   </form>
+ </div>
