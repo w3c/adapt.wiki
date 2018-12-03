@@ -77,11 +77,11 @@ b. the user can understand words well but has dyslacilua and does not understand
 
 ### AUI Attributes 2.a
     <div>
-        <span aui-easylang="come to the meeting at 9.10 ">Comparing the present clock-reported time you many wish to come a bit later then the normal time</span> 
+    <span aui-easylang="come to the meeting at 9.10 ">Comparing the present clock-reported time you many wish to come a bit later then the normal time</span> 
     </div>
 
 ###  three attribute 2.a
- <div>
+    <div>
         <span easylang="come to the meeting at 9.10 ">Comparing the present clock-reported time you many wish to come a bit later then the normal time</span> 
     </div>
 
@@ -91,13 +91,14 @@ b usecase: the user can understand words well but has dyslacilua and does not un
 
 ### AUI Attributes 2.b
     <div>
-        <span aui-easylang="come a bit later then the normal time - enough time for a cup of tea... ">meeting is starting 10 minuets late </span> 
+    <span aui-easylang="come a bit later then the normal time - enough time for a cup of tea... ">meeting is starting 10 minuets late </span> 
     </div>
 
 ###  three attribute 2.b
- <div>
-        <span easylang=" come a bit later then the normal time- enough time for a cup of tea... " context="numbers">meeting is starting 10 minuets late </span> 
+    <div>
+    <span easylang=" come a bit later then the normal time- enough time for a cup of tea... " context="numbers">meeting is starting 10 minuets late </span> 
     </div>
+
 ## Simplification and field
 Use case: The user would prefer to see only the critical information and required fields to complete a task. In addition, 
 the user would like to have symbols added that make it easier to understand what is needed in the input field. 
@@ -135,21 +136,21 @@ the user would like to have symbols added that make it easier to understand what
     </div>
 
 ### AUI Attributes - b
- <div>
- <input type="submit" aui-simplification="critical" aui-action="send" value="send" />
- <button id="2" aui-simplification="high" aui-action="undo">undo</button>
- <button id="3" aui-simplification="normal">lable</button>
- <button id="4" aui-simplification="normal">send later</button>
- <button id="5" aui-simplification="normal" >mark urgentr</button>
+    <div>
+    <input type="submit" aui-simplification="critical" aui-action="send" value="send" />
+    <button id="2" aui-simplification="high" aui-action="undo">undo</button>
+    <button id="3" aui-simplification="normal">lable</button>
+    <button id="4" aui-simplification="normal">send later</button>
+    <button id="5" aui-simplification="normal" >mark urgentr</button>
     </div>
 
 ### 3 Attributes - b
- <div>
- <input type="submit" context ="critical send" value="send" />
- <button id="2" context="high" aui-action="undo">undo</button>
- <button id="3" context="normal">lable</button>
- <button id="4" context="normal">send later</button>
- <button id="5" context="normal" >mark urgentr</button>
+    <div>
+    <input type="submit" context ="critical send" value="send" />
+    <button id="2" context="high" aui-action="undo">undo</button>
+    <button id="3" context="normal">lable</button>
+    <button id="4" context="normal">send later</button>
+    <button id="5" context="normal" >mark urgentr</button>
     </div>
 
 ## feedback, explain and easy lang
@@ -162,9 +163,9 @@ Use case: The user needs
 In this example search cryteria in one part of a page controls the results in anther region which showes the side effects of a drug. Other buttons may show dosage etc in the results region
 
 ### Original
- <input  aui-context ="critical" value="refresh" aria-controls="region2" />
+    <input  aui-context ="critical" value="refresh" aria-controls="region2" />
 ### aui-
- <input  aui-simplification="critical"  aui-feedback="the results now are for ibrofien side effect" value="refresh" 
+    <input  aui-simplification="critical"  aui-feedback="the results now are for ibrofien side effect" value="refresh" 
   aria-controls="region2" 
   aui- easyLang="get the side effects" aui-explain="press this button to see the side effects of a drug"  />
 
@@ -172,7 +173,7 @@ In this example search cryteria in one part of a page controls the results in an
 I could not do this in three atributes. 
 So I did what I could
 
- <input  context="critical"  aui-feedback="the results now are for ibrofien side effect" value="refresh" aria-controls="region2" aui- easyLang="get the side effects" aui-explain="press this button to see the side effects of a drug"  />
+    <input  context="critical"  aui-feedback="the results now are for ibrofien side effect" value="refresh" aria-controls="region2" aui- easyLang="get the side effects" aui-explain="press this button to see the side effects of a drug"  />
 
  
 ## symbol and extra help
@@ -183,16 +184,20 @@ Use case: The user needs
 
 
 ### Original
-   <div> <strong> warning</strong> in the event of a syrin go to the designated protected area</div>
+    <div> <strong> warning</strong> in the event of a syrin go to the designated protected area</div>
 ### aui-
-   <div> <strong  region="warning"> warning</strong> <span aui-symbol="blis.org/syrin">in the event of a syrin </span>
-   <span aui-symbol="blis.org/goto"> go to </span><span aui-symbol="blis.org/shelta" aui-
+    <div> <strong  region="warning"> warning</strong> <span aui-symbol="blis.org/syrin">in the event of a syrin 
+    </span>
+    <span aui-symbol="blis.org/goto"> go to </span><span aui-symbol="blis.org/shelta" aui-
     extrahelp=mysite/whatisashelter-easylang.html">the designated protected area</span></div>
+
 ### three attibutes
 I could not do it in three
 
 this is the best I can do
-   <div> <strong  context="warning"> warning</strong> <span refrence="blis.org/syrin">in the event of a syrin </span>   
-      <span refrence="blis.org/goto"> go to </span>
-   <span refrence="blis.org/shelta" extrahelp=mysite/whatisashelter-easylang.html">the designated protected area</span> 
-   </div>
+    <div> <strong  context="warning"> warning</strong> <span refrence="blis.org/syrin">in the event of a syrin 
+    </span>   
+    <span refrence="blis.org/goto"> go to </span>
+    <span refrence="blis.org/shelta" extrahelp=mysite/whatisashelter-easylang.html">the designated protected 
+area</span> 
+    </div>
