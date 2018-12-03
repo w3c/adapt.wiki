@@ -5,6 +5,7 @@ Code example should include the AUI attributes and an example with the minim att
 
 links:
 * the specification: https://w3c.github.io/personalization-semantics/#vocabulary-identification
+* Vocabulary: It also has list of what is a tocken , uri and text attribute https://raw.githack.com/w3c/personalization-semantics/value-list/vocabulary-list/index.html
 * requirements: https://rawgit.com/w3c/personalization-semantics/requirements/requirements/index.html#abstract
 * wiki on implemetion : https://github.com/w3c/personalization-semantics/wiki/Comparison-of-ways-to-use-vocabulary-in-content
 * wiki on implemetion for 3 attributes : https://github.com/w3c/personalization-semantics/wiki/Comparison-of-ways-to-use-vocabulary-in-content#6c
