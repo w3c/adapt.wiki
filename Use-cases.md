@@ -164,7 +164,9 @@ In this example search cryteria in one part of a page controls the results in an
 ### Original
  <input  aui-context ="critical" value="refresh" aria-controls="region2" />
 ### aui-
- <input  aui-simplification="critical"  aui-feedback="the results now are for ibrofien side effect" value="refresh" aria-controls="region2" aui- easyLang="get the side effects" aui-explain="press this button to see the side effects of a drug"  />
+ <input  aui-simplification="critical"  aui-feedback="the results now are for ibrofien side effect" value="refresh" 
+  aria-controls="region2" 
+  aui- easyLang="get the side effects" aui-explain="press this button to see the side effects of a drug"  />
 
 ### 3 Attributes
 I could not do this in three atributes. 
@@ -183,10 +185,14 @@ Use case: The user needs
 ### Original
    <div> <strong> warning</strong> in the event of a syrin go to the designated protected area</div>
 ### aui-
-   <div> <strong  region="warning"> warning</strong> <span aui-symbol="blis.org/syrin">in the event of a syrin </span> <span aui-symbol="blis.org/goto"> go to </span><span aui-symbol="blis.org/shelta" aui-extrahelp=mysite/whatisashelter-easylang.html">the designated protected area</span></div>
+   <div> <strong  region="warning"> warning</strong> <span aui-symbol="blis.org/syrin">in the event of a syrin </span>
+   <span aui-symbol="blis.org/goto"> go to </span><span aui-symbol="blis.org/shelta" aui-
+    extrahelp=mysite/whatisashelter-easylang.html">the designated protected area</span></div>
 ### three attibutes
 I could not do it in three
 
 this is the best I can do
-
- <div> <strong  context="warning"> warning</strong> <span refrence="blis.org/syrin">in the event of a syrin </span>   7   <span refrence="blis.org/goto"> go to </span><span refrence="blis.org/shelta" extrahelp=mysite/whatisashelter-easylang.html">the designated protected area</span></div>
+   <div> <strong  context="warning"> warning</strong> <span refrence="blis.org/syrin">in the event of a syrin </span>   
+      <span refrence="blis.org/goto"> go to </span>
+   <span refrence="blis.org/shelta" extrahelp=mysite/whatisashelter-easylang.html">the designated protected area</span> 
+   </div>
