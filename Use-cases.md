@@ -144,10 +144,48 @@ the user would like to have symbols added that make it easier to understand what
 
 ### 3 Attributes - b
  <div>
- <input type="submit" aui-context ="critical send" value="send" />
-<button id="2" aui-context="high" aui-action="undo">undo</button>
-<button id="3" aui-context="normal">lable</button>
-<button id="4" aui-context="normal">send later</button>
-<button id="5" aui-context="normal" >mark urgentr</button>
+ <input type="submit" context ="critical send" value="send" />
+<button id="2" context="high" aui-action="undo">undo</button>
+<button id="3" context="normal">lable</button>
+<button id="4" context="normal">send later</button>
+<button id="5" context="normal" >mark urgentr</button>
     </div>
-   
+
+## feedback, explain and easy lang
+Use case: The user needs 
+
+* easy language and
+* a bit more information about how the interface works
+* what just happened  - ie di they need to clicsk something else, did it work ?
+
+In this example search cryteria in one part of a page controls the results in anther region which showes the side effects of a drug. Other buttons may show dosage etc in the results region
+
+### Original
+ <input  aui-context ="critical" value="refresh" aria-controls="region2" />
+### aui-
+ <input  aui-simplification="critical"  aui-feedback="the results now are for ibrofien side effect" value="refresh" aria-controls="region2" aui- easyLang="get the side effects" aui-explain="press this button to see the side effects of a drug"  />
+
+### 3 Attributes
+I could not do this in three atributes. 
+So I did what I could
+
+ <input  context="critical"  aui-feedback="the results now are for ibrofien side effect" value="refresh" aria-controls="region2" aui- easyLang="get the side effects" aui-explain="press this button to see the side effects of a drug"  />
+
+ 
+## symbol and extra help
+Use case: The user needs 
+
+* symbols
+* extra text and help
+
+
+### Original
+   <div> <strong> warning</strong> in the event of a syrin go to the designated protected area</div>
+### aui-
+   <div> <strong  region="warning"> warning</strong> <span aui-symbol="blis.org/syrin">in the event of a syrin </span> <span aui-symbol="blis.org/goto"> go to </span><span aui-symbol="blis.org/shelta" aui-extrahelp=mysite/whatisashelter-easylang.html">the designated protected area</span></div>
+### three attibutes
+I could not do it in three
+
+this is the best I can do
+
+ <div> <strong  context="warning"> warning</strong> <span refrence="blis.org/syrin">in the event of a syrin </span> <span refrence="blis.org/goto"> go to </span><span refrence="blis.org/shelta" extrahelp=mysite/whatisashelter-easylang.html">the designated protected area</span></div>
