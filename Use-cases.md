@@ -20,6 +20,14 @@ Given one or more strings representing a specified word or category, for example
 
 Consideration: How are we bringing in data sets to support use cases that depend on external data, for example, symbols or simple language vocabularies? Is this through separate JS or is the vision to have that abstracted by the implementation.
 
+
+**Alternative (by lisa)**
+aui-trigers = list of words
+
+at the user end the content will be hiden under a warning button if any of the words match a word idendetifed as a tiger in the user prefrences
+
+for example aui-trigers = "violent rape"
+
 ## Numberfree and extrahelp
 _This example proved much harder to create than I expected. I will admit that I am still confused at how to create the examples and am not confident that these are correct.  I also intended to have this be an example that needed two types of replacement but when I implemented it, I realized I could split it into two separate substitutions. becky_
 
@@ -34,6 +42,7 @@ The user needs content that does not use numbers and needs extra help and inform
     <span context="numberfree" easylang="most people">7 out of 10 people</span> order pizza with some kind of meat topping. 
     <span context="extrahelp" reference="href-to-simplifiedInstructions">Select the toppings below in order of preference that you would order on pizza.</span>
     </div>
+
 ### AUI Attributes
     <div>
       <span aui-numberfree="Most people"> 7 out of 10 people</span> order pizza with some kind of meat topping. 
@@ -54,6 +63,40 @@ easier to read and understand.
         yesterday, and made an agreement about, it seems that I myself may not be exactly on schedule</span>
     </div>
 
+
+
+## Numberfree and easylang 2
+Use case: we have two use cases
+a.  The user prefers alternative text that is  easy to read and understand but is good with numbers (eg dyslexic)
+b. the user can understand words well but has dyslacilua and does not understand numbers
+
+
+### Original 2.a
+    <p>Comparing the present clock-reported time you many wish to come a bit later then the normal time </p>
+
+### AUI Attributes 2.a
+    <div>
+        <span aui-easylang="come to the meeting at 9.10 ">Comparing the present clock-reported time you many wish to come a bit later then the normal time</span> 
+    </div>
+
+###  three attribute 2.a
+ <div>
+        <span easylang="come to the meeting at 9.10 ">Comparing the present clock-reported time you many wish to come a bit later then the normal time</span> 
+    </div>
+
+b usecase: the user can understand words well but has dyslacilua and does not understand numbers
+### Original 2.b
+    <p>meeting is starting 10 minuets late </p>
+
+### AUI Attributes 2.b
+    <div>
+        <span aui-easylang="come a bit later then the normal time - enough time for a cup of tea... ">meeting is starting 10 minuets late </span> 
+    </div>
+
+###  three attribute 2.b
+ <div>
+        <span easylang=" come a bit later then the normal time- enough time for a cup of tea... " context="numbers">meeting is starting 10 minuets late </span> 
+    </div>
 ## Simplification and field
 Use case: The user would prefer to see only the critical information and required fields to complete a task. In addition, 
 the user would like to have symbols added that make it easier to understand what is needed in the input field. 
@@ -80,3 +123,31 @@ the user would like to have symbols added that make it easier to understand what
     <br /> 
     </form>
     </div>
+
+### Original b
+    <div>
+   <button id="1">send</button>
+<button id="2">undo</button>
+<button id="3">lable</button>
+<button id="4">send later</button>
+<button id="5">mark urgentr</button>
+    </div>
+
+### AUI Attributes - b
+ <div>
+ <input type="submit" aui-simplification="critical" aui-action="send" value="send" />
+<button id="2" aui-simplification="high" aui-action="undo">undo</button>
+<button id="3" aui-simplification="normal">lable</button>
+<button id="4" aui-simplification="normal">send later</button>
+<button id="5" aui-simplification="normal" >mark urgentr</button>
+    </div>
+
+### 3 Attributes - b
+ <div>
+ <input type="submit" aui-context ="critical send" value="send" />
+<button id="2" aui-context="high" aui-action="undo">undo</button>
+<button id="3" aui-context="normal">lable</button>
+<button id="4" aui-context="normal">send later</button>
+<button id="5" aui-context="normal" >mark urgentr</button>
+    </div>
+   
