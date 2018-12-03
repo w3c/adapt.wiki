@@ -127,29 +127,29 @@ the user would like to have symbols added that make it easier to understand what
 
 ### Original b
     <div>
-   <button id="1">send</button>
-<button id="2">undo</button>
-<button id="3">lable</button>
-<button id="4">send later</button>
-<button id="5">mark urgentr</button>
+    <button id="1">send</button>
+    <button id="2">undo</button>
+    <button id="3">lable</button>
+    <button id="4">send later</button>
+    <button id="5">mark urgentr</button>
     </div>
 
 ### AUI Attributes - b
  <div>
  <input type="submit" aui-simplification="critical" aui-action="send" value="send" />
-<button id="2" aui-simplification="high" aui-action="undo">undo</button>
-<button id="3" aui-simplification="normal">lable</button>
-<button id="4" aui-simplification="normal">send later</button>
-<button id="5" aui-simplification="normal" >mark urgentr</button>
+ <button id="2" aui-simplification="high" aui-action="undo">undo</button>
+ <button id="3" aui-simplification="normal">lable</button>
+ <button id="4" aui-simplification="normal">send later</button>
+ <button id="5" aui-simplification="normal" >mark urgentr</button>
     </div>
 
 ### 3 Attributes - b
  <div>
  <input type="submit" context ="critical send" value="send" />
-<button id="2" context="high" aui-action="undo">undo</button>
-<button id="3" context="normal">lable</button>
-<button id="4" context="normal">send later</button>
-<button id="5" context="normal" >mark urgentr</button>
+ <button id="2" context="high" aui-action="undo">undo</button>
+ <button id="3" context="normal">lable</button>
+ <button id="4" context="normal">send later</button>
+ <button id="5" context="normal" >mark urgentr</button>
     </div>
 
 ## feedback, explain and easy lang
