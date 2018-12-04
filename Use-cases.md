@@ -100,8 +100,7 @@ b usecase: the user can understand words well but has dyslacilua and does not un
     </div>
 
 ## Simplification and field
-Use case: The user would prefer to see only the critical information and required fields to complete a task. In addition, 
-the user would like to have symbols added that make it easier to understand what is needed in the input field. 
+Use case: The user would prefer to see only the critical information and required fields to complete a task.
 
 ### Original 
     <div>
