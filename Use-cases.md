@@ -12,10 +12,15 @@ links:
 * wiki on implemetion : https://github.com/w3c/personalization-semantics/wiki/Comparison-of-ways-to-use-vocabulary-in-content
 * wiki on implementation for 3 attributes : https://github.com/w3c/personalization-semantics/wiki/Comparison-of-ways-to-use-vocabulary-in-content#6c
 
+Summary
+* **one can do a single attribute for may tokens** if they are able to be separated with whitespace. In real life they have been shown to be confusing (by implementors- who do not always read and understand every word in the specification)  as the context is not clear
+* **a single attribute for may text values: **would require a very complex data model if it is even possible - all the disadvantages of value pairs come into play
+* **a single attribute for may uri value: **would require a very complex data model if it is even possible- all the disadvantages of value pairs come into play
 
-# Simple Use Cases
 
-## Simplification and field
+# Single issue  Use Cases
+
+## Simplification 
 Use case: The user would prefer to see only the critical information and required fields to complete a task.
 
 ### Original 
@@ -41,6 +46,11 @@ Use case: The user would prefer to see only the critical information and require
     </form>
     </div>
 
+#Two token use cases
+
+## Simplification and field
+Use case: The user would prefer to see only the critical information and required fields to complete a task.
+
 ### Original b
     <div>
     <button id="1">send</button>
@@ -62,13 +72,12 @@ Use case: The user would prefer to see only the critical information and require
 ### 3 Attributes - b
     <div>
     <input type="submit" context ="critical send" value="send" />
-    <button id="2" context="high" aui-action="undo">undo</button>
+    <button id="2" context="high undo">undo</button>
     <button id="3" context="normal">lable</button>
     <button id="4" context="normal">send later</button>
     <button id="5" context="normal" >mark urgentr</button>
     </div>
 
-# Complex Use Cases
 
 ## **Content Filtering (inception)** 
 
@@ -88,6 +97,9 @@ aui-trigers = list of words
 at the user end the content will be hiden under a warning button if any of the words match a word idendetifed as a tiger in the user prefrences
 
 for example aui-trigers = "violent rape"
+
+
+# To text field Use Cases
 
 ## Numberfree and extrahelp
 _This example proved much harder to create than I expected. I will admit that I am still confused at how to create the examples and am not confident that these are correct.  I also intended to have this be an example that needed two types of replacement but when I implemented it, I realized I could split it into two separate substitutions. becky_
@@ -161,6 +173,8 @@ b usecase: the user can understand words well but has dyslacilua and does not un
     <span easylang=" come a bit later then the normal time- enough time for a cup of tea... " context="numbers">meeting is starting 10 minuets late </span> 
     </div>
 
+# Three text fields usecases
+
 ## feedback, explain and easy lang
 Use case: The user needs 
 
@@ -183,7 +197,7 @@ So I did what I could
 
     <input  context="critical"  aui-feedback="the results now are for ibrofien side effect" value="refresh" aria-controls="region2" aui- easyLang="get the side effects" aui-explain="press this button to see the side effects of a drug"  />
 
- 
+# more then one URI use case  
 ## symbol and extra help
 Use case: The user needs 
 
