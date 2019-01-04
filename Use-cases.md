@@ -217,7 +217,7 @@ b. the user can understand words well but has dyslacilua and does not understand
 
 ### AUI Attributes 2.a.1
     <div>
-      <span aui-easylang="come to the meeting at 9:10 ">
+      <span aui-easylang="come to the meeting at 9:10">
            Comparing the present clock-reported time you many wish 
            to come a bit later then the normal time
       </span> 
@@ -225,7 +225,7 @@ b. the user can understand words well but has dyslacilua and does not understand
 
 ###  three attribute 2.a.2
     <div>
-        <span easylang="come to the meeting at 9:10 ">
+        <span easylang="come to the meeting at 9:10">
             Comparing the present clock-reported time 
             you many wish to come a bit later then the normal time
         </span> 
@@ -265,19 +265,30 @@ Use case: The user needs
 In this example search cryteria in one part of a page controls the results in anther region which showes the side effects of a drug. Other buttons may show dosage etc in the results region
 
 ### Original
-    <input  aui-context ="critical" value="refresh" aria-controls="region2" />
+    <input  
+      aui-context ="critical" value="refresh" aria-controls="region2" 
+    />
+
 ### aui-
-    <input  aui-simplification="critical"  aui-feedback="the results now are for ibrofien side effect" value="refresh" 
-  aria-controls="region2" 
-  aui- easyLang="get the side effects" aui-explain="press this button to see the side effects of a drug"  />
+    <input  aui-simplification="critical"  
+      aui-feedback="the results now are for ibuprofen side effect" 
+      value="refresh" 
+      aria-controls="region2" 
+      aui-easyLang="get the side effects" 
+      aui-explain="press this button to see the side effects of a drug"  
+    />
 
 ### 3 Attributes
-I could not do this in three atributes. 
-So I did what I could
+I could not do this in three attributes. So I did what I could
 
-    <input  context="critical"  aui-feedback="the results now are for ibrofien side effect" value="refresh" aria-controls="region2" aui- easyLang="get the side effects" aui-explain="press this button to see the side effects of a drug"  />
-
-
+    <input  
+       context="critical" 
+       aui-feedback="the results now are for ibuprofen side effect" 
+       value="refresh" 
+       aria-controls="region2" 
+       aui-easyLang="get the side effects" 
+       aui-explain="press this button to see the side effects of a drug"  
+    />
 
 ***
 
@@ -290,7 +301,8 @@ Use case: The user needs
 
 
 ### Original
-    <div> <strong> warning</strong> in the event of a syrin go to the designated protected area</div>
+    <div>
+      <strong> warning</strong> in the event of a syrin go to the designated protected area</div>
 ### aui-
     <div> <strong  region="warning"> warning</strong> <span aui-symbol="blis.org/syrin">in the event of a syrin 
     </span>
