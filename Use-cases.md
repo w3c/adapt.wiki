@@ -1,7 +1,7 @@
 
 # Background Information
 
-This page is for creating use cases to test if different proposals for implementing the vocabularies can work
+This page is for creating use cases to test if different proposals for implementing the vocabularies can work.
 
 Each use case should have a description, link to the requirement or easy language requirement and two code examples.
 Code example should include the AUI attributes and an example with the minim attributes possible.
