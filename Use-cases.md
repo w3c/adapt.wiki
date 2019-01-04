@@ -323,9 +323,9 @@ this is the best I can do
 
     <div> 
       <strong  context="warning">warning</strong> 
-      <span reference="blis.org/syrin">in the event of a siren</span>   
+      <span reference="blis.org/siren">in the event of a siren</span>   
       <span reference="blis.org/goto"> go to </span>
-      <span reference="blis.org/shelta" extrahelp=mysite/whatisashelter-easylang.html">
+      <span reference="blis.org/shelter" extrahelp=mysite/whatisashelter-easylang.html">
         the designated protected area
       </span> 
     </div>
