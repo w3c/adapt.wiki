@@ -19,7 +19,41 @@ links:
 * **a single attribute for may uri value: **would require a very complex data model if it is even possible- all the disadvantages of value pairs come into play
 
 
-# Single issue  Use Cases
+***
+
+
+# Stories
+
+## Easily Distracted / Overwhelmed
+
+Someone who is either easily distracted or can be easily overwhelmed with too much information on a web page needs the ability to simplify the page to just the critical information and suppress anything that is not integral to the understanding and use of the page.  
+
+Example #1: You want to get the latest weather report for your city and go to www.weather.com website.  Finding the actual weather forecast is actually a little challenging even if you have no disabilities.  In addition to all the ads above, beside and below the information you actually want, there is also todays top stories, trending news, and social media to ignore.  If you are easily overwhelmed or distracted getting the key information about the weather for today is a challenge. Having the ability to personalize and strip away all but the key information i.e. just the weather forecast for my city is critical for this person.  
+
+In this example the author of this webpage would mark the <section>, <p>, or <div> that contains the actual weather report and any associated the tools to manipulate the weather report (i.e. city search, hourly vs. 5 day forecast, etc.) as simplification=critical, and mark the other content as medium or low.
+
+## Difficulty understanding Numbers
+
+Someone who has dyscalculia and therefore has difficulty understanding numbers will have a hard time with any website that uses numbers to convey information.  This numeric information must be provided in an alternative format that the user can understand.
+
+Example #2: You want to get the latest weather report for your city and go to www.weather.com website.  For today’s forecast it shows a high of 95℉ and a low of 40℉, which is not helpful for this particular user.  Allowing this numeric information to be presented instead as an image or symbol would benefit the user.  I.e. instead of 95℉ a picture of someone wearing shorts and a tee shirt with the sun above, and instead of 40℉ a picture of someone wearing a jacket with pants.
+
+In this example the author would have the numbers marked up in using numberfree where the default would show the numeric value but for those needing an alternative representation for numbers would get an associated image or description to be presented instead.
+
+## Severe Speech and Physical Impairment
+
+Those who have a severe speech and physical impairment the use of symbols to represent words is their primary means of communication.  The ability to personalize a webpage and present symbols instead can help those easily understand the content being provided.
+
+Example:  Marking up the Home button and allowing for the Bliss Symbol for “Home Page”   
+will help this user better navigate the website.
+
+In this example the author would add symbol=”uri to the symbol for homepage” or maybe a href to an image file.
+
+
+***
+
+
+# Single issue Use Cases
 
 ## Simplification 
 Use case: The user would prefer to see only the critical information and required fields to complete a task.
@@ -46,6 +80,9 @@ Use case: The user would prefer to see only the critical information and require
     <br /> 
     </form>
     </div>
+
+
+***
 
 #Two token use cases
 
@@ -100,7 +137,9 @@ at the user end the content will be hiden under a warning button if any of the w
 for example aui-trigers = "violent rape"
 
 
-# To text field Use Cases
+***
+
+# Two text field Use Cases
 
 ## Numberfree and extrahelp
 _This example proved much harder to create than I expected. I will admit that I am still confused at how to create the examples and am not confident that these are correct.  I also intended to have this be an example that needed two types of replacement but when I implemented it, I realized I could split it into two separate substitutions. becky_
@@ -174,6 +213,9 @@ b usecase: the user can understand words well but has dyslacilua and does not un
     <span easylang=" come a bit later then the normal time- enough time for a cup of tea... " context="numbers">meeting is starting 10 minuets late </span> 
     </div>
 
+
+***
+
 # Three text fields usecases
 
 ## feedback, explain and easy lang
@@ -197,6 +239,10 @@ I could not do this in three atributes.
 So I did what I could
 
     <input  context="critical"  aui-feedback="the results now are for ibrofien side effect" value="refresh" aria-controls="region2" aui- easyLang="get the side effects" aui-explain="press this button to see the side effects of a drug"  />
+
+
+
+***
 
 # more then one URI use case  
 ## symbol and extra help
