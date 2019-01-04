@@ -205,10 +205,8 @@ easier to read and understand.
 
 ## Numberfree and easylang 2
 Use case: we have two use cases
-a.  The user prefers alternative text that is  easy to read and understand but is good with numbers (eg dyslexic)
-b. the user can understand words well but has dyslacilua and does not understand numbers
 
-
+A. The user prefers alternative text that is easy to read and understand but is good with numbers (eg dyslexic)
 ### Original 2.a
     <p>
        Comparing the present clock-reported time 
@@ -231,7 +229,7 @@ b. the user can understand words well but has dyslacilua and does not understand
         </span> 
     </div>
 
-b usecase: the user can understand words well but has dyslacilua and does not understand numbers
+B: the user can understand words well but has dyscalculia and does not understand numbers
 ### Original 2.b
     <p>
       meeting is starting 10 minutes late
@@ -256,13 +254,14 @@ b usecase: the user can understand words well but has dyslacilua and does not un
 # Three text fields usecases
 
 ## feedback, explain and easy lang
-Use case: The user needs 
 
+Use case: The user needs 
 * easy language and
 * a bit more information about how the interface works
-* what just happened  - ie di they need to clicsk something else, did it work ?
+* what just happened  - i.e. did they need to click something else, did it work?
 
-In this example search cryteria in one part of a page controls the results in anther region which showes the side effects of a drug. Other buttons may show dosage etc in the results region
+In this example search criteria in one part of a page controls the results in anther 
+region which showes the side effects of a drug. Other buttons may show dosage etc in the results region
 
 ### Original
     <input  
@@ -321,9 +320,11 @@ Use case: The user needs
 I could not do it in three
 
 this is the best I can do
-    <div> <strong  context="warning"> warning</strong> <span refrence="blis.org/syrin">in the event of a syrin 
-    </span>   
-    <span refrence="blis.org/goto"> go to </span>
-    <span refrence="blis.org/shelta" extrahelp=mysite/whatisashelter-easylang.html">the designated protected 
-area</span> 
+    <div> 
+      <strong  context="warning">warning</strong> 
+      <span reference="blis.org/syrin">in the event of a siren</span>   
+      <span reference="blis.org/goto"> go to </span>
+      <span reference="blis.org/shelta" extrahelp=mysite/whatisashelter-easylang.html">
+        the designated protected area
+      </span> 
     </div>
