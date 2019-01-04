@@ -15,8 +15,8 @@ links:
 
 # Summary
 * **one can do a single attribute for may tokens** if they are able to be separated with whitespace. In real life they have been shown to be confusing (by implementors- who do not always read and understand every word in the specification)  as the context is not clear
-* **a single attribute for may text values: **would require a very complex data model if it is even possible - all the disadvantages of value pairs come into play
-* **a single attribute for may uri value: **would require a very complex data model if it is even possible- all the disadvantages of value pairs come into play
+* **a single attribute for may text values:** would require a very complex data model if it is even possible - all the disadvantages of value pairs come into play
+* **a single attribute for may URI value:** would require a very complex data model if it is even possible- all the disadvantages of value pairs come into play
 
 
 ***
