@@ -146,20 +146,36 @@ _This example proved much harder to create than I expected. I will admit that I 
 
 The user needs content that does not use numbers and needs extra help and information to complete a task.
 ### Original 
-    <div>7 out of 10 people order pizza with some kind of meat topping. Select the toppings below in order of preference that you would order on pizza.
+    <div>
+         7 out of 10 people order pizza with some kind of meat topping. 
+         Select the toppings below in order of preference that you would 
+         order on pizza.
     </div>
-    <form>sophisticated form to select/rank pizza toppings in order of preference</form>
+    <form>
+      sophisticated form to select/rank pizza toppings in order of preference
+    </form>
 
 ### 3 Attributes 
     <div>
-    <span context="numberfree" easylang="most people">7 out of 10 people</span> order pizza with some kind of meat topping. 
-    <span context="extrahelp" reference="href-to-simplifiedInstructions">Select the toppings below in order of preference that you would order on pizza.</span>
+       <span context="numberfree" easylang="most people">
+           7 out of 10 people
+       </span> 
+       order pizza with some kind of meat topping. 
+       <span context="extrahelp" reference="href-to-simplifiedInstructions">
+           Select the toppings below in order of preference that you would order on pizza.
+       </span>
     </div>
 
 ### AUI Attributes
     <div>
-      <span aui-numberfree="Most people"> 7 out of 10 people</span> order pizza with some kind of meat topping. 
-      <span aui-extrahelp="href-to-simplifiedInstructions">Select the toppings below in order of preference that you would order on pizza.</span>
+      <span aui-numberfree="Most people">
+         7 out of 10 people
+      </span> 
+      order pizza with some kind of meat topping. 
+      <span aui-extrahelp="href-to-simplifiedInstructions">
+         Select the toppings below in order of preference that 
+         you would order on pizza.
+      </span>
     </div>
 
 ## Numberfree and easylang 
@@ -167,18 +183,25 @@ Use case: The user prefers alternative text that does not use numerical concepts
 easier to read and understand.
 
 ### Original 
-    <p>Comparing the present clock-reported time which is 5 minutes
- after 09:00 AM with what we previously discussed 
-    yesterday, and made an agreement about, 
-it seems that I myself may not be exactly on schedule</p>
+    <p>
+       Comparing the present clock-reported time which is 5 minutes
+       after 09:00 AM with what we previously discussed 
+       yesterday, and made an agreement about, 
+       it seems that I myself may not be exactly on schedule
+    </p>
 
 ### AUI Attributes
     <div>
-        <span easylang="I'm running late">Comparing the present clock-reported time which is <span aui-numberfree="midmorning">5 minutes after 09:00 AM</span> with what we previously discussed 
-        yesterday, and made an agreement about, it seems that I myself may not be exactly on schedule</span>
+        <span easylang="I'm running late">
+            Comparing the present clock-reported time which is 
+            <span aui-numberfree="midmorning">
+               5 minutes after 09:00 AM
+            </span> 
+            with what we previously discussed 
+            yesterday, and made an agreement about, it seems that 
+            I myself may not be exactly on schedule
+        </span>
     </div>
-
-
 
 ## Numberfree and easylang 2
 Use case: we have two use cases
@@ -187,32 +210,46 @@ b. the user can understand words well but has dyslacilua and does not understand
 
 
 ### Original 2.a
-    <p>Comparing the present clock-reported time you many wish to come a bit later then the normal time </p>
+    <p>
+       Comparing the present clock-reported time 
+       you many wish to come a bit later than the normal time.
+    </p>
 
-### AUI Attributes 2.a
+### AUI Attributes 2.a.1
     <div>
-    <span aui-easylang="come to the meeting at 9.10 ">Comparing the present clock-reported time you many wish to come a bit later then the normal time</span> 
+      <span aui-easylang="come to the meeting at 9:10 ">
+           Comparing the present clock-reported time you many wish 
+           to come a bit later then the normal time
+      </span> 
     </div>
 
-###  three attribute 2.a
+###  three attribute 2.a.2
     <div>
-        <span easylang="come to the meeting at 9.10 ">Comparing the present clock-reported time you many wish to come a bit later then the normal time</span> 
+        <span easylang="come to the meeting at 9:10 ">
+            Comparing the present clock-reported time 
+            you many wish to come a bit later then the normal time
+        </span> 
     </div>
 
 b usecase: the user can understand words well but has dyslacilua and does not understand numbers
 ### Original 2.b
-    <p>meeting is starting 10 minuets late </p>
+    <p>
+      meeting is starting 10 minutes late
+    </p>
 
-### AUI Attributes 2.b
+### AUI Attributes 2.b.1
     <div>
-    <span aui-easylang="come a bit later then the normal time - enough time for a cup of tea... ">meeting is starting 10 minuets late </span> 
+       <span aui-easylang="come a bit later then the normal time - enough time for a cup of tea... ">
+          meeting is starting 10 minutes late
+       </span> 
     </div>
 
-###  three attribute 2.b
+###  three attribute 2.b.2
     <div>
-    <span easylang=" come a bit later then the normal time- enough time for a cup of tea... " context="numbers">meeting is starting 10 minuets late </span> 
+      <span easylang="come a bit later then the normal time - enough time for a cup of tea... " context="numbers">
+         meeting is starting 10 minuets late
+      </span> 
     </div>
-
 
 ***
 
