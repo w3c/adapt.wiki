@@ -30,7 +30,7 @@ Someone who is either easily distracted or can be easily overwhelmed with too mu
 
 Example #1: You want to get the latest weather report for your city and go to www.weather.com website.  Finding the actual weather forecast is actually a little challenging even if you have no disabilities.  In addition to all the ads above, beside and below the information you actually want, there is also todays top stories, trending news, and social media to ignore.  If you are easily overwhelmed or distracted getting the key information about the weather for today is a challenge. Having the ability to personalize and strip away all but the key information i.e. just the weather forecast for my city is critical for this person.  
 
-In this example the author of this webpage would mark the `<section>, <p>, or <div>` that contains the actual weather report and any associated the tools to manipulate the weather report (i.e. city search, hourly vs. 5 day forecast, etc.) as simplification=critical, and mark the other content as medium or low.
+In this example the author of this webpage would mark the `<section>, <p>, or <div>` that contains the actual weather report and any associated the tools to manipulate the weather report (i.e. city search, hourly vs. 5 day forecast, etc.) as 'simplification=critical', and mark the other content as medium or low.
 
 ## Difficulty understanding Numbers
 
@@ -38,7 +38,7 @@ Someone who has dyscalculia and therefore has difficulty understanding numbers w
 
 Example #2: You want to get the latest weather report for your city and go to www.weather.com website.  For today’s forecast it shows a high of 95℉ and a low of 40℉, which is not helpful for this particular user.  Allowing this numeric information to be presented instead as an image or symbol would benefit the user.  I.e. instead of 95℉ a picture of someone wearing shorts and a tee shirt with the sun above, and instead of 40℉ a picture of someone wearing a jacket with pants.
 
-In this example the author would have the numbers marked up in using numberfree where the default would show the numeric value but for those needing an alternative representation for numbers would get an associated image or description to be presented instead.
+In this example the author would have the numbers marked up in using 'numberfree' where the default would show the numeric value but for those needing an alternative representation for numbers would get an associated image or description to be presented instead.
 
 ## Severe Speech and Physical Impairment
 
@@ -47,7 +47,7 @@ Those who have a severe speech and physical impairment the use of symbols to rep
 Example:  Marking up the Home button and allowing for the Bliss Symbol for “Home Page”   
 will help this user better navigate the website.
 
-In this example the author would add symbol=”uri to the symbol for homepage” or maybe a href to an image file.
+In this example the author would add 'symbol=”uri to the symbol for homepage”' or maybe a href to an image file.
 
 
 ***
@@ -309,9 +309,9 @@ Use case: The user needs
  
     <div>
       <strong region="warning">warning</strong> 
-      <span aui-symbol="blis.org/syrin"> in the event of a siren </span>
+      <span aui-symbol="blis.org/siren"> in the event of a siren </span>
       <span aui-symbol="blis.org/goto"> go to </span>
-      <span aui-symbol="blis.org/shelta" 
+      <span aui-symbol="blis.org/shelter" 
         aui-extrahelp=mysite/whatisashelter-easylang.html">the designated protected area
       </span>
     </div>
