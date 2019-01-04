@@ -302,12 +302,20 @@ Use case: The user needs
 
 ### Original
     <div>
-      <strong> warning</strong> in the event of a syrin go to the designated protected area</div>
+      <strong>warning</strong> 
+      in the event of a siren go to the designated protected area
+    </div>
+
 ### aui-
-    <div> <strong  region="warning"> warning</strong> <span aui-symbol="blis.org/syrin">in the event of a syrin 
-    </span>
-    <span aui-symbol="blis.org/goto"> go to </span><span aui-symbol="blis.org/shelta" aui-
-    extrahelp=mysite/whatisashelter-easylang.html">the designated protected area</span></div>
+ 
+    <div>
+      <strong region="warning">warning</strong> 
+      <span aui-symbol="blis.org/syrin"> in the event of a siren </span>
+      <span aui-symbol="blis.org/goto"> go to </span>
+      <span aui-symbol="blis.org/shelta" 
+        aui-extrahelp=mysite/whatisashelter-easylang.html">the designated protected area
+      </span>
+    </div>
 
 ### three attibutes
 I could not do it in three
