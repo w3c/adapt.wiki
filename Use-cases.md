@@ -30,7 +30,7 @@ Someone who is either easily distracted or can be easily overwhelmed with too mu
 
 Example #1: You want to get the latest weather report for your city and go to www.weather.com website.  Finding the actual weather forecast is actually a little challenging even if you have no disabilities.  In addition to all the ads above, beside and below the information you actually want, there is also todays top stories, trending news, and social media to ignore.  If you are easily overwhelmed or distracted getting the key information about the weather for today is a challenge. Having the ability to personalize and strip away all but the key information i.e. just the weather forecast for my city is critical for this person.  
 
-In this example the author of this webpage would mark the <section>, <p>, or <div> that contains the actual weather report and any associated the tools to manipulate the weather report (i.e. city search, hourly vs. 5 day forecast, etc.) as simplification=critical, and mark the other content as medium or low.
+In this example the author of this webpage would mark the `<section>, <p>, or <div>` that contains the actual weather report and any associated the tools to manipulate the weather report (i.e. city search, hourly vs. 5 day forecast, etc.) as simplification=critical, and mark the other content as medium or low.
 
 ## Difficulty understanding Numbers
 
@@ -60,25 +60,25 @@ Use case: The user would prefer to see only the critical information and require
 
 ### Original 
     <div>
-    <form action="#" method="post"><br /> 
-    <p>Enter your e-mail address to subscribe to our mailing list.</p><br /> 
-    <label for="address">Enter email address:</label>
-    <input type="text" id="address" name="address"/></p><br />
-    <input type="submit" value="Subscribe" />
-    </form>
+      <form action="#" method="post"><br /> 
+        <p>Enter your e-mail address to subscribe to our mailing list.</p><br /> 
+        <label for="address">Enter email address:</label>
+        <input type="text" id="address" name="address"/></p><br />
+        <input type="submit" value="Subscribe" />
+      </form>
     </div>
 
 ### AUI Attributes
     <div>
-    <form action="#" method="post"><br /> 
-    <p>Note: [*]denotes mandatory field</p>
-    <p>Enter your e-mail address to subscribe to our mailing list.</p><br /> 
-    <label for="address">Enter email address:</label>
-    <input type="text" id="address" name="address" aui-field="email" aui-simplification="critical" aria- 
-    required="true"/>[*]</p><br />
-    <input type="submit" aui-simplification="critical" value="Subscribe" />
-    <br /> 
-    </form>
+      <form action="#" method="post"><br /> 
+        <p>Note: [*]denotes mandatory field</p>
+        <p>Enter your e-mail address to subscribe to our mailing list.</p><br /> 
+        <label for="address">Enter email address:</label>
+        <input type="text" id="address" name="address" aui-field="email" aui-simplification="critical" aria- 
+        required="true"/>[*]</p><br />
+        <input type="submit" aui-simplification="critical" value="Subscribe" />
+        <br /> 
+      </form>
     </div>
 
 
@@ -91,29 +91,29 @@ Use case: The user would prefer to see only the critical information and require
 
 ### Original b
     <div>
-    <button id="1">send</button>
-    <button id="2">undo</button>
-    <button id="3">lable</button>
-    <button id="4">send later</button>
-    <button id="5">mark urgentr</button>
+      <button id="1">send</button>
+      <button id="2">undo</button>
+      <button id="3">lable</button>
+      <button id="4">send later</button>
+      <button id="5">mark urgentr</button>
     </div>
 
 ### AUI Attributes - b
     <div>
-    <input type="submit" aui-simplification="critical" aui-action="send" value="send" />
-    <button id="2" aui-simplification="high" aui-action="undo">undo</button>
-    <button id="3" aui-simplification="normal">lable</button>
-    <button id="4" aui-simplification="normal">send later</button>
-    <button id="5" aui-simplification="normal" >mark urgentr</button>
+      <input type="submit" aui-simplification="critical" aui-action="send" value="send" />
+      <button id="2" aui-simplification="high" aui-action="undo">undo</button>
+      <button id="3" aui-simplification="normal">lable</button>
+      <button id="4" aui-simplification="normal">send later</button>
+      <button id="5" aui-simplification="normal" >mark urgentr</button>
     </div>
 
 ### 3 Attributes - b
     <div>
-    <input type="submit" context ="critical send" value="send" />
-    <button id="2" context="high undo">undo</button>
-    <button id="3" context="normal">lable</button>
-    <button id="4" context="normal">send later</button>
-    <button id="5" context="normal" >mark urgentr</button>
+      <input type="submit" context ="critical send" value="send" />
+      <button id="2" context="high undo">undo</button>
+      <button id="3" context="normal">lable</button>
+      <button id="4" context="normal">send later</button>
+      <button id="5" context="normal" >mark urgentr</button>
     </div>
 
 
