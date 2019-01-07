@@ -36,7 +36,7 @@ In this example the author of this webpage would mark the `<section>, <p>, or <d
 
 Someone who has dyscalculia and therefore has difficulty understanding numbers will have a hard time with any website that uses numbers to convey information.  This numeric information must be provided in an alternative format that the user can understand.
 
-Example #2: You want to get the latest weather report for your city and go to www.weather.com website.  For today’s forecast it shows a high of 95℉ and a low of 40℉, which is not helpful for this particular user.  Allowing this numeric information to be presented instead as an image or symbol would benefit the user.  I.e. instead of 95℉ a picture of someone wearing shorts and a tee shirt with the sun above, and instead of 40℉ a picture of someone wearing a jacket with pants.
+Example: You want to get the latest weather report for your city and go to www.weather.com website.  For today’s forecast it shows a high of 95℉ and a low of 40℉, which is not helpful for this particular user.  Allowing this numeric information to be presented instead as an image, symbol, or text would benefit the user.  I.e. instead of 95℉ a picture of someone wearing shorts and a tee shirt with the sun above or simply saying “Very warm”, and instead of 40℉ a picture of someone wearing a jacket with pants, or say “Very cold”.  Also for something like Humidity index of 90% could have an alternative of “muggy”.
 
 In this example the author would have the numbers marked up in using `numberfree` where the default would show the numeric value but for those needing an alternative representation for numbers would get an associated image or description to be presented instead.
 
