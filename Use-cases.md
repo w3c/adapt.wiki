@@ -30,7 +30,10 @@ Someone who is either easily distracted or can be easily overwhelmed with too mu
 
 Example #1: You want to get the latest weather report for your city and go to www.weather.com website.  Finding the actual weather forecast is actually a little challenging even if you have no disabilities.  In addition to all the ads above, beside and below the information you actually want, there is also todays top stories, trending news, and social media to ignore.  If you are easily overwhelmed or distracted getting the key information about the weather for today is a challenge. Having the ability to personalize and strip away all but the key information i.e. just the weather forecast for my city is critical for this person.  
 
-In this example the author of this webpage would mark the `<section>, <p>, or <div>` that contains the actual weather report and any associated the tools to manipulate the weather report (i.e. city search, hourly vs. 5 day forecast, etc.) as `simplification=critical`, and mark the other content as medium or low.
+In this example the author of this webpage would mark the `<section>, <p>, or <div>` that contains the actual weather report and any associated the tools to manipulate the weather report (i.e. city search, hourly vs. 5 day forecast, etc.) as `simplification=critical`, and mark the other content as medium (default) or low.
+
+For websites which rely on Ad revenue this may be difficult to completely suppress but maybe there is a way to move the more critical sections of a website above anything that is a lower priority.
+
 
 ## Difficulty understanding Numbers
 
