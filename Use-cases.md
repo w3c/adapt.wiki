@@ -50,7 +50,7 @@ Example:  Marking up the Home button and allowing for the Bliss Symbol for “Ho
 will help this user better navigate the website.
 
 In this example the author would add `symbol=”URI to the symbol for homepage”` or maybe a href to an image file.
-
+Or would this be done at the UA level?  Not sure how this will work, especially when you need multiple symbols to convey the textual phrase.
 
 ***
 
