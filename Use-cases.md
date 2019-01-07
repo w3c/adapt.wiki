@@ -42,9 +42,11 @@ In this example the author would have the numbers marked up in using `numberfree
 
 ## Severe Speech and Physical Impairment
 
-Those who have a severe speech and physical impairment the use of symbols to represent words is their primary means of communication.  The ability to personalize a webpage and present symbols instead can help those easily understand the content being provided.
+Those who have a severe speech and physical impairment the use of symbols to represent words is their primary means of communication for both consuming and producing information.  We will be focusing on the use of symbols to transform a textual based webpage into one that uses symbols instead so that this user can comprehend what is being provided since text alone is inadequate. 
 
-Example:  Marking up the Home button and allowing for the Bliss Symbol for “Home Page”   
+The ability to personalize a webpage and present symbols instead can help those easily understand the content being provided.
+ 
+Example:  Marking up the Home button and allowing for the Bliss Symbol for “Home Page”  
 will help this user better navigate the website.
 
 In this example the author would add `symbol=”URI to the symbol for homepage”` or maybe a href to an image file.
