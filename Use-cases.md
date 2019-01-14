@@ -53,27 +53,40 @@ Those who have a moderate Language  Impairment / Learning Disability may have a 
 
 So they may know the word name, or last name , but have not learnt the term "family name". learning new tersm is very slow, requiring hours of work. Reading is also very slow so finding the right information can be a barrier. Symbols help people get to the section they need faster.
 
+
 Solutions 
 1. The ability to personalize a webpage and present symbols instead can help those easily understand the content being provided
  
 Example:  Marking up the Help button so the user agent can render a familiar term and allow the  Symbol for help.
 EG  /<a action=help>support /</a>  may be rendered as / ? help (possibly as a tool tip)
 
-2. allow the author to add a simple language equivelent to complex put important text
-/<h1 easylang="form to ask for money if you have a disability  or if you are ill">from hc 125 - b/</h1>
-hear the user agent could replace the complex text with the simple text or put the simeple text in a popup
+2. allow the author to add a simple language equivalent to complex put important text
+/<h1 easylang="form to ask for money if you have a disability  or if you are ill">Disability claims under CD 356 / US </h1>
+hear the user agent could replace the complex text with the simple text or put the simple text in a popup
+note the easy  text may be longer
+
+Note some people with language disabilities are good at numbers, so sometimes you will  replace a long text with a short number 
+span easylang=">90% of the time this happens"> normaly this is expected </span
+Note this is the opercit of the numberfree example
+
+3. Because reading is so slow they will also want less content and features as per the above use case
+
+
 
 ## Severe Language Impairment
 
-Those who have a severe speech and physical impairment the use of symbols to represent words is their primary means of communication for both consuming and producing information.  We will be focusing on the use of symbols to transform a textual based webpage into one that uses symbols instead so that this user can comprehend what is being provided since text alone is inadequate. 
+Those who have a severe speech and physical impairment the use of symbols to represent words is their primary means of communication for both consuming and producing information.  Some users communicate through the use of symbols, rather than written text, as part of an Augmentative and Alternative Communication (AAC) system. Symbol users face a wide variety of barriers to accessing web content, but one of the main challenges is a lack of standard interoperability or a mechanism for translating how a concept is represented in one symbol set to how it may be represented in another symbol set.
 
+Solutions for Symbol 
+
+Map symbol libraries to common concepts, so that symbols can be accurately converted to text in any language and then presented to other users in their preferred symbol library.
 The ability to personalize a webpage and present symbols instead can help those easily understand the content being provided.
  
-Example:  Marking up the Home button and allowing for the Bliss Symbol for “Home Page”  
-will help this user better navigate the website.
+Example:  In this example the author would add `symbol=”name space refrences for the image”`   img symbol="http://blisssymbolics.org/refnumber/001" href="mysymb.bmp" >
 
-In this example the author would add `symbol=”URI to the symbol for homepage”` or maybe a href to an image file.
-Or would this be done at the UA level?  Not sure how this will work, especially when you need multiple symbols to convey the textual phrase.
+When there is more than one concept, multiple concepts can be referenced by separating them with white space. The order of multiple concepts should be subject predicate object. Both omissions and multiple triples are allowed.
+
+Note that a unicef consortium is mapping the diffrent open symbol libraries to a refrence symbol (at blisssymbolics) to enble this. See the implementions page
 
 ## Severe Speech and Physical Impairment
 
