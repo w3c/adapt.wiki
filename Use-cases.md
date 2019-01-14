@@ -43,7 +43,7 @@ Example: You want to get the latest weather report for your city and go to www.w
 
 In this example the author would have the numbers marked up in using `numberfree` where the default would show the numeric value but for those needing an alternative representation for numbers would get an associated image or description to be presented instead.
 
-It is important to note that people with dyscalculia are often very good at words, so only long text can be better then short numbers. 
+It is important to note that people with dyscalculia are often very good with words, so long text can be better than short numbers. 
 
 
 
@@ -66,8 +66,9 @@ hear the user agent could replace the complex text with the simple text or put t
 note the easy  text may be longer
 
 Note some people with language disabilities are good at numbers, so sometimes you will  replace a long text with a short number 
-`<span easylang=">90% of the time this happens"> normaly this is expected </span>'
+`span easylang=">90% of the time this happens"> normaly this is expected </span>'
 Note this is the opercit of the numberfree example
+
 
 3. Because reading is so slow they will also want less content and features as per the above use case
 
