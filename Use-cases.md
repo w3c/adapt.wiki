@@ -61,12 +61,12 @@ Example:  Marking up the Help button so the user agent can render a familiar ter
 EG  `<a action=help>support /</a>'  may be rendered as / ? help (possibly as a tool tip)
 
 2. allow the author to add a simple language equivalent to complex put important text
-'<h1 easylang="form to ask for money if you have a disability  or if you are ill">Disability claims under CD 356 / US </h1>'
+`h1 easylang="form to ask for money if you have a disability  or if you are ill">Disability claims under CD 356 / US </h1>'
 hear the user agent could replace the complex text with the simple text or put the simple text in a popup
 note the easy  text may be longer
 
 Note some people with language disabilities are good at numbers, so sometimes you will  replace a long text with a short number 
-'<span easylang=">90% of the time this happens"> normaly this is expected </span>'
+`<span easylang=">90% of the time this happens"> normaly this is expected </span>'
 Note this is the opercit of the numberfree example
 
 3. Because reading is so slow they will also want less content and features as per the above use case
