@@ -64,7 +64,7 @@ EG  `<a action=help>support /</a>`  may be rendered as / ? help (possibly as a t
 here the user agent could replace the complex text with the simple text or put the simple text in a popup note the easy text may be longer.
 
 Note some people with language disabilities are good at numbers, so sometimes you will replace a long text with a short number 
-`span easylang=">90% of the time this happens"> normaly this is expected </span>`
+`<span easylang=">90% of the time this happens"> normaly this is expected </span>`
 Note this is the opposite of the numberfree example.
 
 
