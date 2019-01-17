@@ -47,12 +47,11 @@ It is important to note that people with dyscalculia are often very good with wo
 
 
 
-## Mild-Moderate Language  Impairment / Learning Disability 
+## Mild-Moderate Language Impairment / Learning Disability 
 
-Those who have a moderate Language  Impairment / Learning Disability may have a limited vocabulary so they will only know terms that are in the core vocabulary that they have learnt. They also use  symbols to represent words and concepts. 
+Those who have a moderate Language Impairment / Learning Disability may have a limited vocabulary so they will only know terms that are in the core vocabulary that they have learnt. They also use symbols to represent words and concepts. 
 
-So they may know the word name, or last name , but have not learnt the term "family name". learning new tersm is very slow, requiring hours of work. Reading is also very slow so finding the right information can be a barrier. Symbols help people get to the section they need faster.
-
+So they may know the word name, or last name, but have not learnt the term "family name". learning new terms is very slow, requiring hours of work. Reading is also very slow so finding the right information can be a barrier. Symbols help people get to the section they need faster.
 
 Solutions 
 1. The ability to personalize a webpage and present symbols instead can help those easily understand the content being provided
@@ -60,19 +59,16 @@ Solutions
 Example:  Marking up the Help button so the user agent can render a familiar term and allow the  Symbol for help.
 EG  `<a action=help>support /</a>'  may be rendered as / ? help (possibly as a tool tip)
 
-2. allow the author to add a simple language equivalent to complex put important text
-`h1 easylang="form to ask for money if you have a disability  or if you are ill">Disability claims under CD 356 / US </h1>'
-hear the user agent could replace the complex text with the simple text or put the simple text in a popup
-note the easy  text may be longer
+2. allow the author to add a simple language equivalent to complex but important text
+`h1 easylang="form to ask for money if you have a disability or if you are ill">Disability claims under CD 356 / US </h1>'
+here the user agent could replace the complex text with the simple text or put the simple text in a popup note the easy text may be longer.
 
-Note some people with language disabilities are good at numbers, so sometimes you will  replace a long text with a short number 
+Note some people with language disabilities are good at numbers, so sometimes you will replace a long text with a short number 
 `span easylang=">90% of the time this happens"> normaly this is expected </span>'
-Note this is the opercit of the numberfree example
+Note this is the opposite of the numberfree example.
 
 
 3. Because reading is so slow they will also want less content and features as per the above use case
-
-
 
 ## Severe Language Impairment
 
@@ -89,20 +85,7 @@ When there is more than one concept, multiple concepts can be referenced by sepa
 
 Note that a unicef consortium is mapping the different open symbol libraries to a reference symbol (at blisssymbolics) to enable this. See the implementations page
 
-## Severe Speech and Physical Impairment
-
-Those who have a severe speech and physical impairment the use of symbols to represent words is their primary means of communication for both consuming and producing information.  We will be focusing on the use of symbols to transform a textual based webpage into one that uses symbols instead so that this user can comprehend what is being provided since text alone is inadequate. 
-
-The ability to personalize a webpage and present symbols instead can help those easily understand the content being provided.
- 
-Example:  Marking up the Home button and allowing for the Bliss Symbol for “Home Page”  
-will help this user better navigate the website.
-
-In this example the author would add `symbol=”URI to the symbol for homepage”` or maybe a href to an image file.
-Or would this be done at the UA level?  Not sure how this will work, especially when you need multiple symbols to convey the textual phrase.
-
 ***
-
 
 # Single issue Use Cases
 
