@@ -57,14 +57,14 @@ Solutions
 1. The ability to personalize a webpage and present symbols instead can help those easily understand the content being provided
  
 Example:  Marking up the Help button so the user agent can render a familiar term and allow the  Symbol for help.
-EG  `<a action=help>support /</a>'  may be rendered as / ? help (possibly as a tool tip)
+EG  `<a action=help>support /</a>`  may be rendered as / ? help (possibly as a tool tip)
 
 2. allow the author to add a simple language equivalent to complex but important text
-`h1 easylang="form to ask for money if you have a disability or if you are ill">Disability claims under CD 356 / US </h1>'
+`h1 easylang="form to ask for money if you have a disability or if you are ill">Disability claims under CD 356 / US </h1>`
 here the user agent could replace the complex text with the simple text or put the simple text in a popup note the easy text may be longer.
 
 Note some people with language disabilities are good at numbers, so sometimes you will replace a long text with a short number 
-`span easylang=">90% of the time this happens"> normaly this is expected </span>'
+`span easylang=">90% of the time this happens"> normaly this is expected </span>`
 Note this is the opposite of the numberfree example.
 
 
@@ -79,7 +79,7 @@ Solutions for Symbol
 Map symbol libraries to common concepts, so that symbols can be accurately converted to text in any language and then presented to other users in their preferred symbol library.
 The ability to personalize a webpage and present symbols instead can help those easily understand the content being provided.
  
-Example:  In this example the author would add `symbol=”name space refrences for the image”`   '<img symbol="http://blisssymbolics.org/refnumber/001" href="mysymb.bmp" >'
+Example:  In this example the author would add `symbol=”name space references for the image”`   `<img symbol="http://blisssymbolics.org/refnumber/001" href="mysymb.bmp">`
 
 When there is more than one concept, multiple concepts can be referenced by separating them with white space. The order of multiple concepts should be subject predicate object. Both omissions and multiple triples are allowed.
 
