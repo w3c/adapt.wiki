@@ -1,13 +1,13 @@
-this page is for protoyping syntax fromm https://raw.githack.com/w3c/personalization-semantics/rewrite-prototype/content/index.html
+This page is for prototyping syntax from https://raw.githack.com/w3c/personalization-semantics/rewrite-prototype/content/index.html
 
-with data-dash
+with "data-_attribute_"
 
-Note use cases are fully discibed at https://github.com/w3c/personalization-semantics/wiki/Use-cases
+Note that use cases are fully described at https://github.com/w3c/personalization-semantics/wiki/Use-cases
 
 
-## Use with difrent alteritive text
+## Use with different alternative text
 * `<span data-alteritve-numberfree="most">92%</span>`
-* `<h1 data-alteritve-easylang="form to ask for money if you have a disability or if you are ill">Disability claims under CD 356 / US </h1>`
+* `<h1 data-alternative-easylang="form to ask for money if you have a disability or if you are ill">Disability claims under CD 356 / US </h1>`
 
 or
 * `<span data-numberfree="most">92%</span>`
@@ -38,8 +38,8 @@ or
 * `<lable data-purpose-field="name">your name</lable>`
 
 or 
-* `<lable data-purpose="fieldName">your name</lable>` (i dislike this  - it is oveloaded or how the data- is used in the field)
+* `<lable data-purpose="fieldName">your name</lable>` (i dislike this  - it is overloaded or how the data- is used in the field)
 
 or 
-* `<lable data-purpose="Name">your name</lable> `(i dislike this the most - it is oveloaded and authers will put the name attribite on the wrong type of thing)
+* `<lable data-purpose="Name">your name</lable> `(i dislike this the most - it is overloaded and authors will put the name attribute on the wrong type of thing)
 
