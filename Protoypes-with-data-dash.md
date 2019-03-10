@@ -30,15 +30,16 @@ or
 * `<img data-purpose="http://blisssymbolics.org/refnumber/001" href="mysymb.bmp">`  (overloaded?)
 
 
-## Use with field, destination and action (purpose )
+## Use with field, destination and action (purpose)
+Note: there is a type in 3.1 - Semantic Contents Module - should be field vs filed. I will open an issue as well.
 
-* `<lable data-field="name">your name</lable>  `
+* `<label> data-field="name">your name</label>  `
 or
 
-* `<lable data-purpose-field="name">your name</lable>`
+* `<lable data-purpose-field="name">your name</label>`
 
 or 
-* `<lable data-purpose="fieldName">your name</lable>` (i dislike this  - it is overloaded or how the data- is used in the field)
+* `<label data-purpose="fieldName">your name</label>` (i dislike this  - it is overloaded or how the data- is used in the field)
 
 or 
 * `<lable data-purpose="Name">your name</lable> `(i dislike this the most - it is overloaded and authors will put the name attribute on the wrong type of thing)
