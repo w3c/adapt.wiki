@@ -50,5 +50,5 @@ or
 or 
 * `<label data-purpose="Name">your name</label> `(i dislike this the most - it is overloaded and authors will put the name attribute on the wrong type of thing)
 
-<button data-action="undo">Revert</button>
+`<button data-action="undo">Revert</button>`
 
