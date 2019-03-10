@@ -29,9 +29,11 @@ or
 
 * `<img data-purpose="http://blisssymbolics.org/refnumber/001" href="mysymb.bmp">`  (overloaded?)
 
-or (I believe the src attribute is required on the img tag) 
+or 
 
-<img src="mysymb.bmp" data-src="real_image.jpg" data-alternative-symbol alt="">
+(I believe the src attribute is required on the img tag) 
+
+`<img src="http://blisssymbolics.org/refnumber/00/mysymb.bmp" data-alternative-symbol="http://blisssymbolics.org/refnumber/00/mysymb.bmp" alt="">`
 
 
 ## Use with field, destination and action (purpose)
@@ -40,7 +42,7 @@ Note: there is a type in 3.1 - Semantic Contents Module - should be field vs fil
 * `<label> data-field="name">your name</label>  `
 or
 
-* `<lable data-purpose-field="name">your name</label>`
+* `<label data-purpose-field="name">your name</label>`
 
 or 
 * `<label data-purpose="fieldName">your name</label>` (i dislike this  - it is overloaded or how the data- is used in the field)
