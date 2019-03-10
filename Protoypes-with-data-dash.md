@@ -42,5 +42,5 @@ or
 * `<label data-purpose="fieldName">your name</label>` (i dislike this  - it is overloaded or how the data- is used in the field)
 
 or 
-* `<lable data-purpose="Name">your name</lable> `(i dislike this the most - it is overloaded and authors will put the name attribute on the wrong type of thing)
+* `<label data-purpose="Name">your name</label> `(i dislike this the most - it is overloaded and authors will put the name attribute on the wrong type of thing)
 
