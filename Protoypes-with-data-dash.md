@@ -5,7 +5,9 @@ with "data-_attribute_"
 Note that use cases are fully described at https://github.com/w3c/personalization-semantics/wiki/Use-cases
 
 
+
 ## Use with different alternative text
+This option has +1 from Lisa Charles Janina
 * `<span data-alt-numberfree="most">92%</span>`
 * `<h1 data-alt-easylang="form to ask for money if you have a disability or if you are ill">Disability claims under CD 356 / US </h1>`
 
