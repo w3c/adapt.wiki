@@ -85,6 +85,8 @@ When there is more than one concept, multiple concepts can be referenced by sepa
 
 Note that a unicef consortium is mapping the different open symbol libraries to a reference symbol (at blisssymbolics) to enable this. See the implementations page
 
+## Short-term Memory Impairment
+
 ***
 
 # Single issue Use Cases
