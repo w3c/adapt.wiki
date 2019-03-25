@@ -85,7 +85,19 @@ When there is more than one concept, multiple concepts can be referenced by sepa
 
 Note that a unicef consortium is mapping the different open symbol libraries to a reference symbol (at blisssymbolics) to enable this. See the implementations page
 
-## Short-term Memory Impairment
+## Working Memory and Short-term Memory Impairment
+
+Users may have differences in both working and short-term memory. For some users the duration of working memory may be shorter than the average which is between 10-15 seconds. For some users the duration of short-term memory may be shorter than the average which is between 15-30 seconds.
+
+Example: Many processes consist of a sequence of separate steps or actions which must be performed by a user to complete a process or workflow. Users must be able to remember completed tasks in order to identify their location in a process. In addition, a user must be able to navigate to completed tasks to make modifications or corrections.
+
+Solution: `stepIndicator` allows an author to define steps within a process or represent an entire user path outside of the context of a defined process, including steps between defined processes into breadcrumbs or linked steps that identify completed tasks. This allows the user to navigate back to completed steps and identify a user's current location in a path.
+
+* stepIndicator
+* step
+* stepLocation
+* stepStatus
+* stepNumber
 
 ***
 
