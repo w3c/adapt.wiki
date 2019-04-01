@@ -25,7 +25,7 @@ Values Source: [https://w3c.github.io/personalization-semantics/help/index.html#
 ### Proposed Attributes:
 * data-purpose
 * data-action
-* data-destination
+* data-destination (which could include the following sub-sets: data-explain, data-feedback, data-moreinfo, and data-extrahelp - allspecific types of destination)
 
 ### Data Inputs (aka "fields") ="purpose"
 Data-inputs (fields) are already programmatically determined by using the `<input>` element, there is no need to redundantly add that information to the new attribute. The new attribute should mirror, as closely as possible (and I would argue *exactly*) the current [WCAG 2.1 Success Criteria 1.3.5](https://www.w3.org/TR/WCAG21/#identify-input-purpose), up-to, and including the [currently published token values](https://www.w3.org/TR/WCAG21/#input-purposes), of which there are currently 53 values. Web authors will have a passing awareness of these already, as they are the tokens also used for @autocomplete, and the new proposed attribute for any form input (`<input>`) will mirror common and known authoring patterns today.
@@ -33,8 +33,8 @@ Data-inputs (fields) are already programmatically determined by using the `<inpu
 * `<label for="foo">שם</label> <input type="text" id="foo" name="name" data-purpose="name">`
 * `<label for="bar">Your Principle Residence</label> <input type="textarea" id="bar" name="address" data-purpose="street-address">`
 
-#### Token Values
-* To keep this page brief and readable, I will not lost all of the proposed token values (53), however, they are (should be) the equivelent to what we have in WCAG 2.1 (SC 1.3.5)
+#### Token Values for data-purpose
+* To keep this page brief and readable, I will not lost all of the proposed token values (53), however, they are (should be) the equivalent to what we have in WCAG 2.1 (SC 1.3.5)
 
 (Note: the current collection of token values are applicable only on the input type of text `<input type="text">` (or, in the case of address, also on `<textarea>`. However, there currently are no token values for input types of `radio button`, `checkbox`, or `<select>` - values which will need to be created/added to our specification.)
 
@@ -44,6 +44,10 @@ Putting aside the fact that many page authors are still unclear over choosing li
 * `<button data-action="undo">Revert</button>`
 * `<a href="home.html" data-destination="home page">our main page</a>`
 * `<button data-action="expand" data-destination="moreinfo">Learn More</button>`
+
+#### Token Values for data-action
+
+#### Token Values for data-destination
 
 ***
 ## Attribute to provide symbols<br> _(Goal: images to replace on-screen text)_
