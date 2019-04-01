@@ -1,3 +1,5 @@
+Based on ongoing discussions, this proposal suggests 8 new data-* attributes to be used for personalization needs. Not included in this initial set is an attribute proposal for content importance (a.k.a. [simplification](https://w3c.github.io/personalization-semantics/content/index.html#simplification-explanation)) or [distraction](https://w3c.github.io/personalization-semantics/content/index.html#distraction-explanation)
+
 ## Attributes used to provide alternative content values in-line<br> _(Goal: Simplification/Explanation)_
 
 ### Proposed Attributes:
@@ -109,3 +111,9 @@ Symbols are a special type of simplification, where images take the place of tex
 2. However, expecting all users to have a specific symbol set installed may be overly optimistic, and so, as a fall-back authors *could* suggest a symbol taken from a common symbol set. If this were the case, user-agents that already have a symbol-set installed MUST ignore the author suggestion and render the appropriate pre-mapped symbol. Only when a pre-mapped symbol does not exist should the user-agent then apply the author suggested symbol on-demand: 
 <br><br>`<label for="bar" data-symbol="URL for the symbol">Your Principle Residence</label> <input type="textarea" id="bar" name="address" data-purpose="street-address">`<br><br>
 Example: `<label for="bar" data-symbol="http://blisssymbolics.org/refnumber/001">Your Principle Residence</label> <input type="textarea" id="bar" name="address" data-purpose="street-address">`<br><br>In this example, **IF** the data-purpose value has been mapped to a specific, installed symbol, then the user-agent will replace the `<label>`'s text value with the pre-mapped symbol. If however the user-agent has been flagged to always render symbols, but an existing symbol does not exist on the user's device, **THEN** the user-agent will source the referenced symbol provided by the author.<br><br>@data-symbol **MUST** only take a URL reference to the actual symbol, and is used in conjunction with either purpose (form inputs), action (this button does what?), or destination (this link takes me where?)
+
+#### Token values for data-symbol
+
+* Ideally each of the token values used for data-purpose, data-action, and data-destination would also map to a unique symbol (at which point there would be no need to explicitly call for a symbol, as the user-agent would already have symbols related to all of those important functions, and would be configured to do the transformation on all content).<br>
+_(Question to be determined: should the specification explicitly re-state all of the token values used elsewhere here?)_
+* Page authors can none-the-less suggest a specific symbol with the understanding that it is only a hint, and that most users who require symbols for communication will already have one or more sets installed on their machine. In this case, the hint is furnished via a URL to the specific symbol being used 
