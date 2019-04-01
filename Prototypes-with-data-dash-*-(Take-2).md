@@ -6,7 +6,7 @@
 * data-easylang
 * data-explain
 
-The intention here is to provide, programmatically, alternative text values, not necessarily on images, but rather on any complex or confusing text values. In fact, the @alt attribute should NOT be invoked here (nor aria-label, arai-labeledby, or aria-describedby). A common component here is that the value of the new attributes will always take string text:
+The intention here is to provide, programmatically, alternative text values, not necessarily on images, but rather on any complex or confusing text values. In fact, the @alt attribute should NOT be invoked here (nor aria-label, aria-labeledby, or aria-describedby). A common component here is that the value of the new attributes will always take string text:
 
 * `<span data-numberfree="most">92%</span>`
 * `<h1 data-easylang="form to ask for money if you have a disability or if you are ill">Disability claims under CD 356 / US </h1>`
