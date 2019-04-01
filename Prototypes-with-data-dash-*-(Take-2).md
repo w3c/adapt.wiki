@@ -17,15 +17,13 @@ The intention here is to provide, programmatically, alternative text values, not
 
 Attribute values of data-explain, data-feedback, data-moreinfo, and data-extrahelp would all take URLs (links to the explanation, feedback, more information or extra help), and are more appropriate in the following section (Purpose, Action or **Destination**.)
 
-Values Source: [https://w3c.github.io/personalization-semantics/help/index.html#inline](https://w3c.github.io/personalization-semantics/help/index.html#inline)
-
 ***
 ## Attributes used to convey purpose, action, or destination<br>  _(Goal: "Why is this here, and what am I supposed to do with it?")_
 
 ### Proposed Attributes:
 * data-purpose
 * data-action
-* data-destination (which could include the following sub-sets: data-explain, data-feedback, data-moreinfo, and data-extrahelp - allspecific types of destination)
+* data-destination
 
 ### Data Inputs (aka "fields") ="purpose"
 Data-inputs (fields) are already programmatically determined by using the `<input>` element, there is no need to redundantly add that information to the new attribute. The new attribute should mirror, as closely as possible (and I would argue *exactly*) the current [WCAG 2.1 Success Criteria 1.3.5](https://www.w3.org/TR/WCAG21/#identify-input-purpose), up-to, and including the [currently published token values](https://www.w3.org/TR/WCAG21/#input-purposes), of which there are currently 53 values. Web authors will have a passing awareness of these already, as they are the tokens also used for @autocomplete, and the new proposed attribute for any form input (`<input>`) will mirror common and known authoring patterns today.
@@ -47,7 +45,56 @@ Putting aside the fact that many page authors are still unclear over choosing li
 
 #### Token Values for data-action
 
+* sign in           
+* sign out          
+* sign up
+* upload
+* expand
+* refresh
+* print
+* reset
+* comment
+* settings
+* open
+* close
+* compose
+* edit
+* cut
+* copy
+* paste
+* save
+* delete
+* undo
+* cancel
+
+##### eMail Actions:
+* Read
+* reply
+* forwardto 
+* received
+* send
+##### Shopping Actions
+* add (to cart)
+* remove (from cart)
+* buy (or) checkout
+
 #### Token Values for data-destination
+
+* home
+* contact (us)
+* about (us)
+* ourPhone
+* ourEmail
+* sitemap
+* help
+* chat (help)
+* services
+* products
+* terms
+* explain
+* feedback
+* moreinfo
+* extrahelp
 
 ***
 ## Attribute to provide symbols<br> _(Goal: images to replace on-screen text)_
@@ -61,4 +108,4 @@ Symbols are a special type of simplification, where images take the place of tex
 
 2. However, expecting all users to have a specific symbol set installed may be overly optimistic, and so, as a fall-back authors *could* suggest a symbol taken from a common symbol set. If this were the case, user-agents that already have a symbol-set installed MUST ignore the author suggestion and render the appropriate pre-mapped symbol. Only when a pre-mapped symbol does not exist should the user-agent then apply the author suggested symbol on-demand: 
 <br><br>`<label for="bar" data-symbol="URL for the symbol">Your Principle Residence</label> <input type="textarea" id="bar" name="address" data-purpose="street-address">`<br><br>
-Example: `<label for="bar" data-symbol="http://blisssymbolics.org/refnumber/001">Your Principle Residence</label> <input type="textarea" id="bar" name="address" data-purpose="street-address">`<br><br>In this example, IF the data-purpose value has been mapped to a specific, installed symbol, then the user-agent will replace the `<label>`'s text value with the pre-mapped symbol. If however the user-agent has been flagged to always render symbols, but an existing symbol does not exist on the user's device, THEN the user-agent will source the referenced symbol provided by the author.<br><br>@data-symbol MUST only take a URL reference to the actual symbol, and is used in conjunction with either purpose (form inputs), action (this button does what?), or destination (this link takes me where?)
+Example: `<label for="bar" data-symbol="http://blisssymbolics.org/refnumber/001">Your Principle Residence</label> <input type="textarea" id="bar" name="address" data-purpose="street-address">`<br><br>In this example, **IF** the data-purpose value has been mapped to a specific, installed symbol, then the user-agent will replace the `<label>`'s text value with the pre-mapped symbol. If however the user-agent has been flagged to always render symbols, but an existing symbol does not exist on the user's device, **THEN** the user-agent will source the referenced symbol provided by the author.<br><br>@data-symbol **MUST** only take a URL reference to the actual symbol, and is used in conjunction with either purpose (form inputs), action (this button does what?), or destination (this link takes me where?)
