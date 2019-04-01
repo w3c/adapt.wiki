@@ -34,7 +34,7 @@ Data-inputs (fields) are already programmatically determined by using the `<inpu
 * `<label for="bar">Your Principle Residence</label> <input type="textarea" id="bar" name="address" data-purpose="street-address">`
 
 #### Token Values for data-purpose
-* To keep this page brief and readable, I will not lost all of the proposed token values (53), however, they are (should be) the equivalent to what we have in WCAG 2.1 (SC 1.3.5)
+* To keep this page brief and readable, I will not list all of the proposed token values (53), however, they are (should be) the equivalent to what we have in WCAG 2.1 (SC 1.3.5)
 
 (Note: the current collection of token values are applicable only on the input type of text `<input type="text">` (or, in the case of address, also on `<textarea>`. However, there currently are no token values for input types of `radio button`, `checkbox`, or `<select>` - values which will need to be created/added to our specification.)
 
