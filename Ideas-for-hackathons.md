@@ -1,11 +1,11 @@
 This page is ideas for hackathons and tools, based on the work of this task force.
 
 Useful links:
-Getting started with our specification - this explains the different pieces: https://github.com/w3c/personalization-semantics/wiki/Getting-started-with-personalization-semantics 
-the specification: https://w3c.github.io/personalization-semantics/#vocabulary-identification
-Vocabulary: It also has list of what is a tocken , uri and text attribute https://raw.githack.com/w3c/personalization-semantics/value-list/vocabulary-list/index.html
-requirements: https://rawgit.com/w3c/personalization-semantics/requirements/requirements/index.html#abstract
-wiki on implemetion - please add anything you do here - we would love to hear about it!: https://github.com/w3c/personalization-semantics/wiki/Comparison-of-ways-to-use-vocabulary-in-content
+* Getting started with our specification - this explains the different pieces: https://github.com/w3c/personalization-semantics/wiki/Getting-started-with-personalization-semantics 
+* the specification: https://w3c.github.io/personalization-semantics/#vocabulary-identification
+* Vocabulary: It also has list of what is a tocken , uri and text attribute https://raw.githack.com/w3c/personalization-semantics/value-list/vocabulary-list/index.html
+* requirements: https://rawgit.com/w3c/personalization-semantics/requirements/requirements/index.html#abstract
+* wiki on implemetion - please add anything you do here - we would love to hear about it!: https://github.com/w3c/personalization-semantics/wiki/Comparison-of-ways-to-use-vocabulary-in-content
 
 ## Ideas
 
@@ -19,7 +19,7 @@ We have some usecase for simpler interfaces for people with language impairments
 We have an outline to **help people  have sensitivity** to certain words or topics; based on personal preference, culture or disability which are expressed on a page using text, images or video. See 
 https://github.com/w3c/personalization-semantics/wiki/Use-cases#content-filtering-inception
 
-**Adaptable widgets **- Toolbar for critical features. See
+**Adaptable widgets**- Toolbar for critical features. See
 https://docs.google.com/document/d/1pVDk9fg7rqSjIWs8ssAhPUpOw2ScF-CxfCdOzyExWQo/edit?usp=sharing   
 
 **Templates for user profiles with different disabilites** that help people with different disabilites. We would love to see a profile for people with different disabilities such as low vision, photosensitivity, dyselcxia, dyscalicilua etc..
