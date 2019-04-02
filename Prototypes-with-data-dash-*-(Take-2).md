@@ -36,7 +36,7 @@ Data-inputs (fields) are already programmatically determined by using the `<inpu
 #### Token Values for data-purpose
 * To keep this page brief and readable, I will not list all of the proposed token values (53), however, they are (should be) the equivalent to what we have in WCAG 2.1 (SC 1.3.5)
 
-(Note: the current collection of token values are applicable only on the input type of text `<input type="text">` (or, in the case of address, also on `<textarea>`. However, there currently are no token values for input types of `radio button`, `checkbox`, or `<select>` - values which will need to be created/added to our specification.)
+(Note: the current collection of token values, when used with the @autocomplete attribute, are applicable only on the input type of text `<input type="text">` (or, in the case of address, also on `<textarea>`. However, there currently are no @autocomplete values for input types of `radio button`, `checkbox`, or `<select>` - values which will need to be created/added to our specification.)
 
 ### Links and Buttons = "action", "destination", or "action + destination"
 Putting aside the fact that many page authors are still unclear over choosing links versus buttons (links go to a new page or a section of the same page, buttons enact some kind of function or operation), for either the goal is to ensure that the user understands what will happen if or when they interact with that element. Generally, buttons will take an action value, whereas links will take a destination value. Some buttons (use-case: help modal) may take both values, if the action is to effectively render a new page somehow.
