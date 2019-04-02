@@ -64,4 +64,4 @@ This page is an iterface to make a json profile that works this the athena app: 
 https://orish88.github.io/personalization-testing/
 
 ## Create Working Prototypes 
-Create working prototypes, using data-*, for all semantics we have defined or are in discussion. A simple list of attributes along with a description of how they should behave can be given to the participants. More specifically, show how each attribute behaves and manipulates the DOM. This should be easy because of the use of data-. **Note**- I think we should be doing this outside the context of the hackathon if no one picks it up.
+Create working prototypes, using data-*, for all semantics we have defined or are in discussion. A simple list of attributes along with a description of how they should behave can be given to the participants. More specifically, show how each attribute behaves and manipulates the DOM. This should be easy because of the use of data-. **Note**: I think we should be doing this outside the context of the hackathon if no one picks it up.
