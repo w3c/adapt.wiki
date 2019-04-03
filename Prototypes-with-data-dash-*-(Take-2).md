@@ -17,7 +17,7 @@ The intention here is to provide, programmatically, alternative text values, not
 
 
 
-Attribute values of data-explain, data-feedback, data-moreinfo, and data-extrahelp would all take URLs (links to the explanation, feedback, more information or extra help), and are more appropriate in the following section (Purpose, Action or **Destination**.)
+Attribute values of data-feedback, data-moreinfo, and data-extrahelp would all take URLs (links to the explanation, feedback, more information or extra help), and are more appropriate in the following section (Purpose, Action or **Destination**.)
 
 ***
 ## Attributes used to convey purpose, action, or destination<br>  _(Goal: "Why is this here, and what am I supposed to do with it?")_
