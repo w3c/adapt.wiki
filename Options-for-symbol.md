@@ -1,4 +1,5 @@
 Use case (taken from usecase page)
+
 Those who have a severe speech and physical impairment the use of symbols to represent words is their primary means of communication for both consuming and producing information. Some users communicate through the use of symbols, rather than written text, as part of an Augmentative and Alternative Communication (AAC) system. Symbol users face a wide variety of barriers to accessing web content, but one of the main challenges is a lack of standard interoperability or a mechanism for translating how a concept is represented in one symbol set to how it may be represented in another symbol set. 
 
 Solutions for Symbol
@@ -11,13 +12,14 @@ When there is more than one concept, multiple concepts can be referenced by sepa
 
 Note that a unicef consortium is mapping the different open symbol libraries to a reference symbol (at blisssymbolics) to enable this. See the implementations page
 
-## Implmetion options 
-### Option 1 Bliss URLs for each BCI symbol  reference number
+
+## Implementations   options 
+### Option 1 -  Bliss URLs for each BCI symbol reference number
 `code: <img symbol="http://blisssymbolics.org/refnumber/001" href="mysymb.bmp">`
 Here we use bliss refrnce nodes. 
 
-**Advantage**
-* EAch symbol can be mapped to words or terms. Has been mapped to other concepts libraries
+**Advantages**
+* Each symbol can be mapped to words or terms. Has been mapped to other concepts libraries
 * Bliss is a very big and international - almost 6000 concepts that are in use as unique symbols concepts
 * Bliss have a process to add new symbols about every 3 months. Anyone can propose a new concept and hope to have it give a node URI in 3 months
 * They address all parts of speech
@@ -27,7 +29,7 @@ Here we use bliss refrnce nodes.
 * BCI currently maintains 9 diverse languages but is in use in many more locations, so it is not very culturally biased.
 
 
-**Disdvantage**
+**Disadvantages**
 * we do not "own" Bliss
 * Long URLS
 
@@ -36,41 +38,42 @@ links
 http://www.blissymbolics.org/index.php/resources
 
 
-### Option 2 use BCI  reference number
+### Option 2  - Use BCI reference number by themselves
 Use only the refrence number from as used by bliss
 `code: <img symbol="001" href="mysymb.bmp">`
 Here we use bliss refrnce nodes. 
 
-**Advantage**
+**Advantages**
 * We can use any BCI  reference number so we have most of the advatages of bliss
 * we are not dependent on BLISS. We can keep a document of what each number represents and add to it if we feel a need
 * shorter URLS
 * if bliss add new symbols our symbols mapping should just work, so long as diffrent symbol sets maintain their mappong
 
-**Disdvantage**
+**Disadvantages**
 * slightly harder to automatically add actual symbols as well
 
 
-### Option 3 - terms
+### Option 3 - Use terms
 `code: <img symbol="girl" href="mysymb.bmp">`
 Here we use a term for each symbol. we can start off 
 
-**Advantage**
+**Advantages**
 * Terms are easier to read and understand
+* We could merge with purpose?
 
-**Disdvantage**
+**Disadvantages**
 * harder to automatically add actual symbols as we need to create mapping
 * our library of terms will age (bliss keep it maintained). This is a big deal as language on the internet changes fast
 
-### Option 4 - hybrid terms and bic ref
-`code: <img symbol="girl" href="mysymb.bmp">`
+### Option 4 - A hybrid  of terms and BIC refnumbers
 
-`code: <img symbol="0291" href="mysymb2.bmp">`
+`code: <img symbol="girl" href="mysymb1.bmp">`
+`code: <img symbol="291" href="mysymb2.bmp">`
 Here we use a term for each symbol but you can also use the bic reference, so it will grow with bliss,
 
-**Advantage**
-* Terms are easier to read and understand
-* it drows with bliss if we stop maintaining it
+**Advantages**
+* Terms are easier to read and understand,
+* it grows with bliss if we stop maintaining it,
 * we can also add more terms if we find bliss stops working well for us, or are missing terms
 
 ### Option 5 - wordnet or other corpus
@@ -79,14 +82,14 @@ This has a namespace for "WD" such as wordnet.
 Note that the sytax may be wrong - we need to work out the right way to word this
 
 
-**Advantage**
+**Advantages**
 * Often more terms then bliss
 
-**Disdvantage**
-* So many terms brakes the mapping. For example:
+**Disadvantages**
+* So many terms that brake the mapping. For example:
 `code: <Lemma writtenForm="paternal grandfather" partOfSpeech="n"/>` - will this get mapped to grandfather 
-* harder to automatically add actual symbols as we need to create mapping
-* we need to maintain the "allowed terms
-* often culturaly biased or language baised (wordnet is english)
+* harder to automatically add actual symbols as we need to create a mapping
+* we may need to maintain the "allowed terms"
+* often culturally biased or language biased (wordnet is English)
 * some parts of search are NOT supported so we need to augment
 * terms are not mapped to symbols
