@@ -12,7 +12,7 @@ When there is more than one concept, multiple concepts can be referenced by sepa
 Note that a unicef consortium is mapping the different open symbol libraries to a reference symbol (at blisssymbolics) to enable this. See the implementations page
 
 ## Implmetion options 
-### Option 1
+### Option 1 Bliss URLs for each BCI symbol  reference number
 `code: <img symbol="http://blisssymbolics.org/refnumber/001" href="mysymb.bmp">`
 Here we use bliss refrnce nodes. 
 
@@ -36,7 +36,7 @@ links
 http://www.blissymbolics.org/index.php/resources
 
 
-### Option 2
+### Option 2 use BCI  reference number
 Use only the refrence number from as used by bliss
 `code: <img symbol="001" href="mysymb.bmp">`
 Here we use bliss refrnce nodes. 
