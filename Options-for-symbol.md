@@ -123,6 +123,29 @@ json example
 * people will link to mappings file because it is easy and not address the ambiguity. this will cause people to not be able to use the content. Note that people with cognitive disabilities will often not be able to "hack" the translation and automation mistakes. This is for people with language disabilities so having one in ten words incorrect will make it useless for a lot of the intended audience.
 
 
+***
+
+## Attribute to provide symbols<br> _(Goal: images to replace on-screen text)_
+
+### Proposed Attributes:
+* data-symbol
+
+Symbols are a special type of simplification, where images take the place of text strings - for example a form label of "Address" could be rendered instead as a picture of a house (<img src="https://img.icons8.com/material/24/000000/home-page.png">). Symbols alone however, while graphic elements, should not be called using the `<img>` element; rather one of two things should happen:
+1. Individual symbol-sets should map their values to known token values, with the expectation that users who require symbols will already have **a set of symbols installed on their computer** (for use in both web pages, web applications and stand-alone computer programs). There are [multiple symbol-sets and icon-sets available](https://icons8.com/icon/64984/home-page), and ideally the end-user will get the symbol ***they are accustomed to***, rather than one dictated by the page author. <br> For example, here are multiple instances of "home" (house): 
+<img src="https://img.icons8.com/ios/24/000000/home-page.png"> | <img src="https://img.icons8.com/material/24/000000/home-page.png"> | <img src="https://img.icons8.com/color/24/000000/home-page.png"> | <img src="https://img.icons8.com/plasticine/24/000000/home-page.png"> | <img src="https://img.icons8.com/cotton/24/000000/home-page.png"> - it is not unreasonable to suggest that an end-user, anticipating this <img src="https://img.icons8.com/material/24/000000/home-page.png"> may not recognize that it is the equivalent to <img src="https://img.icons8.com/cotton/24/000000/home-page.png"> (or vice-versa).
+
+2. However, expecting all users to have a specific symbol set installed may be overly optimistic, and so, as a fall-back authors *could* suggest a symbol taken from a common symbol set. If this were the case, user-agents that already have a symbol-set installed **MUST** ignore the author suggestion and render the appropriate pre-mapped symbol. Only when a pre-mapped symbol does not exist should the user-agent then apply the author suggested symbol on-demand: 
+<br><br>`<label for="bar" data-symbol="URL for the symbol">Your Principle Residence</label> <input type="textarea" id="bar" name="address" data-purpose="street-address">`<br><br>
+Example: `<label for="bar" data-symbol="http://blisssymbolics.org/refnumber/001">Your Principle Residence</label> <input type="textarea" id="bar" name="address" data-purpose="street-address">`<br><br>In this example, **IF** the data-purpose value has been mapped to a specific, installed symbol, **THEN** the user-agent will replace the `<label>`'s text value with the pre-mapped symbol. If however the user-agent has been flagged to always render symbols, but an existing symbol does not exist on the user's device, **THEN** the user-agent will source the referenced symbol provided by the author.<br><br>@data-symbol **MUST** only take a URL reference to the actual symbol, and is used in conjunction with either purpose (form inputs), action (this button does what?), or destination (this link takes me where?)
+
+#### Token values for data-symbol
+
+* Ideally each of the token values used for data-purpose, data-action, and data-destination would also map to a unique symbol (at which point there would be no need to explicitly call for a symbol, as the user-agent would already have symbols related to all of those important functions, and would be configured to do the transformation on all content).<br>
+_(Question to be determined: should the specification explicitly re-state all of the token values used elsewhere here?)_
+* Page authors can none-the-less suggest a specific symbol with the understanding that it is only a hint, and that most users who require symbols for communication will already have one or more sets installed on their machine. In this case, the hint is furnished via a URL to the specific symbol being used 
+
+
+***
 
 ## useful links
 
