@@ -6,7 +6,7 @@ Solutions for Symbol
 
 Map symbol libraries to common concepts, so that symbols can be accurately converted to text in any language and then presented to other users in their preferred symbol library. The ability to personalize a webpage and present symbols instead can help those easily understand the content being provided.
 
-Example: In this example the author would add symbol=”name space references for the image” <img symbol="http://blisssymbolics.org/refnumber/001" href="mysymb.bmp">
+Example: In this example the author would add symbol=”name space references for the image” < span symbol="http://blisssymbolics.org/refnumber/17978" >Example </span>
 
 When there is more than one concept, multiple concepts can be referenced by separating them with white space. The order of multiple concepts should be subject predicate object. Both omissions and multiple triples are allowed.
 
@@ -15,8 +15,8 @@ Note that a unicef consortium is mapping the different open symbol libraries to 
 
 ## Implementations   options 
 ### Option 1 -  Bliss URLs for each BCI symbol reference number
-`code: <img symbol="http://blisssymbolics.org/refnumber/001" href="mysymb.bmp">`
-Here we use bliss refrnce nodes. 
+`code: <span symbol="http://blisssymbolics.org/refnumber/17978" >Example </span>`
+Here we use bliss refrnce nodes.  (
 
 **Advantages**
 * Each symbol can be mapped to words or terms. Has been mapped to other concepts libraries
@@ -40,7 +40,7 @@ http://www.blissymbolics.org/index.php/resources
 
 ### Option 2  - Use BCI reference number by themselves
 Use only the refrence number from as used by bliss
-`code: <img symbol="001" href="mysymb.bmp">`
+`code: <span symbol="17978" >Example </span>`
 Here we use bliss refrnce nodes. 
 
 **Advantages**
@@ -54,7 +54,7 @@ Here we use bliss refrnce nodes.
 
 
 ### Option 3 - Use terms
-`code: <img symbol="girl" href="mysymb.bmp">`
+`code: <span symbol="example" >Eg: </span>`
 Here we use a term for each symbol. we can start off 
 
 **Advantages**
@@ -67,8 +67,8 @@ Here we use a term for each symbol. we can start off
 
 ### Option 4 - A hybrid  of terms and BIC refnumbers
 
-`code: <img symbol="girl" href="mysymb1.bmp">`
-`code: <img symbol="291" href="mysymb2.bmp">`
+`code: <span symbol="example" >Example </span>`
+`code: <span symbol="17980" >Unversity</span>`
 Here we use a term for each symbol but you can also use the bic reference, so it will grow with bliss,
 
 **Advantages**
@@ -77,7 +77,7 @@ Here we use a term for each symbol but you can also use the bic reference, so it
 * we can also add more terms if we find bliss stops working well for us, or are missing terms
 
 ### Option 5 - wordnet or other corpus
-`code: <img symbol="wd:grandfather" href="mysymb.bmp">`
+`<span symbol="wd:example" >Example </span>`
 This has a namespace for "WD" such as wordnet. 
 Note that the sytax may be wrong - we need to work out the right way to word this
 
@@ -93,3 +93,29 @@ Note that the sytax may be wrong - we need to work out the right way to word thi
 * often culturally biased or language biased (wordnet is English)
 * some parts of search are NOT supported so we need to augment
 * terms are not mapped to symbols
+
+### Option 6 - additional implementation - linking in metadata to a mapping file
+
+then people can have there own symbols and map to it generically. If we have code inline the mapping is in place.
+We can have this work for all tokens
+`<img href="mysymbolset.com/girl.html/>`
+
+we need:
+1. In the header add a link to the mapping files
+2. A protocol for overrides so that you can use an image to mean something else - For example - one  of  the inline options above would still need to be implemented for cases where a word is used differently
+3. A format for storing the mapping in the mapping files. **NOTE the syntax is not being proposed now it is just for demonstration purposes. Let us decide if we like the direction and then agree on the syntax.** Example syntax (we know it is incorrect) 
+ `<symbol for="mysite.org/exampletic.jpeg" value="17980"/>`
+`<destination for="mysite.org/contactus.html" value="contactUs"/> `
+or some owl/rdf equivalent or a json version or both.... 
+json example
+` mysite.org/contactus.html{ context:contactUs;`
+ `easyLang:"email us or phone us";`
+ `symbol:"539" }`
+
+**Advantages**
+* essential if the author is actually adding symbols to the content - see Johns email at https://lists.w3.org/Archives/Public/public-personalization-tf/2019May/0002.html
+* makes it scalable for other cases - see my email at https://lists.w3.org/Archives/Public/public-personalization-tf/2018Dec/0005.html
+
+**Disadvantages**
+* maybe we should focus on this after we have the inline sorted out
+* we still need a way to put it inline as sometimes words and symbols are used to mean different things 
