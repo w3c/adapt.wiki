@@ -102,7 +102,7 @@ We can have this work for all tokens
 
 we need:
 1. In the header add a link to the mapping files. Example syntax: `<link rel="personalization" scr="mymappingsfile.html>`
-2. A protocol for overrides so that you can use an image to mean something else - For example - one  of  the inline options above would still need to be implemented for cases where a word is used differently
+2. A protocol for overrides so that you can use an image to mean something else - For example - one  of  the inline options above would still need to be implemented for cases where a word is used differently. Alternitvly we could use CSS cascading rules and allow people to add a higher priority file with overrides and more limited scope using xpointer. Or both.... (see https://lists.w3.org/Archives/Public/w3c-wai-gl/2003AprJun/att-0002/Interoperable_Language_Standard_-_resource_document.htm for ideas)
 3. A format for storing the mapping in the mapping files. **NOTE the syntax is not being proposed now it is just for demonstration purposes. Let us decide if we like the direction and then agree on the syntax.** Example syntax (we know it is incorrect) 
  `<symbol for="mysite.org/exampletic.jpeg" value="17980"/>`
 `<destination for="mysite.org/contactus.html" value="contactUs"/> `
@@ -121,3 +121,9 @@ json example
 * maybe we should focus on this after we have the inline sorted out
 * we still need a way to put it inline as sometimes words and symbols are used to mean different things 
 * people will link to mappings file because it is easy and not address the ambiguity. this will cause people to not be able to use the content. Note that people with cognitive disabilities will often not be able to "hack" the translation and automation mistakes. This is for people with language disabilities so having one in ten words incorrect will make it useless for a lot of the intended audience.
+
+
+
+## useful links
+
+http://www.blissymbolics.org/BlissResources/Documentation/BCI-AV_2017-11-17_(en+sv+hu+de)+deriv_symbols_(bg-col).pdf
