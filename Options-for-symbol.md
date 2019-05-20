@@ -101,7 +101,7 @@ We can have this work for all tokens
 `<img href="mysymbolset.com/girl.html/>`
 
 we need:
-1. In the header add a link to the mapping files
+1. In the header add a link to the mapping files. Example syntax: `<link rel="personalization" scr="mymappingsfile.html>`
 2. A protocol for overrides so that you can use an image to mean something else - For example - one  of  the inline options above would still need to be implemented for cases where a word is used differently
 3. A format for storing the mapping in the mapping files. **NOTE the syntax is not being proposed now it is just for demonstration purposes. Let us decide if we like the direction and then agree on the syntax.** Example syntax (we know it is incorrect) 
  `<symbol for="mysite.org/exampletic.jpeg" value="17980"/>`
