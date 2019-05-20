@@ -115,7 +115,9 @@ json example
 **Advantages**
 * essential if the author is actually adding symbols to the content - see Johns email at https://lists.w3.org/Archives/Public/public-personalization-tf/2019May/0002.html
 * makes it scalable for other cases - see my email at https://lists.w3.org/Archives/Public/public-personalization-tf/2018Dec/0005.html
+* we can extend this proposal to enable all cloud-based accessibility such as alt text, long discriptions and aria.
 
 **Disadvantages**
 * maybe we should focus on this after we have the inline sorted out
 * we still need a way to put it inline as sometimes words and symbols are used to mean different things 
+* people will link to mappings file because it is easy and not address the ambiguity. this will cause people to not be able to use the content. Note that people with cognitive disabilities will often not be able to "hack" the translation and automation mistakes. This is for people with language disabilities so having one in ten words incorrect will make it useless for a lot of the intended audience.
