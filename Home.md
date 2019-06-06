@@ -1,4 +1,42 @@
 Welcome to the personalization-semantics wiki! Feel free to see our [[Getting started with personalization semantics]] page 
+## Documents
+**Last published drafts**
+* [explainer https://www.w3.org/TR/personalization-semantics-1.0/]
+* Module 1 [Adaptable Content https://w3c.github.io/personalization-semantics/content/index.html]
+* Module 2 [Adaptable Help and Support https://w3c.github.io/personalization-semantics/help/index.html]
+* Module 3 [Adaptable Tools https://w3c.github.io/personalization-semantics/tools/index.html]
+
+**Drafts we are currently working on (editors drafts)**
+* [explainer https://w3c.github.io/personalization-semantics/]
+* Module 1 [Adaptable Content https://w3c.github.io/personalization-semantics/content/index.html]
+* Module 2 [Adaptable Help and Support https://w3c.github.io/personalization-semantics/help/index.html]
+* Module 3 [Adaptable Tools https://w3c.github.io/personalization-semantics/tools/index.html]
+
+Latest branches and supporting versions of the same information
+* [vocabulary values in sortable tables https://w3c.github.io/personalization-semantics/#vocabulary-identification]
+
+
+**Support**
+
+We have support pages in this wiki. These include:
+* [Getting started with personalization semantics]
+* [Ideas for hackathons]
+* [Use cases]
+
+
+**Scratchpads**
+
+We explore ideas in this wiki. Current pages are
+* [Options for symbol]
+* [Protoypes-with-data-dash]
+*[Prototypes with data dash * (Take 2)]
+
+
+Older scratchpads pages are
+* [Comparison of ways to use vocabulary in content]
+* [
+
+
 
 
 
