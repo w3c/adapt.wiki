@@ -13,7 +13,7 @@ Welcome to the personalization-semantics wiki! Feel free to see our [[Getting st
 * Module 3 [Adaptable Tools](https://w3c.github.io/personalization-semantics/tools/index.html)
 
 Latest branches and supporting versions of the same information
-* [Vocabulary values in sortable tables](https://raw.githack.com/w3c/personalization-semantics/rewrite-prototype/content/index.html)
+* [Vocabulary values in sortable tables](https://raw.githack.com/w3c/personalization-semantics/rewrite-prototype/content/index.html#values)
 * [Requirements](https://w3c.github.io/personalization-semantics/requirements/)
 
 **Support**
