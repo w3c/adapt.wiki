@@ -1,19 +1,19 @@
 Welcome to the personalization-semantics wiki! Feel free to see our [[Getting started with personalization semantics]] page 
 ## Documents
 **Last published drafts**
-* [[https://www.w3.org/TR/personalization-semantics-1.0/ | explainer]]
-* Module 1 [[https://www.w3.org/TR/personalization-semantics/content/index.html| Adaptable Content]]
-* Module 2 [[https://www.w3.org/TR/personalization-semantics/help/index.html| Adaptable Help and Support]]
-* Module 3 [[https://www.w3.org/TR/personalization-semantics/tools/index.html |Adaptable Tools]]
+* [explainer](https://www.w3.org/TR/personalization-semantics-1.0/)
+* Module 1 [Adaptable Content](https://www.w3.org/TR/personalization-semantics/content/index.html)
+* Module 2 [Adaptable Help and Support](https://www.w3.org/TR/personalization-semantics/help/index.html)
+* Module 3 [Adaptable Tools](https://www.w3.org/TR/personalization-semantics/tools/index.html)
 
 **Drafts we are currently working on (editors drafts)**
-* [[https://w3c.github.io/personalization-semantics explainer/]]
-* Module 1 [[https://w3c.github.io/personalization-semantics/content/index.html Adaptable Content]]
-* Module 2 [[https://w3c.github.io/personalization-semantics/help/index.html Adaptable Help and Support]]
-* Module 3 [[https://w3c.github.io/personalization-semantics/tools/index.html Adaptable Tools]]
+* [explainer](https://www.w3.org/TR/personalization-semantics-1.0/)
+* Module 1 [Adaptable Content](https://w3c.github.io/personalization-semantics/content/index.html)
+* Module 2 [Adaptable Help and Support](https://w3c.github.io/personalization-semantics/help/index.html)
+* Module 3 [Adaptable Tools](https://w3c.github.io/personalization-semantics/tools/index.html)
 
 Latest branches and supporting versions of the same information
-* [[https://w3c.github.io/personalization-semantics/#vocabulary-identification vocabulary values in sortable tables]]
+* [vocabulary values in sortable tables](https://w3c.github.io/personalization-semantics/#vocabulary-identification)
 * requirements
 
 **Support**
