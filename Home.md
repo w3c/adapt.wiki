@@ -13,7 +13,7 @@ Welcome to the personalization-semantics wiki! Feel free to see our [[Getting st
 * Module 3 [Adaptable Tools](https://w3c.github.io/personalization-semantics/tools/index.html)
 
 Latest branches and supporting versions of the same information
-* [Vocabulary values in sortable tables](https://w3c.github.io/personalization-semantics/#vocabulary-identification)
+* [Vocabulary values in sortable tables](https://raw.githack.com/w3c/personalization-semantics/rewrite-prototype/content/index.html)
 * [Requirements](https://w3c.github.io/personalization-semantics/requirements/)
 
 **Support**
@@ -110,7 +110,6 @@ WCAG 2.1
 * https://www.w3.org/TR/WCAG21/#contextual-information
 * https://rawgit.com/w3c/wcag21/support-personalization_ISSUE-6/guidelines/#purpose-of-controls
 * https://www.w3.org/WAI/GL/wiki/WCAG_2.1_timeline
-
 
 
 
