@@ -14,7 +14,7 @@ Welcome to the personalization-semantics wiki! Feel free to see our [[Getting st
 
 Latest branches and supporting versions of the same information
 * [Vocabulary values in sortable tables](https://w3c.github.io/personalization-semantics/#vocabulary-identification)
-* requirements
+* [Requirements](https://w3c.github.io/personalization-semantics/requirements/)
 
 **Support**
 
