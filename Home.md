@@ -7,7 +7,7 @@ Welcome to the personalization-semantics wiki! Feel free to see our [[Getting st
 * Module 3 [Adaptable Tools](https://www.w3.org/TR/personalization-semantics-tools-1.0/)
 
 **Drafts we are currently working on (editors drafts)**
-* [Explainer](https://www.w3.org/TR/personalization-semantics-1.0/)
+* [Explainer](https://w3c.github.io/personalization-semantics/)
 * Module 1 [Adaptable Content](https://w3c.github.io/personalization-semantics/content/index.html)
 * Module 2 [Adaptable Help and Support](https://w3c.github.io/personalization-semantics/help/index.html)
 * Module 3 [Adaptable Tools](https://w3c.github.io/personalization-semantics/tools/index.html)
