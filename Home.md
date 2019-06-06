@@ -1,10 +1,10 @@
 Welcome to the personalization-semantics wiki! Feel free to see our [[Getting started with personalization semantics]] page 
 ## Documents
 **Last published drafts**
-* [[https://www.w3.org/TR/personalization-semantics-1.0/ explainer ]]
-* Module 1 [[https://www.w3.org/TR/personalization-semantics/content/index.html Adaptable Content]]
-* Module 2 [[https://www.w3.org/TR/personalization-semantics/help/index.html Adaptable Help and Support]]
-* Module 3 [[https://www.w3.org/TR/personalization-semantics/tools/index.html Adaptable Tools]]
+* [[https://www.w3.org/TR/personalization-semantics-1.0/ | explainer]]
+* Module 1 [[https://www.w3.org/TR/personalization-semantics/content/index.html| Adaptable Content]]
+* Module 2 [[https://www.w3.org/TR/personalization-semantics/help/index.html| Adaptable Help and Support]]
+* Module 3 [[https://www.w3.org/TR/personalization-semantics/tools/index.html |Adaptable Tools]]
 
 **Drafts we are currently working on (editors drafts)**
 * [[https://w3c.github.io/personalization-semantics explainer/]]
