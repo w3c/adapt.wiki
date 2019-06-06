@@ -39,7 +39,7 @@ Older scratchpads pages are
 
 
 
-## Current work
+## also see 
 [[Task list for semantics]]
 
 [[user needs collections]]
