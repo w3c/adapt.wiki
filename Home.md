@@ -28,9 +28,11 @@ We have support pages in this wiki. These include:
 * [[Use cases]]
 
 
+
 **Scratchpads**
 
 We explore ideas in this wiki. Current pages are
+* [[Related vocabularies]]
 * [[Options for symbol]]
 * [[Protoypes-with-data-dash]]
 * [[Prototypes with data dash * (Take 2)]]
