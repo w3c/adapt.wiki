@@ -88,6 +88,8 @@ committed publications
 * Becky: help type, including moreinfo ,Extra help ,help type 
 * Thadd:  reminders and messages
 
+See also [open actions](https://www.w3.org/WAI/APA/task-forces/personalization/track/actions/open).
+
 ## Some useful links 
 
 
