@@ -15,7 +15,7 @@ Note that a unicef consortium is mapping the different open symbol libraries to 
 
 ## Implementations   options 
 ### Option 1 -  Bliss URLs for each BCI symbol reference number
-`code: <span symbol="http://blisssymbolics.org/refnumber/17978" >Example </span>`
+`code: <span data-symbol="http://blisssymbolics.org/refnumber/17978" >Example </span>`
 Here we use bliss refrnce nodes.  (
 
 **Advantages**
@@ -40,7 +40,7 @@ http://www.blissymbolics.org/index.php/resources
 
 ### Option 2  - Use BCI reference number by themselves
 Use only the refrence number from as used by bliss
-`code: <span symbol="17978" >Example </span>`
+`code: <span data-symbol="17978" >Example </span>`
 Here we use bliss refrnce nodes. 
 
 **Advantages**
@@ -54,7 +54,7 @@ Here we use bliss refrnce nodes.
 
 
 ### Option 3 - Use terms
-`code: <span symbol="example" >Eg: </span>`
+`code: <span data-symbol="example" >Eg: </span>`
 Here we use a term for each symbol. we can start off 
 
 **Advantages**
@@ -67,8 +67,8 @@ Here we use a term for each symbol. we can start off
 
 ### Option 4 - A hybrid  of terms and BIC refnumbers
 
-`code: <span symbol="example" >Example </span>`
-`code: <span symbol="17980" >Unversity</span>`
+`code: <span data-symbol="example" >Example </span>`
+`code: <span data-symbol="17980" >Unversity</span>`
 Here we use a term for each symbol but you can also use the bic reference, so it will grow with bliss,
 
 **Advantages**
@@ -77,7 +77,7 @@ Here we use a term for each symbol but you can also use the bic reference, so it
 * we can also add more terms if we find bliss stops working well for us, or are missing terms
 
 ### Option 5 - wordnet or other corpus
-`<span symbol="wd:example" >Example </span>`
+`<span data-symbol="wd:example" >Example </span>`
 This has a namespace for "WD" such as wordnet. 
 Note that the sytax may be wrong - we need to work out the right way to word this
 
