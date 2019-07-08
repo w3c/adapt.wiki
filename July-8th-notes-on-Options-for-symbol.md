@@ -1,24 +1,29 @@
 ## Currently favoring a hybrid of Option 4 with ideas from Option 6.
 ### Option 4 - A hybrid of BIC reference numbers or common terms
 
-`<span data-symbol="12322" >ability</span>`
+`<span data-symbol="12322">ability</span>`
 
 **OR**
 
-`<span data-symbol="ability" >ability</span>`
+`<span data-symbol="ability">ability</span>`
 
-In discussion, using the BIC reference number as our #Key number (or Master numeric ID number) allows both common term references (precedent: CSS color values) as well as the ability to create a custom mapping table, which allows for the support of multiple symbol sets - all that is required is a mapping table against the common #Key number.
+In discussion, using the BIC reference number as our **#Key number** (or Master numeric ID number) allows both common term references (precedent: CSS color values) as well as the ability to create a custom mapping table, which allows for the support of multiple symbol sets - all that is required is a mapping table against the common **#Key number**.
 
 #### Open questions
-* How many 'common terms' should we support? 100? 250? 500? 1000? (Bliss currently supports 5825 symbols as of July 8, 2019)
+* How many 'common terms' should we support? 100? 250? 500? 1000? ([Bliss currently supports 5825 symbols](http://www.blissymbolics.org/index.php/resources) as of July 8, 2019)
 * Where will the mapping table of common terms to Master ID Numbers be hosted?
 * Who is responsible for the drafting and maintenance of that mapping table?
+* How do we reference the Master ID Numbers in a document? (see Option 6 Ideas below)
 
+
+***
 
 ## Option 6 - additional implementation - linking in metadata to a mapping file
-* We need to continue to explore HOW we can reference an external or custom mapping file. 
-* John expressed wariness of using an XML format
+* We need to continue to explore HOW we can reference the Master ID Numbers or an external or custom mapping file. 
 * Suggestions include using `<link rel="personalization" scr="mymappingsfile.html>` or Schema.org's **[accessibilityFeature](https://schema.org/accessibilityFeature)** property (although we will need to create/request a new **[Accessibility term](https://www.w3.org/wiki/WebSchemas/Accessibility#Accessibility_terms_.28Version_2.0.29)** to meet our purpose). One advantage of using Schema.org's mechanism is that it supports Microdata, RDFa and JSON notation formats.
+* John expressed wariness of using an XML format
+
+***
 
 ## Example mapping file showing both "common terms" as well as an illustration of mapping to the Wordnet taxonomy.
 
@@ -100,7 +105,7 @@ In discussion, using the BIC reference number as our #Key number (or Master nume
  <tr height=40 style='mso-height-source:userset;height:30.05pt'>
   <td colspan=5 height=40 class=xl73 width=734 style='height:30.05pt;
   width:549pt'>** While the taxonomical term of 'alligator, crocodile' is part
-  of the &quot;top 500&quot; terms in Bliss, I am excluding it for illustrative
+  of the terms in Bliss, I am excluding it as being 'outside' of a Common list of 500 terms, for illustrative
   purposes only.</td>
  </tr>
 </table>
