@@ -28,7 +28,7 @@ I believe we are also in agreement that providing a full URL to the specific sym
 ***
 
 ## Example mapping file showing both "common terms" as well as an illustration of mapping to the Wordnet taxonomy.
-
+(I selected 5 random terms for illustrative purposes only)
 <table border=0 cellpadding=0 cellspacing=0 width=734 style='border-collapse:
  collapse;table-layout:fixed;width:549pt'>
 
