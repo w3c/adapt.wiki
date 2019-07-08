@@ -7,7 +7,9 @@
 
 `<span data-symbol="ability">ability</span>`
 
-In discussion, using the BIC reference number as our **#Key number** (or Master numeric ID number) allows both common term references (precedent: CSS color values) as well as the ability to create a custom mapping table, which allows for the support of multiple symbol sets - all that is required is a mapping table against the common **#Key number**.
+In discussion, using the BIC reference number as our **#Key number** (or Master numeric ID number) allows both common term references (precedent: CSS color values) as well as the ability to create a custom mapping table, which allows for the support of multiple symbol sets - all that is required is a mapping table against the common **#Key number**. 
+
+I believe we are also in agreement that providing a full URL to the specific symbol is too heavy an author burden, and demands a lot of repeated (and thus redundant) code. Helper applications should be created in such a fashion as to take the **#Key number** or **common term** and "run with it" without the author providing a fully resolving URI.
 
 #### Open questions
 * How many 'common terms' should we support? 100? 250? 500? 1000? ([Bliss currently supports 5825 symbols](http://www.blissymbolics.org/index.php/resources) as of July 8, 2019)
@@ -35,7 +37,7 @@ In discussion, using the BIC reference number as our **#Key number** (or Master 
   ONLY)</font></td>
   <td class=xl66 width=131 style='width:98pt' valign="top"><b>Bliss Definition</b></td>
   <td class=xl66 width=143 style='width:107pt' valign="top"><b>Common Term</b> <font class="font0">(precedent:
-  CSS named color values - i.e. &quot;red&quot;)</font></td>
+  CSS named color values - i.e. &quot;red&quot; = &quot;#ff0000&quot;)</font></td>
   <td class=xl66 width=149 style='width:111pt' valign='top'><b>Custom Mapping to specific
   symbols taxonomy</b> <br>
     <font class="font0">(such as wordnet or other corpus)</font></td>
