@@ -33,9 +33,9 @@ I believe we are also in agreement that providing a full URL to the specific sym
  collapse;table-layout:fixed;width:549pt'>
 
  <tr height=100 style='height:75.15pt'>
-  <td height=100 class=xl66 width=131 style='height:75.15pt;width:98pt'><b>Master Numeric ID</b> <font class="font0">(Will reference the Bliss numbers taxonomy
+  <td height=100 class=xl66 width=131 style='height:75.15pt;width:98pt'><b>Master Numeric ID</b> <br><font class="font0">(Will reference the <u>Bliss numbers taxonomy</u>
   ONLY)</font></td>
-  <td class=xl66 width=131 style='width:98pt' valign="top"><b>Bliss Definition</b></td>
+  <td class=xl66 width=131 style='width:98pt' valign="top"><b>Bliss Definition</b><br></td>
   <td class=xl66 width=143 style='width:107pt' valign="top"><b>Common Term</b> <font class="font0">(precedent:
   CSS named color values - i.e. &quot;red&quot; = &quot;#ff0000&quot;)</font></td>
   <td class=xl66 width=149 style='width:111pt' valign='top'><b>Custom Mapping to specific
