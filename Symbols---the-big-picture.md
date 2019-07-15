@@ -4,7 +4,7 @@ After today's (2017-07-15) meeting I thought I'd write down my understanding of 
 Authors should be able to add AAC symbol references to content to support the meaning and provide an alternative for people who use symbols for their communication.  In this usecase symbols are their own language that is used to enhance other content, or completley replace it. Then, if a user's personalization preferences declare they like to see symbols they should be displayed.  Sometimes the content is only ever symbols - for example in communications charts.
 
 ## Markup
-The mechanism for selecting the content that the symbols support should be flexible to alow authors to apply symbols to large areas or single words. Ideally it will use only standard HTML elements, probably <div> or <span>.
+The mechanism for selecting the content that the symbols support should be flexible to alow authors to apply symbols to large areas or single words. Ideally it will use only standard HTML elements, probably &lt;div&gt; or &lt;span&gt;.
 
 ### Symbol references
 
