@@ -10,7 +10,7 @@ The mechanism for selecting the content that the symbols support should be flexi
 
 The mechanics of providing the ref[s] to the specific symbol[s] should also use standard HTML mechanisms, most likely an new attribute to specify the symbol[s]. 
 
-The mounting and encoding of references needs to be compatible with other personalization semantics mechansims - see [https://github.com/w3c/personalization-semantics/wiki/Options-for-symbol](Options for Symbol).
+The mounting and encoding of references needs to be compatible with other personalization semantics mechansims - see [Options for Symbol](https://github.com/w3c/personalization-semantics/wiki/Options-for-symbol).
 
 Ideally the HTML spec will eventually be extended to provide new markup for symbol references but until then existing user-land extension mechanism will be used eg `data-*` attributes.
 
@@ -30,7 +30,7 @@ A basic schema will be as simple as an
 
 Each symbol set would need to maintain a map from their own local id to this common ontology. The mapping could be community contributed - like TypeScript typings for npm packages.
 
-See [https://github.com/w3c/personalization-semantics/wiki/July-8th-notes-on-Options-for-symbol](July 8th notes on Options for symbol)
+See [July 8th notes on Options for symbol](https://github.com/w3c/personalization-semantics/wiki/July-8th-notes-on-Options-for-symbol)
 
 ## Rendering.
 Ideally, this would be done by browsers which also process use preferences for personalisation. Until then this could be done at page code level using a code library, as a browser extension or even a javascript bookmarklet.
