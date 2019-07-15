@@ -26,7 +26,7 @@ Symbol sets are highly personal and may be localized so can be expected to be re
 
 >[JF: I'd be careful with taking the CSS comparison too far, as, for example, I don't think we should be contemplating any form of cascade. Instead, using one of the possible techniques contemplated for "mounting", it would only reference *one* symbol set, and not multiples (such as if this, else that, else the 3rd...)]
  
-## Onotology
+## Ontology
 
 A single master ontology would appear to be preferable to letting each symbol set have it's own. Then other symbol sets will provide mappings to the master ontology. This would be easier to manage and should encourage some standardization. There are a lot of issues wrapped up in this, including technical and political. For example what format will the ontology be in, where does it live, who is responsible for managing it? One possibility is to use the Bliss Symbols set.
 
