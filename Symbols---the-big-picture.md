@@ -31,10 +31,10 @@ Symbol sets are highly personal and may be localized so can be expected to be re
 
 ### Symbol Set
 
-A markup mechanism is required to define a specific symbol set. It can be a document scope as only a single set is expected to be required. As new symbols sets may appear over time this needs to be extensable. 
+A markup mechanism is required to define a specific symbol set to be used. It can be at document scope as only a single set is expected to be required. As new symbols sets may appear over time this needs to be extensable. 
 
 ### Mapping to Master ontology
-A 'mapping' is also required to the master symbol ontology (see below) from the symbol set's specific symbols "ids".
+A 'mapping' is required to the master symbol ontology from the symbol set's specific symbols "ids". If an existing symbol set is used as the master ontology (eg Bliss) an optimisation can be made when that symbol set is chosen.
 
 Each symbol set will need to maintain this mapping. Given the potential size of the mapping it size it will most likely be linked to from the content rather than embedded in it. 
 
