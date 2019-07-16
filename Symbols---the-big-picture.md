@@ -24,20 +24,20 @@ A basic schema will be as simple as an
 
 See [July 8th notes on Options for symbol](https://github.com/w3c/personalization-semantics/wiki/July-8th-notes-on-Options-for-symbol)
 
-### Symbol sets
+## Symbol set selection
 
 Symbol sets are highly personal and may be localized so can be expected to be requested via personalization preferences. However authors are likely to want to specify a specific symbol set in their content. 
 
-#### Symbol Set
+### Symbol Set
 
 A markup mechanism is required to define a specific symbol set. As new symbols sets may appear over time this needs to be extensable. 
 
-#### mapping
-A 'mapping' is also required from the master symbol ontology (see below) to the symbol set's specific symbols "ids".
+### Mapping to Master ontology
+A 'mapping' is also required to the master symbol ontology (see below) from the symbol set's specific symbols "ids".
 
-Each symbol set will need to maintain this mapping. Given the potential size of the mapping it size it will most likely be linked to from the content rather than embedded. 
+Each symbol set will need to maintain this mapping. Given the potential size of the mapping it size it will most likely be linked to from the content rather than embedded in it. 
 
-The symbols set identifcation and mapping link could be combined.
+The symbols set identification and mapping link could be combined.
 
 Currently this mapping is being proposed as using Schema.org metadata annotation, as it is already supported and can be authored as Microdata, RDFa or even as JSON. The other proposal is to use `<link rel...>`
 
