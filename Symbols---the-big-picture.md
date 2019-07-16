@@ -3,7 +3,8 @@ After today's (2017-07-15) meeting I thought I'd write down my understanding of 
 ## Requirements
 Authors should be able to add AAC symbol references to content so they are displayed to support the meaning and provide an alternative for people who use symbols as their communication 'language'. Then, if a user's personalization preferences declare they want symbols they will be displayed.  Sometimes the content designed to be only symbols - for example in communications charts.
 
-## Markup
+## Symbol to content relationship
+
 The mechanism for selecting the content that the symbols support should be flexible to allow authors to apply symbols to large areas or single words. It will thus apply to standard HTML block-level or in-line elements.
 
 ### Symbol references
@@ -30,7 +31,7 @@ Symbol sets are highly personal and may be localized so can be expected to be re
 
 ### Symbol Set
 
-A markup mechanism is required to define a specific symbol set. As new symbols sets may appear over time this needs to be extensable. 
+A markup mechanism is required to define a specific symbol set. It can be a document scope as only a single set is expected to be required. As new symbols sets may appear over time this needs to be extensable. 
 
 ### Mapping to Master ontology
 A 'mapping' is also required to the master symbol ontology (see below) from the symbol set's specific symbols "ids".
