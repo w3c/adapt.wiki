@@ -27,7 +27,7 @@ we probably need
 1. a standard reference mechanism could be the number user by bliss or the common term for the concept for very comen concepts. This is like using a number for the color in CSS but you can also say "green" or another term for a limited set of very common colours
 
 
-##Solutions for Symbol- for standard reference mechanism
+## Solutions for Symbol- for standard reference mechanism
 
 Map symbol libraries to common concepts, so that symbols can be accurately converted to text in any language and then presented to other users in their preferred symbol library. The ability to personalize a webpage and present symbols instead can help those easily understand the content being provided.
 
