@@ -15,13 +15,13 @@ It should be noted that the users who depend on symbols the most may struggle th
 
 The task force understands that making a scalable solution may, therefore, make a solution not useable for the earlier use cases. We may need a multi-phase solution so that the earlier usecase are supported sooner.
 
-## The pieces
+## The pieces##
 
 we probably need
-# a standard reference mechanism for each concept common in symbols (such as the BIC number / a url an/or a term)
-# a way to associate new symbol(s) with the common symbol in the document or content
-# a way to associate new symbol(s) with the common symbol in a mapping file
-# a way to reference a mapping file to use in the content
+1. a standard reference mechanism for each concept common in symbols (such as the BIC number / a url an/or a term)
+1.  a way to associate new symbol(s) with the common symbol in the document or content
+1.  a way to associate new symbol(s) with the common symbol in a mapping file
+1.  a way to reference a mapping file to use in the content
 
 AT this point we seem to agree
 # a standard reference mechanism could be the number user by bliss or the common term for the concept for very comen concepts. This is like using a number for the color in CSS but you can also say "green" or another term for a limited set of very common colours
