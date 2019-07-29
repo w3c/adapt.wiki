@@ -19,8 +19,8 @@ The task force understands that making a scalable solution may, therefore, make 
 
 we probably need
 1. a standard reference mechanism for each concept common in symbols (such as the BIC number / a url an/or a term)
-1.  a way to associate new symbol(s) with the common symbol in the document or content 
-1.  a way to associate new symbol(s) with the common symbol in a mapping file (phase 2 for scalability for authors if the content provider is using their own symbols?)
+1.  a way to associate new symbol(s) with the reference mechanism in the document or content 
+1.  a way to associate new symbol(s) with the reference mechanism in a mapping file (phase 2 for scalability for authors if the content provider is using their own symbols?)
 1.  a way to reference a mapping file to use in the content (phase 2 for scalability for authors if the content provider is using their own symbols?)
 
 **AT this point we seem to agree**
