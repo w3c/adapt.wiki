@@ -1,0 +1,23 @@
+
+
+# **Last published drafts**
+* [Explainer](https://www.w3.org/TR/personalization-semantics-1.0/)
+* Module 1 [Adaptable Content](https://www.w3.org/TR/personalization-semantics-content-1.0/)
+* Module 2 [Adaptable Help and Support](https://www.w3.org/TR/personalization-semantics-help-1.0/)
+* Module 3 [Adaptable Tools](https://www.w3.org/TR/personalization-semantics-tools-1.0/)
+
+# **Use-Cases**
+Here is our [use-case examples](https://github.com/w3c/personalization-semantics/wiki/Use-cases)
+
+# **Getting Started**
+Here is our [Getting Started with Personalized Semantics documentation](https://github.com/w3c/personalization-semantics/wiki/Getting-started-with-personalization-semantics).
+
+# **Symbol Demo**
+
+Listed below are the steps needed to run the Personalized Symbol Demo.  It is important to point out that this demo was based on our original documentation which used aui-symbol which we have decided to used data-symbol instead so we can test our design and not have to have browsers implement aui-symbol in order to have valid HTML pages.  These demos will be updated to the new data-symbol implementation soon.
+
+In Step #2 Setting up the profile shows the power of symbol translation and facilitating communication mutually unintelligible symbol systems.
+
+1. Install this [extension to personalize the Symbols Demo below](https://drive.google.com/open?id=1fCg8Z8bFusv0w0GUg7QfpoJbe0NR50Oh).
+2. Create a [Personalization Profile](https://personalization-f08cf.firebaseapp.com/)
+3. Visit the [Symbol Demo Page](https://mycult-5c18a.firebaseapp.com/)
