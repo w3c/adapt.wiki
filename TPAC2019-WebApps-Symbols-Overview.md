@@ -22,4 +22,5 @@ In Step #2 Setting up the profile shows the power of symbol translation and faci
 2. Create a [Personalization Profile](https://personalization-f08cf.firebaseapp.com/)
 3. Visit the [Symbol Demo Page](https://mycult-5c18a.firebaseapp.com/)
 
-To add the symbols and personalize the page press the small eagle icon in the toolbar. you can change the setting in your profile or make new ones.
+To add the symbols and personalize the page, press the small eagle icon in the toolbar. You can change the setting in your profile or make new ones.
+
