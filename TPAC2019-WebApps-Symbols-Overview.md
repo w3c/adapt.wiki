@@ -14,7 +14,7 @@ Here is our [Getting Started with Personalized Semantics documentation](https://
 
 # **Symbol Demo**
 
-Listed below are the steps needed to run the Personalized Symbol Demo.  It is important to point out that this demo was based on our original documentation which used `aui-symbol` as the proposed attribute. However, we have decided to use `data-symbol` instead, following the HTML5 convention for experimental attributes, and allowing us to test our proposal and not require browsers to implement `aui-symbol` in order to have valid HTML pages.  
+Listed below are the steps needed to run the Personalized Symbol Demo.  It is important to point out that this demo was based on our original documentation which used `aui-symbol` as the proposed attribute. However, we have decided to proceed with `data-symbol` instead, following the HTML5 convention for experimental attributes which allows us to test our proposal and not require browsers to implement `aui-symbol` in order to have valid HTML pages.  
 
 These demos will be updated to the new `data-symbol` implementation soon.
 
