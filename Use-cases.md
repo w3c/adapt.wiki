@@ -226,9 +226,9 @@ The user needs content that does not use numbers and needs extra help and inform
        </span>
     </div>
 
-### AUI Attributes
+### data-* Attributes
     <div>
-      <span aui-numberfree="Most people">
+      <span data-numberfree="Most people">
          7 out of 10 people
       </span> 
       order pizza with some kind of meat topping. 
@@ -239,7 +239,7 @@ The user needs content that does not use numbers and needs extra help and inform
     </div>
 
 ## Numberfree and easylang 
-Use case: The user prefers alternative text that does not use numerical concepts as well content that is 
+Use case: The user prefers alternative text that does not use numerical concepts as well as content that is 
 easier to read and understand.
 
 ### Original 
