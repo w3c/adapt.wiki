@@ -1,22 +1,22 @@
 
 # Background Information
 
-This page is for creating use cases to test if different proposals for implementing the vocabularies can work.
+This page is for creating use cases to test if different proposals for implementing the vocabularies to determine if they can work.
 
-Each use case should have a description, link to the requirement or easy language requirement and two code examples.
-Code example should include the AUI attributes and an example with the minim attributes possible.
+Each use case should have a description, link to the requirement or easy language requirement, and two code examples.
+Code examples should include the `data-*` attribute and an example using the minimum number of attributes possible.
 
-links:
-* the specification: https://w3c.github.io/personalization-semantics/#vocabulary-identification
-* Vocabulary: It also has list of what is a tocken , uri and text attribute https://raw.githack.com/w3c/personalization-semantics/value-list/vocabulary-list/index.html
-* requirements: https://rawgit.com/w3c/personalization-semantics/requirements/requirements/index.html#abstract
-* wiki on implemetion : https://github.com/w3c/personalization-semantics/wiki/Comparison-of-ways-to-use-vocabulary-in-content
-* wiki on implementation for 3 attributes : https://github.com/w3c/personalization-semantics/wiki/Comparison-of-ways-to-use-vocabulary-in-content#6c
+Links:
+* The specification: https://w3c.github.io/personalization-semantics/#vocabulary-identification
+* Vocabulary: It also has list of what is a token, uri and text attributes https://raw.githack.com/w3c/personalization-semantics/value-list/vocabulary-list/index.html
+* Requirements: https://rawgit.com/w3c/personalization-semantics/requirements/requirements/index.html#abstract
+* Wiki page on implementation comparisons: https://github.com/w3c/personalization-semantics/wiki/Comparison-of-ways-to-use-vocabulary-in-content
+* Wiki page on implementation using 3 attributes: https://github.com/w3c/personalization-semantics/wiki/Comparison-of-ways-to-use-vocabulary-in-content#6c
 
 # Summary
-* **one can do a single attribute for may tokens** if they are able to be separated with whitespace. In real life they have been shown to be confusing (by implementors- who do not always read and understand every word in the specification)  as the context is not clear
+* **A single attribute can be used for many tokens** if they are able to be separated with whitespace. In real life, they have been shown to be confusing to implementors who may not read and understand every word in the specification when the context is not clear
 * **a single attribute for may text values:** would require a very complex data model if it is even possible - all the disadvantages of value pairs come into play
-* **a single attribute for may URI value:** would require a very complex data model if it is even possible- all the disadvantages of value pairs come into play
+* **a single attribute for may URI values:** would require a very complex data model if it is even possible- all the disadvantages of value pairs come into play
 
 
 ***
@@ -28,20 +28,20 @@ links:
 
 Someone who is either easily distracted or can be easily overwhelmed with too much information on a web page needs the ability to simplify the page to just the critical information and suppress anything that is not integral to the understanding and use of the page.  
 
-Example #1: You want to get the latest weather report for your city and go to www.weather.com website.  Finding the actual weather forecast is actually a little challenging even if you have no disabilities.  In addition to all the ads above, beside and below the information you actually want, there is also todays top stories, trending news, and social media to ignore.  If you are easily overwhelmed or distracted getting the key information about the weather for today is a challenge. Having the ability to personalize and strip away all but the key information i.e. just the weather forecast for my city is critical for this person.  
+Example #1: You want to get the latest weather report for your city and go to the www.weather.com website.  Finding the actual weather forecast is actually a little challenging even if you have no disabilities due to all the advertisements above, beside and below the information you actually want, there is also today's top stories, trending news, and social media to ignore.  If you are easily overwhelmed or distracted getting the key information about today's weather is a challenge. Having the ability to personalize and strip away all but the key information (i.e. just the weather forecast for my city) is critical for this user.  
 
-In this example the author of this webpage would mark the `<section>, <p>, or <div>` that contains the actual weather report and any associated the tools to manipulate the weather report (i.e. city search, hourly vs. 5 day forecast, etc.) as `simplification=critical`, and mark the other content as medium (default) or low.
+In this example the author of this webpage would mark the `<section>, <p>, or <div>` that contains the actual weather report and any associated tools to manipulate the weather report (i.e. city search, hourly vs. 5 day forecast, etc.) as `data-simplification=critical`, and mark the other content as medium (default) or low.
 
-For websites which rely on Ad revenue this may be difficult to completely suppress but maybe there is a way to move the more critical sections of a website above anything that is a lower priority.
+For websites which rely on Advertisement revenue, this may be difficult to completely suppress but maybe there is a way to move the most critical sections of a website above anything that is a lower priority.
 
 
 ## Difficulty understanding Numbers
 
-Someone who has dyscalculia and therefore has difficulty understanding numbers will have a hard time with any website that uses numbers to convey information.  This numeric information must be provided in an alternative format that the user can understand.
+Someone who has dyscalculia and therefore has difficulty understanding numbers which means they have a hard time understanding websites that use numbers to convey information.  Therefore this numeric information must be provided in an alternative format that the user can understand.
 
-Example: You want to get the latest weather report for your city and go to www.weather.com website.  For today’s forecast it shows a high of 95℉ and a low of 40℉, which is not helpful for this particular user.  Allowing this numeric information to be presented instead as an image, symbol, or text would benefit the user.  I.e. instead of 95℉ a picture of someone wearing shorts and a tee shirt with the sun above or simply saying “Very warm”, and instead of 40℉ a picture of someone wearing a jacket with pants, or say “Very cold”.  Also for something like Humidity index of 90% could have an alternative of “muggy”.
+Example: You want to get the latest weather report for your city and go to www.weather.com website.  For today’s forecast, it shows a high of 95℉ and a low of 40℉, which is not helpful for this particular user.  Allowing this numeric information to be presented instead as an image, symbol, or text would benefit the user (i.e. instead of 95℉, a picture of someone wearing shorts and a tee-shirt with the sun above or simply a text alternative of “Very warm”, and instead of 40℉ a picture of someone wearing a jacket with pants, or a text alternative of “Very cold”.  Also for something like the humidity index of 90%, there could be a text alternative of “muggy”.
 
-In this example the author would have the numbers marked up in using `numberfree` where the default would show the numeric value but for those needing an alternative representation for numbers would get an associated image or description to be presented instead.
+In this example, the author would have the numbers marked up using `data-numberfree` where the default would show the numeric value but for those needing an alternative representation for numbers would get an associated image or description to be presented instead.
 
 It is important to note that people with dyscalculia are often very good with words, so long text can be better than short numbers. 
 
