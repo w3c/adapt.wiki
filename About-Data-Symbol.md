@@ -1,7 +1,12 @@
 Data-Symbols allows you to map you content to common concepts used in symbol libaries so that symbols can be accurately converted to text in any language and then presented to other users in their preferred symbol library. The ability to personalize a webpage and present symbols instead can help those easily understand the content being provided.
 
-Example: In this example the author would add symbol=”name space references for the image” < span symbol="17978" >
+Example: 
 
+
+`<span data-symbol="15410" >Make</span> a Good <span data-symbol="13621" >Cup</span> <span data-symbol="12324" >of</span> <span data-symbol="17511" >Tea</span>`
+
+You could also say
+`<image data-symbol="13621 12324 17511" alt = "cup of Tea" href="cuptea.gif" />`
 
 The numbers are the same references numbers used in Bliss (BCI numbers)Note at some point we may add terms or new numbers.
 
