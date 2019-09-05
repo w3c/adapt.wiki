@@ -30,9 +30,9 @@ To add the symbols and personalize the page, press the small eagle icon in the t
 
 Proposer: ~~~~ (Instruction: remove <nowiki> and </nowiki> around the tildas. Explanation: The 4 tildas will sign YOUR name and include a timestamp of your proposal.)
 Email address of proposer:
-Summary (one-sentence or so):
-Type of session (e.g.: open discussion, talk, panel, etc.):
-Goals:
+Summary (one-sentence or so): Those who have a severe speech and physical impairment the use of symbols to represent words but one of the main challenges is a lack of standard interoperability. We are working on an extreme personalization standard that let people with severe communication impairments join the online community. Are there use-cases for internationalization and new user groups? 
+Type of session (e.g.: open discussion, talk, panel, etc.): Demo and open discussion
+Goals: Find additional use cases, and see if we could be using a better mechanism. 
 [optional] shortname (used for minting an IRC channel for the breakout)
 [optional] Additional speakers/panelists:
 [optional] Timing constraint: (e.g. you expect to invite someone in a different time zone)
