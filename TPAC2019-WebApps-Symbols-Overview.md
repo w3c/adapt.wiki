@@ -26,3 +26,15 @@ In Step #2 Setting up the profile shows the power of symbol translation and faci
 
 To add the symbols and personalize the page, press the small eagle icon in the toolbar. You can change the setting in your profile or make new ones.
 
+# ** form for TPAC **
+
+Proposer: ~~~~ (Instruction: remove <nowiki> and </nowiki> around the tildas. Explanation: The 4 tildas will sign YOUR name and include a timestamp of your proposal.)
+Email address of proposer:
+Summary (one-sentence or so):
+Type of session (e.g.: open discussion, talk, panel, etc.):
+Goals:
+[optional] shortname (used for minting an IRC channel for the breakout)
+[optional] Additional speakers/panelists:
+[optional] Timing constraint: (e.g. you expect to invite someone in a different time zone)
+[optional] Estimated room capacity: {big | medium | small} room
+
