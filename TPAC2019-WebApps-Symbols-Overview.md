@@ -32,17 +32,24 @@ Proposer: ~~~~ (Instruction: remove <nowiki> and </nowiki> around the tildas. Ex
 
 Email address of proposer:
 
-Summary (one-sentence or so): Those who have a severe speech and physical impairment the use of symbols to represent words but one of the main challenges is a lack of standard interoperability. We are working on an extreme personalization standard that let people with severe communication impairments join the online community. Are there use-cases for internationalization and new user groups? 
+Summary (one-sentence or so): People have very different needs. some people can not do numeric information, but others prefer numbers to words, some people with severe language disabilities use of symbols to represent words, but one of the main challenges is a lack of interoperability. 
+
+We are working on an extreme personalization standard that let people with cognitive and learning disabilities join the online community and share information and communicate across groups. Are there more use-cases and new user groups for this technology?
 
 Type of session (e.g.: open discussion, talk, panel, etc.): Demo and open discussion
 
+
 Goals: Find additional use cases, and see if we could be using a better mechanism. 
+
 
 [optional] shortname (used for minting an IRC channel for the breakout)
 
+
 [optional] Additional speakers/panelists:
 
+
 [optional] Timing constraint: (e.g. you expect to invite someone in a different time zone)
+
 
 [optional] Estimated room capacity: {big | medium | small} room
 
