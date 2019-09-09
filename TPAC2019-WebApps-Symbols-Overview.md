@@ -32,7 +32,7 @@ Proposer: ~~~~ (Instruction: remove <nowiki> and </nowiki> around the tildas. Ex
 
 Email address of proposer:
 
-Summary (one-sentence or so): People have very different needs. some people can not do numeric information, but others prefer numbers to words, some people with severe language disabilities use of symbols to represent words, but one of the main challenges is a lack of interoperability. 
+Summary (one-sentence or so): People have very different needs. some people can not do numeric information, but others prefer numbers to words, some people with severe language disabilities use of symbols to represent words, but one of the main challenges is transforming content for these different needs. 
 
 We are working on an extreme personalization standard that let people with cognitive and learning disabilities join the online community and share information and communicate across groups. Are there more use-cases and new user groups for this technology?
 
