@@ -36,6 +36,8 @@ Summary (one-sentence or so): People have very different needs. some people can 
 
 We are working on an extreme personalization standard that let people with cognitive and learning disabilities join the online community and share information and communicate across groups. Are there more use-cases and new user groups for this technology?
 
+Here are our [use-case examples](https://github.com/w3c/personalization-semantics/wiki/Use-cases)
+
 Type of session (e.g.: open discussion, talk, panel, etc.): Demo and open discussion
 
 
