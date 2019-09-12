@@ -40,32 +40,4 @@ Here are our [use-case examples](https://github.com/w3c/personalization-semantic
 * Estimated room capacity: small room
 
 
-
-Proposer: ~~~~ (Instruction: remove <nowiki> and </nowiki> around the tildas. Explanation: The 4 tildas will sign YOUR name and include a timestamp of your proposal.)
-
-Email address of proposer:
-
-Summary (one-sentence or so): People have very different needs. some people can not do numeric information, but others prefer numbers to words, some people with severe language disabilities use of symbols to represent words, but one of the main challenges is transforming content for these different needs. 
-
-We are working on an extreme personalization standard that let people with cognitive and learning disabilities join the online community and share information and communicate across groups. Are there more use-cases and new user groups for this technology?
-
-Here are our [use-case examples](https://github.com/w3c/personalization-semantics/wiki/Use-cases)
-
-Type of session (e.g.: open discussion, talk, panel, etc.): Demo and open discussion
-
-
-Goals: Find additional use cases, and see if we could be using a better mechanism. 
-
-
-[optional] shortname (used for minting an IRC channel for the breakout)
-
-
-[optional] Additional speakers/panelists:
-
-
-[optional] Timing constraint: (e.g. you expect to invite someone in a different time zone)
-
-
-[optional] Estimated room capacity: {big | medium | small} room
-
 ----- When complete, add the information to https://www.w3.org/wiki/TPAC/2019/SessionIdeas
