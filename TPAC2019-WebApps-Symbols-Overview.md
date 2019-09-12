@@ -28,6 +28,7 @@ To add the symbols and personalize the page, press the small eagle icon in the t
 
 # ** form for TPAC **
 
+=== Personalization of Web Content using Symbols ===
 * Proposer: ~~~~
 * Email address of proposer: charlesl@benetech.org
 * Summary: People have very different needs. some people can not do numeric information, but others prefer numbers to words, some people with severe language disabilities use of symbols to represent words, but one of the main challenges is transforming content for these different needs. We are working on an extreme personalization standard that let people with cognitive and learning disabilities join the online community and share information and communicate across groups. Are there more use-cases and new user groups for this technology?
