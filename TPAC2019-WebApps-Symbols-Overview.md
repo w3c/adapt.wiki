@@ -55,3 +55,5 @@ Goals: Find additional use cases, and see if we could be using a better mechanis
 
 [optional] Estimated room capacity: {big | medium | small} room
 
+----- When complete, add the information to https://www.w3.org/wiki/TPAC/2019/SessionIdeas
+
