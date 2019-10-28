@@ -77,7 +77,7 @@ WCAG are going for wide review beginning march and  CR in May 2020 - They need u
 Note that the explainer can change until the last minute as it is editorial However, we should be happy with it before CR
 
 ###  Other proposed  deadlines 
-* Module 4 on scalable implementation -  Feb 2020  
+* Module 4 first draft on scalable implementation -  Feb 2020  
 * Module 2 April 2020  wide review draft (then CR 2-3 months later )
 * Module 3 June 2020  wide review draft
 
