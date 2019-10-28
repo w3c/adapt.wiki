@@ -65,22 +65,20 @@ Older scratchpads pages are
 * priority   2   do we need to look at  architectures beyond what we have
 
 ## Timelines
-note we want to make a publication every three months if possible, but there are our committed publications
-our last publication was in April, and hope that the next will be module 1 and explainer in July
+note we want to make a publication every three months if possible.
 
+**Module 1 and the explainer **
+* wide review draft  - December 2019
+* CR  April 2020 
+* PR October - 2020 
 
-committed publications
-* Oct 2018 (WD Module 1 & Explainer) - note can make a  second WD Module 1 & Explainer if needed 2 month later (dec 2018 - so if we have not worked out implementations we have more time
-* Oct 2018 (FPWD Module 2&3) - note These  need to be published with the explainer next draft  (These are still early drafts so we  do not think we need to worry too much.
+Note that the explainer can change until the last minute as it is editorial However, we should be happy with it before CR
 
-* Feb 2019 (CR Module 1 & Explainer)
-* June 2019 (PR Module 1 & Explainer)
-* Nov 2019 (CR Module 2)
+Other proposed  deadlines 
+* Module 4 on scalable implementation -  Feb 2020  
+* Module 2 April 2020  wide review draft (then CR 2-3 months later )
+* Module 3 June 2020  wide review draft
 
-* April 2020 (PR Module 2)
-* Nov 2020 (CR Module 3)
-
-* April 2021 (PR Module 3)
 
 
 
