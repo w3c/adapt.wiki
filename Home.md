@@ -68,9 +68,11 @@ Older scratchpads pages are
 note we want to make a publication every three months if possible.
 
 ###  Module 1 and the explainer 
-* wide review draft  - December 2019
-* CR  April 2020 
-* PR October - 2020 
+* Wide review -  December 2019
+* CR  January 2019
+* PR  April 2020 
+
+WCAG are going for wide review beginning march and  CR in May 2020 - They need us to be at the recommendation stage by then for simplification.
 
 Note that the explainer can change until the last minute as it is editorial However, we should be happy with it before CR
 
