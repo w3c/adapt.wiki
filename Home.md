@@ -67,14 +67,14 @@ Older scratchpads pages are
 ## Timelines
 note we want to make a publication every three months if possible.
 
-**Module 1 and the explainer **
+###  Module 1 and the explainer 
 * wide review draft  - December 2019
 * CR  April 2020 
 * PR October - 2020 
 
 Note that the explainer can change until the last minute as it is editorial However, we should be happy with it before CR
 
-Other proposed  deadlines 
+###  Other proposed  deadlines 
 * Module 4 on scalable implementation -  Feb 2020  
 * Module 2 April 2020  wide review draft (then CR 2-3 months later )
 * Module 3 June 2020  wide review draft
