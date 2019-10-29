@@ -69,7 +69,7 @@ note we want to make a publication every three months if possible.
 
 ###  Module 1 and the explainer 
 * Wide review -  December 2019
-* CR  January 2019
+* CR  January 2020
 * PR  April 2020 
 
 WCAG are going for wide review beginning march and  CR in May 2020 - They need us to be at the recommendation stage by then for simplification.
