@@ -1,4 +1,4 @@
-Simplification use cases 
+Simplification use cases  for the [simplification in the personalization-semantics specification ](https://w3c.github.io/personalization-semantics/content/index.html#simplification-explanation). 
 
 1. Newsletter with critical information
 
