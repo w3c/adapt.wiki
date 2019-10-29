@@ -2,7 +2,9 @@ Simplification use cases  for the [simplification in the personalization-semanti
 
 1. Newsletter with critical information
 
-an elementary school publishes a weekly newsletter with interesting stories about activities and important announcements. Important announcements include early school dismissal, but they are often in a list of other activities.  This important information about early dismissal information can be easily missed as children can be at risk if the parents are not home and should be marked critical.
+an elementary school publishes a weekly newsletter with interesting stories about activities and important announcements. Important announcements include early school dismissal, but they are often in a list of other activities.  This important information about early dismissal information can be easily missed as children can be at risk if the parents are not home and should be marked critical. 
+
+Note that the other elements are not tagged and are considered medium (by default)
 
 `<H2> Activities</H2>`
 `<p>The swim team will have practice again this week at 8 am on sunday </p>`
