@@ -15,7 +15,7 @@
 •	Language they understand<br>
 •	Less features<br>
 •	Separating advertisements so users don't confuse them with native content<br>
-•	Keyboard short cuts<br>
+•	Keyboard short cuts<br><br>
 <p>To achieve this we need standardized terms and supportive syntax.</p>
 </td>
 <td>
@@ -33,7 +33,7 @@
 •	<strike>Less</strike> <b>Fewer or more constrained</b> features<br>
 •	<strike>Separating advertisements so users don't confuse them with native content </strike>
 <b>The ability to programmatically distinguish between native content and third-party content on a page or screen</b><br>
-•	<b>The ability to implement</b> keyboard short cuts <b>at the user-end</b>
+•	<b>The ability to implement</b> keyboard short cuts <b>at the user-end</b><br><br>
 <p>To achieve this we need standardized terms and supportive syntax.</p>
 </td></tr></table>
 
