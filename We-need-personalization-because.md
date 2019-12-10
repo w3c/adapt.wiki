@@ -1,5 +1,38 @@
 <table>
 <tr><th width="50%">Current Draft</th><th>Proposed Edits</th></tr>
+
+<tr><td valign="top">
+<h3>
+Original introduction</h3>
+
+This section is non-normative.
+
+The goals of this specification include:
+* Expanding the accessibility information that may be supplied by the author;
+* Facilitate preference driven individual personalization;
+* Enable the author to specify key semantics needed to support users with cognitive impairments
+This is a proposal for defining syntax for adaptable content such as: links, buttons, symbols, help and keyboard. This may be a WAI-ARIA COGA Extension, however implemenation methods are currently being explored.
+
+
+Technology holds the promise of being extremely flexible and the design of many systems includes the expectation that users will be able to optimize their interaction experience according to their personal preferences or accessibility needs.
+
+</td><td>
+This section is non-normative.
+
+The goals of this specification include:
+* Expanding the accessibility information that may be supplied by the author;
+* Facilitate preference driven individual personalization;
+* Enable the author to specify key semantics needed to support users with cognitive impairments
+This is a proposal for defining syntax for adaptable content such as: links, buttons, symbols, help and keyboard. This may be a WAI-ARIA COGA Extension, however implemenation methods are currently being explored.
+
+
+Technology holds the promise of being extremely flexible and the design of many systems includes the expectation that users will be able to optimize their interaction experience according to their personal preferences or accessibility needs.
+</td></tr>
+<tr><td valign="top">
+
+</td><td>
+
+</td></tr>
 <tr><td valign="top">
 <h3>We need personalization because:</h3>
 •	The needs of individual user may conflict.<br>
