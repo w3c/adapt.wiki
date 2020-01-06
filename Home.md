@@ -29,7 +29,7 @@ We have support pages in this wiki. These include:
 
 
 
-**Scratchpads**
+**Exploring options and scratchpads**
 
 We explore ideas in this wiki. Current pages are
 * [[Related vocabularies]]
@@ -70,7 +70,11 @@ note we want to make a publication every three months if possible.
 ###  Module 1 and the explainer 
 * Wide review -  December 2019
 * CR  January 2020
+** include a review of explainer
+** include security review and others
+** process issues
 * PR  April 2020 
+** process issues
 
 WCAG are going for wide review beginning march and  CR in May 2020 - They need us to be at the recommendation stage by then for simplification.
 
