@@ -13,7 +13,7 @@ This relates to the issue [Does personalization semantics work as an ARIA module
 * [Value Pairs](#7)
 * [Native Host language Features](#8) - long term preference 
 * [JavaScript Object](#9)
-* **[Dataset(s)](#10) - shortlist item? removed from tpac **
+* **[Dataset(s)] (data-*) (#10) - shortlist item? removed from tpac **
 
 </div>
 
