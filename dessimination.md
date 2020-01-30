@@ -7,4 +7,4 @@ Please mark it as done when it is sent
 * Unisef group - lisa
 * EA - lisa
 * Bliss
-* Publishing- charles
+* Publishing- Charles (Sent 1/30/20)
