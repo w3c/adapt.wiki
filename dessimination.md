@@ -6,4 +6,5 @@ Please mark it as done when it is sent
 * AG - Lisa
 * Unisef group - lisa
 * EA - lisa
+* Bliss
 * Publishing- charles
