@@ -3,8 +3,9 @@
 Please mark it as done when it is sent
 
 * WaI-IG - Janina -
-* AG - Lisa
-* Unisef group - lisa
-* EA - lisa
-* Bliss
+* AG - Lisa done
+* coga - Lisa done
+* Unisef group - lisa done
+* EA - lisa done
+* Bliss -lisa done
 * Publishing- Charles (Sent 1/30/20)
