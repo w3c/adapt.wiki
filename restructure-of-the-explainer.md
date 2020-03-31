@@ -1,10 +1,10 @@
-Authors:
+**Authors:**
 
-Participate
+**Participate**
 
-Table of Contents [if the explainer is longer than one printed page]
+**Table of Contents [if the explainer is longer than one printed page]**
 
-Introduction
+## Introduction
 [The “executive summary” or “abstract”. Explain in a few sentences what the goals of the project are, and a brief overview of how the solution works. This should be no more than 1-2 paragraphs.]
 
 People have very different needs. Some people can not do numeric information, but others prefer numbers to words, some people with severe language disabilities use of symbols to represent words. One of the main challenges is transforming content for these different needs. We are working on an extreme personalization standard that let people with cognitive and learning disabilities join the online community and share information and communicate across groups. It lets the same content be presented in very different ways depending on the users' preference. 
@@ -20,7 +20,7 @@ Someone who is either easily distracted or can be easily overwhelmed with too mu
 
 Example: You want to get the latest weather report for your city and go to the www.weather.com website. Finding the actual weather forecast is actually a little challenging even if you have no disabilities due to all the advertisements above, beside and below the information you actually want, there is also today's top stories, trending news, and social media to ignore. If you are easily overwhelmed or distracted getting the key information about today's weather is a challenge. Having the ability to personalize and strip away all but the key information (i.e. just the weather forecast for my city) is critical for this user.
 
-In this example the author of this webpage would mark the <section>, <p>, or <div> that contains the actual weather report and any associated tools to manipulate the weather report (i.e. city search, hourly vs. 5 day forecast, etc.) as data-simplification=critical, and mark the other content as medium (default) or low.
+In this example, the author of this webpage would mark the <section>, <p>, or <div> that contains the actual weather report and any associated tools to manipulate the weather report (i.e. city search, hourly vs. 5 day forecast, etc.) as data-simplification=critical, and mark the other content as medium (default) or low.
 
 For websites which rely on Advertisement revenue, this may be difficult to completely suppress but maybe there is a way to move the most critical sections of a website above anything that is a lower priority.
 
@@ -38,13 +38,17 @@ Those who have a moderate Language Impairment / Learning Disability may have a l
 
 So, they may know the word name or last name but have not learned the term "family name". learning new terms is very slow, requiring hours of work. Reading is also very slow so finding the right information can be a barrier. Symbols help people get to the section they need faster.
 
-#### Solutions
+### Solutions
 
 The ability to personalize a web page and present symbols instead can help users to easily understand the content being provided
+
 Example: Marking up the Help button so the user agent can render a familiar term and present the symbol for help. E.g. <a data-action="help">support /</a> may be rendered as / ? help (possibly as a tool tip)
 
-Allow the author to add a simple language equivalent to complex but important text such as <h1 data-easylang="form to ask for money if you have a disability or if you are ill"> Disability claims under CD 356 / US `. In this example, the user agent replaces the complex text with the simple text or puts the simple text in a popup message if the easy text needs to be longer.
-Note some people with language disabilities are good at numbers, so there could be times you want to replace a long string of text with a short number <span data-easylang=">90% of the time this happens"> normally this is expected </span> Note this is the opposite of the numberfree example.
+This will allow the author to add a simple language equivalent to complex but important text such as:
+ `<h1 data-easylang="form to ask for money if you have a disability or if you are ill"> Disability claims under CD 356 / US `
+In this example, the user agent replaces the complex text with the simple text or puts the simple text in a popup message if the easy text needs to be longer.
+
+Note that some people with language disabilities are good at numbers, so there could be times you want to replace a long string of text with a short number <span data-easylang=">90% of the time this happens"> normally this is expected </span> Note this is the opposite of the numberfree example.
 
 Because reading is so slow some users may also want less content and features on the web page, as per the above use cases.
 
