@@ -7,11 +7,16 @@
 ## Introduction
 [The “executive summary” or “abstract”. Explain in a few sentences what the goals of the project are, and a brief overview of how the solution works. This should be no more than 1-2 paragraphs.]
 
-People have very different needs. Some people can not do numeric information, but others prefer numbers to words, some people with severe language disabilities use of symbols to represent words. One of the main challenges is transforming content for these different needs. We are working on an extreme personalization standard that let people with cognitive and learning disabilities join the online community and share information and communicate across groups. It lets the same content be presented in very different ways depending on the users' preference. 
+People have very different needs. Some people can not do numeric information, but others prefer numbers to words, some people with severe language disabilities use of symbols to represent words. One of the main challenges is transforming content for these different needs. This specification is designed to enable authors to add extra information about content, to enable personalisation for the individual user, including providing extra support and enabling new user agents for people with learning and cognitive disabilities.
 
-The Specification contains a vocabulary: Personalization Semantics introduces standard semantics to enable user-driven personalization, such as the association of a user-preferred symbols to elements having those semantics. The Personalization Task Force divided all vocabularies into there categories, they are content, help and support, tools. Content includes action, destination, field, simplification, distraction and symbol. Help and support includes literal, numberfree, easylang, alternative, explain, feedback, moreinfo,extrahelp, helptype. Tools includes stepindicator and message properties. We also divide the categories of vocabularies into three categories, they are Tokens, URI's and Text.
+Adding the semantics in these specifications enable user agents to adapt the content for the individual needs of the user.  It let people with cognitive and learning disabilities join the online community and share information and communicate across groups. It lets the same content be presented in very different ways depending on the users' preference. 
 
-Modules: Personalization Semantics will consists of three modules. They are Content, Help and support, Tools. The Content module provides a vocabulary of terms that can be used to enhance web content with information about controls, symbols, and user interface elements, The Help and Support module addresses adding information about the content to enable help scaffolding and additional support for different user scenarios and the Tools module addresses adding information about the content to enable user agents and new extensions that support the user such as adaptable breadcrumbs. Explainer and 1st  modules are currently at wide review.
+The Specification contains a vocabulary: Personalization Semantics introduces standard semantics to enable user-driven personalization, such as the association of a user-preferred symbols to elements having those semantics.
+
+Modules: Personalization Semantics will consists of three modules. They are:
+* **Content:** The Content module provides a vocabulary of terms that can be used to enhance web content with information about controls, symbols, and user interface elements,
+* **Help and support:** The Help and Support module addresses adding information about the content to enable help scaffolding and additional support for different user scenarios and 
+* **Tools:** The Tools module addresses adding information about the content to enable user agents and new extensions that support the user such as adaptable breadcrumbs. Explainer and 1st  modules are currently at wide review.
 
 ## Examples of Motivating Use Cases, or Scenarios
 
@@ -38,15 +43,7 @@ Those who have a moderate Language Impairment / Learning Disability may have a l
 
 So, they may know the word name or last name but have not learned the term "family name". learning new terms is very slow, requiring hours of work. Reading is also very slow so finding the right information can be a barrier. Symbols help people get to the section they need faster.
 
-### Solutions
-
 The ability to personalize a web page and present symbols instead can help users to easily understand the content being provided
-
-Example: Marking up the Help button so the user agent can render a familiar term and present the symbol for help. E.g. <a data-action="help">support /</a> may be rendered as / ? help (possibly as a tool tip)
-
-This will allow the author to add a simple language equivalent to complex but important text such as:
- `<h1 data-easylang="form to ask for money if you have a disability or if you are ill"> Disability claims under CD 356 / US `
-In this example, the user agent replaces the complex text with the simple text or puts the simple text in a popup message if the easy text needs to be longer.
 
 Note that some people with language disabilities are good at numbers, so there could be times you want to replace a long string of text with a short number <span data-easylang=">90% of the time this happens"> normally this is expected </span> Note this is the opposite of the numberfree example.
 
@@ -81,27 +78,19 @@ It is important to note that people with dyscalculia are often very good with wo
 
 Finally, consider someone with autistic spectrum disorder and with a learning disability. They may be a slow reader but find numbers clear and precise. They may go to the same website and find all the word and images unclear and the animations cause cognitive overload. They want the same information with more numbers and less words.
 
-More examples can be found on Use-cases Wiki page.
-
-More information on persona and user needs can be found in Coga usable document.
-The task force understands that making a scalable solution may, therefore, make a solution not useable for the earlier use cases. We may need a multi-phase solution so that the earlier use cases are supported sooner.
-
-***Solutions for Symbol ***
-
-Map symbol libraries to common concepts, so that symbols can be accurately converted to text in any language and then presented to other users in their preferred symbol library. The ability to personalize a web page by presenting the user's preferred symbols can help symbol users to easily understand the content being provided.
-
-Example: In this example the author would add data-symbol=”name space references for the image” <img data-symbol="http://blisssymbolics.org/refnumber/001" href="mysymb.bmp">
-
-When there is more than one concept, multiple concepts can be referenced by separating them with white space. The order of multiple concepts should be subject predicate object. Both omissions and multiple triples are allowed.
-
-Note that a UNICEF consortium is mapping the different open symbol libraries to a reference symbol (at Blisssymbolics) to enable this. See the implementations page.
-
 ### Working Memory and Short-term Memory Impairment
 Users may have differences in both working and short-term memory. For some users, the duration of working memory may be shorter than the average which is between 10-15 seconds. For some users, the duration of short-term memory may be shorter than the average which is between 15-30 seconds.
 
 Example: Many processes consist of a sequence of separate steps or actions which must be performed by a user to complete a process or workflow. Users must be able to remember completed tasks in order to identify their location in a process. In addition, a user must be able to navigate to completed tasks to make modifications or corrections.
 
-Solution: data-stepIndicator allows an author to define steps within a process or represent an entire user path outside of the context of a defined process, including steps between defined processes into breadcrumbs or linked steps that identify completed tasks. This allows the user to navigate back to completed steps and identify a user's current location in a path.
+A step Indicator allows an author to define steps within a process or represent an entire user path outside of the context of a defined process, including steps between defined processes into breadcrumbs or linked steps that identify completed tasks. This allows the user to navigate back to completed steps and identify a user's current location in a path.
+
+More examples can be found on Use-cases Wiki page.
+
+More information on persona and user needs can be found in Coga usable document.
+
+The task force understands that making a scalable solution may, therefore, make a solution not useable for the earlier use cases. We may need a multi-phase solution so that the earlier use cases are supported sooner.
+
 
 ## Non-goals
 While the intention of this work is to introduce a new set of attributes to support Personalization, the following work items are out of scope:
@@ -113,9 +102,10 @@ While the intention of this work is to introduce a new set of attributes to supp
 We encourage a the development of these items and a list of implementations can be found on our wiki.
 
 
-At the present stage of development, the Personalization Semantics vocabulary can be used in HTML content using data- attributes [html5]. Attributes in this form can be used in valid HTML to implement features recognized by browser extensions or other special processors. Personalization Semantics is using this approach to gain early implementation experience of the features in a way that is simple and likely to be accepted within the web ecosystem as an interim approach.
 
 ## Vocabulary Implementations
+At the present stage of development, the Personalization Semantics vocabulary can be used in HTML content using data- attributes [html5]. Attributes in this form can be used in valid HTML to implement features recognized by browser extensions or other special processors. Personalization Semantics is using this approach to gain early implementation experience of the features in a way that is simple and likely to be accepted within the web ecosystem as an interim approach.
+
 For this publication of Personalization Semantics, the task force has accepted the name and values of three attributes for the Content module:
 
 * data-action
@@ -148,8 +138,12 @@ The HTML data- attribute syntax is not intended to be used for long-term wide-sc
 [API 2]
 [etc.]
 
-Key scenarios
-[If there are a suite of interacting APIs, show how they work together to solve the key scenarios described.]
+## Key scenarios
+Note that this work is limited to adding information about the content. The design of the user agents is outside the scope of this work.
+
+Web developers using HTML and other documents to add supporting syntax that provides the extra information, help, and context.
+
+It is envisioned that user agents such as browser extensions and assistive technology that use the syntax to manipulate the content to meet the user’s need. For example, the user agent may also use user preferences for different interface options – either for the individual or as a popular “skin”. alternatively, the web author can also include an open-source script that enables the personalization for the user. However, it is up to the implementers how the semantics are used. Examples of implementations are at https://github.com/w3c/personalization-semantics/wiki/Implementations-of-Semantics
 
 Scenario 1
 [Description of the end-user scenario]
@@ -158,10 +152,7 @@ Scenario 1
 Scenario 2
 [etc.]
 
-### Detailed design discussion
-[Tricky design choice #1]
-[Talk through the tradeoffs in coming to the specific design point you want to make.]
-Technology Comparison Summary
+### Detailed design discussion and technology comparison summary
 The task force reviewed various vocabulary options before deciding upon the use of the data- HTML attribute syntax. The list of technologies included:
 
 * RDFa Lite
@@ -223,16 +214,31 @@ The following people contributed to the development of this document.
 
 A.1 Participants active in the Personalization TF at the time of publication
 Thaddeus Cambron (Invited Expert)
+
 Michael Cooper (W3C/MIT)
+
 John Foliot (Deque Systems, Inc.)
+
 Becky Gibson (Knowbility, Inc.)
+
 Charles LaPierre (Benetech)
+
 Roy Ran (W3C/Beihang)
+
 Lisa Seeman (Invited Expert)
+
 Sharon Snider (IBM Corporation)
+
 A.2 Other Personalization TF contributors, commenters, and previously active participants
+
 Joanmarie Diggs (Igalia)
+
 Richard Schwerdtfeger (Knowbility, Inc.)
+
 Jason White (Educational Testing Service)
+
 A.3 Enabling funders
-This publication has been funded in part with U.S. Federal funds from the Health and Human Services, National Institute on Disability, Independent Living, and Rehabilitation Research (NIDILRR) under contract number HHSP23301500054C. The content of this publication does not necessarily reflect the views or policies of the U.S. Department of Health and Human Services, nor does mention of trade names, commercial products, or organizations imply endorsement by the U.S. Government. Some of the work on this project has also received funding from the European Union’s Horizon 2020 research and innovation programme under grant agreement No.780529 and 643399.
+
+This publication has been funded in part with U.S. Federal funds from the Health and Human Services, National Institute on 
+Disability, Independent Living, and Rehabilitation Research (NIDILRR) under contract number HHSP23301500054C. The content 
+of this publication does not necessarily reflect the views or policies of the U.S. Department of Health and Human Services, nor does mention of trade names, commercial products, or organizations imply endorsement by the U.S. Government. Some of the work on this project has also received funding from the European Union’s Horizon 2020 research and innovation programme under grant agreement No.780529 and 643399.
