@@ -20,7 +20,7 @@ Modules: Personalization Semantics will consists of three modules. They are:
 
 ## Worked Example
 
-Todo add here a sample code example with "screen shot" of how it might look at the user end. Such as a The "send email" button example
+To do: add here an example, that shows what the author does and what a user agent maydpo. Include sample code example with "screen shot" of how it might look at the user end. Such as a The "send email" button example
 
 
 
