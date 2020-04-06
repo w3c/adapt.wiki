@@ -18,6 +18,12 @@ Modules: Personalization Semantics will consists of three modules. They are:
 * **Help and support:** The Help and Support module addresses adding information about the content to enable help scaffolding and additional support for different user scenarios and 
 * **Tools:** The Tools module addresses adding information about the content to enable user agents and new extensions that support the user such as adaptable breadcrumbs. Explainer and 1st  modules are currently at wide review.
 
+## Worked Example
+
+Todo add here a sample code example with "screen shot" of how it might look at the user end. Such as a The "send email" button example
+
+
+
 ## Examples of Motivating Use Cases, or Scenarios
 
 ### Easily Distracted / Overwhelmed
