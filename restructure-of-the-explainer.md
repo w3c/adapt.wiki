@@ -75,6 +75,8 @@ An assisted living home authors adult education courses and life-skills content,
 A large banking site wants people to be as autonomous as possible while using their services. They have provided augmented symbol references onto their core services so that the user-interface can be rendered usable for users of symbol-sets, without specifying which symbol-set is being used: they need to programmatically support multiple symbol-sets.
 People who know different symbol-sets wish to talk to each other. A government agency is making information sheets about human rights and patient rights and are seeking feedback from impacted users. They add symbols from a common symbol-set to support a majority of different users, but they wish to also support people who use or require different symbols, to enable them to both read the content, as well as edit it.
 
+**TO do: add screen shot of dirent symbols being changes**
+
 It should be noted that users who depend on symbols for daily communication needs often also struggle the most with mistranslations, as they have severe language disabilities. Inferring what was meant by using an incorrect symbol will not be achievable for many users. This rules out relying on machine learning until it is almost error free.
 
 In another use-case, a user has dyscalculia and has difficulty understanding numbers. They struggle with understanding websites that use numbers to convey information. For this reason, the numeric information must also be provided in an alternative format that the user can understand.
@@ -110,6 +112,9 @@ We encourage a the development of these items and a list of implementations can 
 
 
 ## Vocabulary Implementations
+
+**TO do : remove section??**
+
 At the present stage of development, the Personalization Semantics vocabulary can be used in HTML content using data- attributes [html5]. Attributes in this form can be used in valid HTML to implement features recognized by browser extensions or other special processors. Personalization Semantics is using this approach to gain early implementation experience of the features in a way that is simple and likely to be accepted within the web ecosystem as an interim approach.
 
 For this publication of Personalization Semantics, the task force has accepted the name and values of three attributes for the Content module:
@@ -190,6 +195,10 @@ Multiple code examples and prototypes are given at: Prototypes with data dash pa
 
 
 ### Stakeholder Feedback / Opposition
+
+**To do: remove section?**
+
+
 [Implementors and other stakeholders may already have publicly stated positions on this work. If you can, list them here with links to evidence as appropriate.]
 This document is useful for:
 
@@ -200,10 +209,7 @@ This document is useful for:
 * Students who wish to develop a new software project that meets a real need
 * Policy makers who want to understand what is possible for inclusion
 * For early implementations of content we suggest including a link to an extension an implementation that can maximize the benefit for users.
-[Implementor A] : Positive
-[Stakeholder B] : No signals
-[Implementor C] : Negative
-[If appropriate, explain the reasons given by other implementors for their concerns.]
+
 
 ## References & acknowledgements
 [Your design will change and be informed by many people; acknowledge them in an ongoing way! It helps build community and, as we only get by through the contributions of many, is only fair.]
