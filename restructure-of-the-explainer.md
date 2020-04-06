@@ -145,16 +145,18 @@ Web developers using HTML and other documents to add supporting syntax that prov
 
 It is envisioned that user agents such as browser extensions and assistive technology that use the syntax to manipulate the content to meet the user’s need. For example, the user agent may also use user preferences for different interface options – either for the individual or as a popular “skin”. alternatively, the web author can also include an open-source script that enables the personalization for the user. However, it is up to the implementers how the semantics are used. Examples of implementations are at https://github.com/w3c/personalization-semantics/wiki/Implementations-of-Semantics
 
-Scenario 1
+### Scenario 1
 [Description of the end-user scenario]
 
 // Sample code demonstrating how to use these APIs to address that scenario.
-Scenario 2
+### Scenario 2
 [etc.]
 
-### Detailed design discussion and technology comparison summary
+## Detailed design discussion and technology comparison summary
 The task force reviewed various vocabulary options before deciding upon the use of the data- HTML attribute syntax. The list of technologies included:
 
+### Considered alternatives:
+Alternatives considered include: 
 * RDFa Lite
 * HTML Microdata
 * Additional ARIA-* attributes
@@ -167,30 +169,21 @@ The task force reviewed various vocabulary options before deciding upon the use 
 * Negotiate new personalization attributes into native host languages
 * Embed personalization data via JavaScript Object Notation (JSON)
 * Use of the existing data- attribute mechanism of HTML
+
+These alternatives were analysed for the following considerations: 
 * Authoring - ease of authoring and potential ambiguity between personalization and existing features
 * User Agents - ease of determining and parsing the properties & values and the ability to implement as an extension
 * Host Languages - requirement for special host language support, works in multiple languages, integrates with ARIA and HTML, easy extension of the vocabulary, and needed number of new features
 * Functionality - necessity of multiple properties and interaction between properties, integration with other vocabularies, likely search engine support for content alternatives, and typed value support
 * Strategy - avoid segregation of accessibility from other features, provide a clear path to join with other W3C personalization efforts, and stable enough to avoid modification of authored content over time
-The details of our research and discussion is documented on the Comparison of ways to use vocabulary in content and Prototypes with data dash pages in our Wiki.
 
-We presented some of these options at the TPAC 2018 Personalization Plenary Day presentation and provided a working example using the data- attribute to add personalization features. The data- solution was recommended by representatives of several working groups attending our presentation and discussions. See the Vocabulary Implementations section in the Explainer document for further details on the use of data- attributes.
-// Illustrated with example code.
-[This may be an open question, in which case you should link to any active discussion threads.]
 
-[Tricky design choice 2]
-[etc.]
+We presented some of these options at the TPAC 2018 Personalization Plenary Day presentation and provided a working example using the data- attribute to add personalization features. The data- solution was recommended by representatives of several working groups attending our presentation and discussions. See the Vocabulary Implementations section in the Explainer document for further details on the use of data- attributes. The details of our research and discussion is documented on the Comparison of ways to use vocabulary in content and Prototypes with data dash pages in our Wiki.
+ 
+Multiple code examples and prototypes are given at: Prototypes with data dash pages
 
-Considered alternatives
-[This should include as many alternatives as you can, from high level architectural decisions down to alternative naming choices.]
 
-[Alternative 1]
-[Describe an alternative which was considered, and why you decided against it.]
-
-[Alternative 2]
-[etc.]
-
-Stakeholder Feedback / Opposition
+### Stakeholder Feedback / Opposition
 [Implementors and other stakeholders may already have publicly stated positions on this work. If you can, list them here with links to evidence as appropriate.]
 This document is useful for:
 
@@ -206,13 +199,17 @@ This document is useful for:
 [Implementor C] : Negative
 [If appropriate, explain the reasons given by other implementors for their concerns.]
 
-References & acknowledgements
+## References & acknowledgements
 [Your design will change and be informed by many people; acknowledge them in an ongoing way! It helps build community and, as we only get by through the contributions of many, is only fair.]
 
 [Unless you have a specific reason not to, these should be in alphabetical order.]
 The following people contributed to the development of this document.
+Bliss
+Unsief 
+EA
+COGA
 
-A.1 Participants active in the Personalization TF at the time of publication
+## A.1 Participants active in the Personalization TF at the time of publication
 Thaddeus Cambron (Invited Expert)
 
 Michael Cooper (W3C/MIT)
@@ -237,7 +234,7 @@ Richard Schwerdtfeger (Knowbility, Inc.)
 
 Jason White (Educational Testing Service)
 
-A.3 Enabling funders
+## A.3 Enabling funders
 
 This publication has been funded in part with U.S. Federal funds from the Health and Human Services, National Institute on 
 Disability, Independent Living, and Rehabilitation Research (NIDILRR) under contract number HHSP23301500054C. The content 
