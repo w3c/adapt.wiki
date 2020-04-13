@@ -29,21 +29,25 @@ While the intention of this work is to introduce a new set of attributes to supp
 * Develop or produce supporting technology (browser extension, stand-alone software, etc.)
 * Develop or produce an authoring tool to support the new attributes
 * Produce a symbol set for data-symbol
-We encourage a the development of these items and a list of implementations can be found on our wiki.
+
+We encourage a the development of these items, and a list of implementations can be found on our wiki.
 
 ## Vocabulary Implementations
 
-At the present stage of development, the Personalization Semantics vocabulary can be used in HTML content using data- attributes [html5]. Attributes in this form can be used in valid HTML to implement features recognized by browser extensions or other special processors. Personalization Semantics is using this approach to gain early implementation experience of the features in a way that is simple and likely to be accepted within the web ecosystem as an interim approach.
+At the present stage of development, the Personalization Semantics vocabulary can be used in HTML content using data-* attributes [html5]. Attributes in this form can be used in valid HTML to implement features recognized by browser extensions or other special processors. Personalization Semantics is using this approach to gain early implementation experience of the features in a way that is simple and likely to be accepted within the web ecosystem as an interim approach.
 
-For this publication of Personalization Semantics, the task force has accepted the name and values of three attributes for the Content module:
+For this publication of Personalization Semantics, the task force has accepted the name and values of three attributes from the Content module:
 
 * data-action
 * data-destination
 * data-purpose
-Other properties in the vocabulary are not yet mature enough to suggest using them in production HTML with data- attributes. Examples of those properties in the modules are to facilitate review, not to suggest implementation. See the discussion Prototypes with data dash.
+
+Other properties in the vocabulary are not yet mature enough to suggest using them in production HTML with data-* attributes. Code examples of those properties in the modules are to facilitate review, not to suggest implementation. 
+
+See the discussion [Prototypes with data dash](https://github.com/w3c/personalization-semantics/wiki/Prototypes-with-data-dash-*-(Take-2)) for more background. (NOTE: this document shows some additional code examples)
 
 **NOTE**
-The HTML data- attribute syntax is not intended to be used for long-term wide-scale features. The task force is using this approach at the moment to gain implementation experience and demonstrate the usefulness of Personalization Semantics in practice. Content authors and user agent implementers should be aware that the recommended approach to use the vocabulary is expected to change, and structure their implementation in a manner that will facilitate the transition to a new syntax.
+The HTML data-* attribute syntax is not intended to be used for long-term wide-scale features. The task force is using this approach at the moment to gain implementation experience and demonstrate the usefulness of Personalization Semantics in practice. Content authors and user agent implementers should be aware that the recommended approach to use the vocabulary is expected to change, and structure their implementation in a manner that will facilitate the transition to a new syntax.
 
 
 
@@ -78,7 +82,7 @@ We presented some of these options at the TPAC 2018 Personalization Plenary Day 
 ## Examples of Motivating Use Cases, or Scenarios
 Note that this work is limited to adding element-level information to authored content. The design of the user agents is outside the scope of this work.
 
-It is envisioned that user agents such as browser extensions and assistive technology that use the syntax to manipulate the content to meet the user’s need. For example, the user agent may also use user preferences for different interface options – either for the individual or as a popular “skin”. alternatively, the web author can also include an open-source script that enables the personalization for the user. However, it is up to the implementers how the semantics are used. 
+It is envisioned that user agents such as browser extensions and assistive technology that use the syntax to manipulate the content to meet the user’s need. For example, the user agent may also use user preferences for different interface options – either for the individual or as a popular “skin”. Alternatively, the web author can also include a setting (or collection of settings / user-preferences) that enables the personalization for the user. However, it is up to the implementers how the semantics are used. 
 
 Examples of implementations are at https://github.com/w3c/personalization-semantics/wiki/Implementations-of-Semantics
 
@@ -94,31 +98,31 @@ The Personalization Task Force have identified a number of important use-case an
 #### Easily Distracted / Overwhelmed
 Someone who is either easily distracted or can be easily overwhelmed with too much information on a web page needs the ability to simplify the page to just the critical information and suppress anything that is not integral to the understanding and use of the page.
 
-Example: You want to get the latest weather report for your city and go to the www.weather.com website. Finding the actual weather forecast is actually a little challenging even if you have no disabilities due to all the advertisements above, beside and below the information you actually want, there is also today's top stories, trending news, and social media to ignore. If you are easily overwhelmed or distracted getting the key information about today's weather is a challenge. Having the ability to personalize and strip away all but the key information (i.e. just the weather forecast for my city) is critical for this user.
+<blockquote>Example: You want to get the latest weather report for your city and go to the www.weather.com website. Finding the actual weather forecast is actually a little challenging even if you have no disabilities due to all the advertisements above, beside and below the information you actually want, there is also today's top stories, trending news, and social media to ignore. If you are easily overwhelmed or distracted getting the key information about today's weather is a challenge. Having the ability to personalize and strip away all but the key information (i.e. just the weather forecast for my city) is critical for this user.</blockquote>
 
-In this example, the author of this webpage would mark the `<section>`, `<p>`, or `<div>` that contains the actual weather report and any associated tools to manipulate the weather report (i.e. city search, hourly vs. 5 day forecast, etc.) as `data-simplification = "critical"`, and mark the other content as "medium" (default) or "low".
+In this example, the author of this web page would mark the `<section>`, `<p>`, or `<div>` that contains the actual weather report and any associated tools to manipulate the weather report (i.e. city search, hourly vs. 5 day forecast, etc.) as `data-simplification = "critical"`, and mark the other content as "medium" (default) or "low".
 
-For websites which rely on Advertising revenue, this may be difficult to completely suppress however we envision that this attribute could facilitate locating the most critical sections of a website above anything that is a lower priority. (i.e. Content re-ordering)
+For websites which rely on Advertising revenue, this may be difficult to completely suppress however we envision that this attribute could also facilitate relocating the most critical sections of a website above anything that is a lower priority. (i.e. Content re-ordering)
 
 #### Difficulty Understanding Numbers
 Someone who has dyscalculia and therefore has difficulty understanding numbers which means they have a hard time understanding websites that use numbers to convey information. Therefore this numeric information must be provided in an alternative format that the user can understand.
 
-Example: You want to get the latest weather report for your city and go to www.weather.com website. For today’s forecast, it shows a high of 95℉ and a low of 40℉, which is not helpful for this particular user. Allowing this numeric information to be presented instead as an image, symbol, or text would benefit the user (i.e. instead of 95℉, a picture of someone wearing shorts and a tee-shirt with the sun above or simply a text alternative of “Very warm”, and instead of 40℉ a picture of someone wearing a jacket with pants, or a text alternative of “Very cold”. Also for something like the humidity index of 90%, there could be a text alternative of “muggy”.
+<blockquote>Example: The user want to get the latest weather report for their city and goes to a weather website. For today’s forecast, it shows a high of 95℉ and a low of 40℉, which is not helpful for this particular user. Allowing this numeric information to be presented instead as a symbol or text would benefit the user (i.e. instead of 95℉, a picture of someone wearing shorts and a tee-shirt with the sun above or simply a text alternative of “Very warm”, and instead of 40℉ a picture of someone wearing a jacket with pants, or a text alternative of “Very cold”. Also for something like the humidity index of 90%, there could be a text alternative of “muggy”.)</blockquote>
 
-In this example, the author would have the numbers marked up using data-numberfree where the default would show the numeric value but for those needing an alternative representation for numbers would get an associated image or description to be presented instead.
+In this example, the author would have the numbers marked up using `data-numberfree` where the default would show the numeric value but for those needing an alternative representation for numbers, they could get an associated image or description/values as simplified text to be presented instead.
 
 It is important to note that people with dyscalculia are often very good with words, so long text can be better than short numbers.
 
 #### Mild-Moderate Language Impairment / Learning Disability
-Those who have a moderate Language Impairment / Learning Disability may have a limited vocabulary so they will only know terms that are in the core vocabulary that they have learned. They also use symbols to represent words and concepts.
+Those who have a moderate Language Impairment / Learning Disability may have a limited vocabulary so they will only know terms that are in the core vocabulary that they have learned. They may also use symbols to represent words and concepts.
 
-So, they may know the word name or last name but have not learned the term "family name". learning new terms is very slow, requiring hours of work. Reading is also very slow so finding the right information can be a barrier. Symbols help people get to the section they need faster.
+<blockquote>Example: The user they may know the word _name_ or _last name_ but have not learned the term "family name". For some users, learning new terms is very slow, requiring hours of work. For these users, reading may also be very slow so finding the right information can be a barrier. The ability to personalize a web page and present symbols instead can help users to easily understand the content being provided</blockquote>
 
-The ability to personalize a web page and present symbols instead can help users to easily understand the content being provided
+Note that some people with language disabilities are good at numbers, so there could be times you want to replace a long string of text with a short number `<span data-easylang="90% of the time this happens">` normally this is the expected outcome`</span>`. Note this is the opposite of the numberfree example.
 
-Note that some people with language disabilities are good at numbers, so there could be times you want to replace a long string of text with a short number <span data-easylang=">90% of the time this happens"> normally this is expected </span> Note this is the opposite of the numberfree example.
+Additionally, because reading content for some users is extremely time-consuming, some users may also want less content and features on the web page, as per the above use cases. 
 
-Because reading is so slow some users may also want less content and features on the web page, as per the above use cases.
+
 
 #### Severe Language Impairment
 
@@ -130,22 +134,27 @@ User-stories include:
 * A large banking site wants people to be as autonomous as possible while using their services. They have provided augmented symbol references onto their core services so that the user-interface can be rendered usable for users of symbol-sets, without specifying which symbol-set is being used: they need to programmatically support multiple symbol-sets.
 * People who know different symbol-sets wish to talk to each other. A government agency is making information sheets about human rights and patient rights and are seeking feedback from impacted users. They add symbols from a common symbol-set to support a majority of different users, but they wish to also support people who use or require different symbols, to enable them to both read the content, as well as edit it.
 
-Assuming an author can make it programmatically known that a button sends an email, and based on user preference settings, a browser helper application or stand-alone tool could then render that concept using an appropriate symbol, alternative term, and/or furnish an additional tool-tip that is understandable by the individual user. Other potential solutions include:
-* It could automatically include F1 help that explains the send function in simple terms.
-* It could be identified with a keyboard shortcut that is always used for send (Submit).
-* In addition, the button could be identified as important and always rendered the same way for the individual user, or rendered in an emphasized form.
+**data-symbol:**
+Using the data-symbol attribute, an author can make it programmatically known that a button sends an email, and based on user preference settings, a browser helper application or stand-alone tool could then render that concept using an appropriate symbol, alternative term, and/or furnish an additional tool-tip that is understandable by the individual user. Using the Bliss Symbolics set's unique reference numbers as our 'taxonomy', other symbol sets can map their equivalent symbols against the Bliss set. 
 
-**TO do: add screen shot of different symbols being changes**
+ `<label for="bar" data-symbol="14885">`Your Principle Residence`</label>` `<input type="textarea" id="bar" name="address" data-purpose="street-address">`
+
+(...where 14855 maps back to Home, as illustrated below. See also: http://www.blissymbolics.org/BlissResources/Documentation/BCI-AV_2017-11-17_(en+sv+hu+de)+deriv_symbols_(bg-col).pdf)
+
+![bliss](https://user-images.githubusercontent.com/1228403/79168354-4b0b4500-7daf-11ea-94ea-71157fb70af7.png)
+
+For this reason, `data-symbol` will use a the number or series of numbers that are defined by the Bliss set. However we do anticipate other sets continuing to co-exist within the existing ecosystem.
+
+![Example of a proof-of-concept of symbols rendered in Firefox](https://user-images.githubusercontent.com/8715530/65338195-abc6fc00-db97-11e9-9423-19dce8e78928.png)
+(Proof of Concept Example from Firefox. See also: https://github.com/w3c/personalization-semantics/issues/128)
 
 It should be noted that for users who depend on symbols for daily communication needs, they often also struggle the most with mis-translations, as they frequently have severe language disabilities. Inferring what was meant by using an incorrect symbol will not be achievable for many users. This rules out relying on machine learning until it is almost error free.
 
-In another use-case, a user has dyscalculia and has difficulty understanding numbers. They struggle with understanding websites that use numbers to convey information. For this reason, the numeric information must also be provided in an alternative format that the user can read and understand.
-
-The user wishes to get the latest weather report for their city and goes to an online weather site. For the day’s forecast, it shows a high of 95 ℉ and a low of 40 ℉, which is not helpful for this particular user. Allowing this numeric information to be presented instead as an image, symbol, or as written text would benefit the user (i.e. instead of 95 ℉, a picture of someone wearing shorts and a tee-shirt with the sun above or simply a text alternative of “Very warm”, and instead of 40 ℉ a picture of someone wearing a jacket with pants, or a text alternative of “Very cold”).
-It is important to note that people with dyscalculia are often very good with words, so long text can be better than short numbers.
-
+[JF: Not clear on this last sentence]
 Finally, consider someone with autistic spectrum disorder and with a learning disability. They may be a slow reader but find numbers clear and precise. They may go to the same website and find all the word and images unclear and the animations cause cognitive overload. They want the same information with more numbers and less words.
 
+----------
+**[JF: is this final section really in scope? Which of our proposed data-* attributes are envisioned for this use-case?]**
 #### Working Memory and Short-term Memory Impairment
 Users may have differences in both working and short-term memory. For some users, the duration of working memory may be shorter than the average which is between 10-15 seconds. For some users, the duration of short-term memory may be shorter than the average which is between 15-30 seconds.
 
@@ -153,9 +162,9 @@ Example: Many processes consist of a sequence of separate steps or actions which
 
 A step Indicator allows an author to define steps within a process or represent an entire user path outside of the context of a defined process, including steps between defined processes into breadcrumbs or linked steps that identify completed tasks. This allows the user to navigate back to completed steps and identify a user's current location in a path.
 
-More examples can be found on Use-cases Wiki page. [JF - retain? Link?]
+More examples can be found on Use-cases Wiki page. **[JF - retain? Link?]**
 
-More information on persona and user needs can be found in Coga usable document. [JF - retain? Link?]
+More information on persona and user needs can be found in Coga usable document. **[JF - retain? Link?]**
 
 The task force understands that making a scalable solution may, therefore, make a solution not usable for the earlier use cases. We may need a multi-phase solution so that the earlier use cases are supported sooner. [JF - huh?]
 
@@ -183,36 +192,27 @@ This document is useful for:
 
 The following organizations and people have contributed to the development of this document:
 
-* The members of the Personalisation TF
+
 * [Blissymbolics Communication International](http://www.blissymbolics.org/index.php/resources)
 * [UNICEF](https://www.unicef.org)
-* EA
+* EA [JF: what is this?]
 * [Cognitive and Learning Disabilities Accessibility Task Force (Coga TF)](https://www.w3.org/WAI/GL/task-forces/coga/)  
 
 ### A.1 Participants active in the Personalization TF at the time of publication
-Thaddeus Cambron (Invited Expert)
-
-Michael Cooper (W3C/MIT)
-
-John Foliot (Deque Systems, Inc.)
-
-Becky Gibson (Knowbility, Inc.)
-
-Charles LaPierre (Benetech)
-
-Roy Ran (W3C/Beihang)
-
-Lisa Seeman (Invited Expert)
-
-Sharon Snider (IBM Corporation)
+* Thaddeus Cambron (Invited Expert)
+* Michael Cooper (W3C/MIT)
+* John Foliot (Deque Systems, Inc.)
+* Becky Gibson (Knowbility, Inc.)
+* Charles LaPierre (Benetech)
+* Roy Ran (W3C/Beihang)
+* Lisa Seeman (Invited Expert)
+* Sharon Snider (IBM Corporation)
 
 ### A.2 Other Personalization TF contributors, commenters, and previously active participants
 
-Joanmarie Diggs (Igalia)
-
-Richard Schwerdtfeger (Knowbility, Inc.)
-
-Jason White (Educational Testing Service)
+* Joanmarie Diggs (Igalia)
+* Richard Schwerdtfeger (Knowbility, Inc.)
+* Jason White (Educational Testing Service)
 
 ### A.3 Enabling funders
 
