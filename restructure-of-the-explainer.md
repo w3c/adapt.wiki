@@ -1,8 +1,4 @@
-**Authors:**
-
-**Participate**
-
-**Table of Contents [if the explainer is longer than one printed page]**
+**Authors:** The Personalization Task force (Accessible Platform Architecture WG)
 
 # Facilitating Customization <br> (For Users with Cognitive Impairments)
 
@@ -52,7 +48,7 @@ The HTML data- attribute syntax is not intended to be used for long-term wide-sc
 
 
 ## Detailed design discussion and technology comparison summary
-The task force reviewed various vocabulary options before deciding upon the use of the data- HTML attribute syntax. The list of technologies included:
+The task force  [reviewed various vocabulary options](https://github.com/w3c/personalization-semantics/wiki/Comparison-of-ways-to-use-vocabulary-in-content) before deciding upon the use of the data- HTML attribute syntax. The list of technologies included:
 
 ### Considered alternatives:
 Alternatives considered include: 
@@ -81,7 +77,10 @@ We presented some of these options at the TPAC 2018 Personalization Plenary Day 
 
 ## Examples of Motivating Use Cases, or Scenarios
 Note that this work is limited to adding element-level information to authored content. The design of the user agents is outside the scope of this work.
-It is envisioned that user agents such as browser extensions and assistive technology that use the syntax to manipulate the content to meet the user’s need. For example, the user agent may also use user preferences for different interface options – either for the individual or as a popular “skin”. alternatively, the web author can also include an open-source script that enables the personalization for the user. However, it is up to the implementers how the semantics are used. Examples of implementations are at https://github.com/w3c/personalization-semantics/wiki/Implementations-of-Semantics
+
+It is envisioned that user agents such as browser extensions and assistive technology that use the syntax to manipulate the content to meet the user’s need. For example, the user agent may also use user preferences for different interface options – either for the individual or as a popular “skin”. alternatively, the web author can also include an open-source script that enables the personalization for the user. However, it is up to the implementers how the semantics are used. 
+
+Examples of implementations are at https://github.com/w3c/personalization-semantics/wiki/Implementations-of-Semantics
 
 ### Key scenarios
 The Personalization Task Force have identified a number of important use-case and scenarios, detailed below. They include:
@@ -123,29 +122,24 @@ Because reading is so slow some users may also want less content and features on
 
 #### Severe Language Impairment
 
-Those who have a severe speech and physical impairment can use symbols to represent words is their primary means of communication for both consuming and producing information. Some users communicate through the use of symbols, rather than written text, as part of an Augmentative and Alternative Communication (AAC) system. Symbol users face a wide variety of barriers to accessing web content, but one of the main challenges is a lack of standard interoperability or a mechanism for translating the same concept in different symbol sets.
+Some users might have a severe speech and/or physical impairment and communicate using symbols, rather than written text, as part of an Augmentative and Alternative Communication (AAC) system. The use of symbols to represent words is their primary means of communication for both consuming and producing information. Symbol users face a wide variety of barriers to accessing web content, but one of the main challenges is a lack of standard inter-operability or a mechanism for translating the same concept in different symbol sets. 
 
-Assuming an author can make it programmatically known that a button sends an email, and based on user preference settings:
+User-stories include:
 
-The button might then render as an alternative term, and/or furnish an additional tooltip that is understandable by the individual user.
+* An assisted living home authors adult education courses and life-skills content, for example, how to make dinner using a microwave. Even within their core user-base, different users are accustomed to different symbol-sets. The authors need to be able to create content for all their users.
+* A large banking site wants people to be as autonomous as possible while using their services. They have provided augmented symbol references onto their core services so that the user-interface can be rendered usable for users of symbol-sets, without specifying which symbol-set is being used: they need to programmatically support multiple symbol-sets.
+* People who know different symbol-sets wish to talk to each other. A government agency is making information sheets about human rights and patient rights and are seeking feedback from impacted users. They add symbols from a common symbol-set to support a majority of different users, but they wish to also support people who use or require different symbols, to enable them to both read the content, as well as edit it.
+
+Assuming an author can make it programmatically known that a button sends an email, and based on user preference settings, a browser helper application or stand-alone tool could then render that concept using an appropriate symbol, alternative term, and/or furnish an additional tool-tip that is understandable by the individual user. Other potential solutions include:
 * It could automatically include F1 help that explains the send function in simple terms.
 * It could be identified with a keyboard shortcut that is always used for send (Submit).
-* In addition, the button could be identified as important and always rendered or rendered in an emphasized form.
+* In addition, the button could be identified as important and always rendered the same way for the individual user, or rendered in an emphasized form.
 
-Another use-case is the use of Symbols. Some users might have a severe speech and/or physical impairment and communicate using symbols, rather than written text, as part of an Augmentative and Alternative Communication (AAC) system. The use of symbols to represent words is their primary means of communication for both consuming and producing information.
+**TO do: add screen shot of different symbols being changes**
 
-Symbol users face a wide variety of barriers to accessing web content, but one of the main challenges is a lack of standard interoperability between different symbol-sets, or a mechanism for translating how a concept is represented in one symbol-set to how it may be represented in another symbol-set.
+It should be noted that for users who depend on symbols for daily communication needs, they often also struggle the most with mis-translations, as they frequently have severe language disabilities. Inferring what was meant by using an incorrect symbol will not be achievable for many users. This rules out relying on machine learning until it is almost error free.
 
-An assisted living home authors adult education courses and life-skills content, for example, how to make dinner using a microwave. Even within their core user-base, different users are accustomed to different symbol-sets. The authors need to be able to create content for all their users.
-
-A large banking site wants people to be as autonomous as possible while using their services. They have provided augmented symbol references onto their core services so that the user-interface can be rendered usable for users of symbol-sets, without specifying which symbol-set is being used: they need to programmatically support multiple symbol-sets.
-People who know different symbol-sets wish to talk to each other. A government agency is making information sheets about human rights and patient rights and are seeking feedback from impacted users. They add symbols from a common symbol-set to support a majority of different users, but they wish to also support people who use or require different symbols, to enable them to both read the content, as well as edit it.
-
-**TO do: add screen shot of dffent symbols being changes**
-
-It should be noted that users who depend on symbols for daily communication needs often also struggle the most with mistranslations, as they have severe language disabilities. Inferring what was meant by using an incorrect symbol will not be achievable for many users. This rules out relying on machine learning until it is almost error free.
-
-In another use-case, a user has dyscalculia and has difficulty understanding numbers. They struggle with understanding websites that use numbers to convey information. For this reason, the numeric information must also be provided in an alternative format that the user can understand.
+In another use-case, a user has dyscalculia and has difficulty understanding numbers. They struggle with understanding websites that use numbers to convey information. For this reason, the numeric information must also be provided in an alternative format that the user can read and understand.
 
 The user wishes to get the latest weather report for their city and goes to an online weather site. For the day’s forecast, it shows a high of 95 ℉ and a low of 40 ℉, which is not helpful for this particular user. Allowing this numeric information to be presented instead as an image, symbol, or as written text would benefit the user (i.e. instead of 95 ℉, a picture of someone wearing shorts and a tee-shirt with the sun above or simply a text alternative of “Very warm”, and instead of 40 ℉ a picture of someone wearing a jacket with pants, or a text alternative of “Very cold”).
 It is important to note that people with dyscalculia are often very good with words, so long text can be better than short numbers.
@@ -159,16 +153,18 @@ Example: Many processes consist of a sequence of separate steps or actions which
 
 A step Indicator allows an author to define steps within a process or represent an entire user path outside of the context of a defined process, including steps between defined processes into breadcrumbs or linked steps that identify completed tasks. This allows the user to navigate back to completed steps and identify a user's current location in a path.
 
-More examples can be found on Use-cases Wiki page.
+More examples can be found on Use-cases Wiki page. [JF - retain? Link?]
 
-More information on persona and user needs can be found in Coga usable document.
+More information on persona and user needs can be found in Coga usable document. [JF - retain? Link?]
 
-The task force understands that making a scalable solution may, therefore, make a solution not useable for the earlier use cases. We may need a multi-phase solution so that the earlier use cases are supported sooner.
+The task force understands that making a scalable solution may, therefore, make a solution not usable for the earlier use cases. We may need a multi-phase solution so that the earlier use cases are supported sooner. [JF - huh?]
 
 
 ## Stakeholder Feedback / Opposition
 
 **To do: remove section?**
+
+[JF: I believe this section is for stating *WHO* is supporting or opposing our work, as opposed to listing who it is useful for]
 
 
 [Implementors and other stakeholders may already have publicly stated positions on this work. If you can, list them here with links to evidence as appropriate.]
@@ -184,16 +180,16 @@ This document is useful for:
 
 
 ## References & acknowledgements
-[Your design will change and be informed by many people; acknowledge them in an ongoing way! It helps build community and, as we only get by through the contributions of many, is only fair.]
 
-[Unless you have a specific reason not to, these should be in alphabetical order.]
-The following people contributed to the development of this document.
-Bliss
-Unsief 
-EA
-COGA
+The following organizations and people have contributed to the development of this document:
 
-## A.1 Participants active in the Personalization TF at the time of publication
+* The members of the Personalisation TF
+* [Blissymbolics Communication International](http://www.blissymbolics.org/index.php/resources)
+* [UNICEF](https://www.unicef.org)
+* EA
+* [Cognitive and Learning Disabilities Accessibility Task Force (Coga TF)](https://www.w3.org/WAI/GL/task-forces/coga/)  
+
+### A.1 Participants active in the Personalization TF at the time of publication
 Thaddeus Cambron (Invited Expert)
 
 Michael Cooper (W3C/MIT)
@@ -210,7 +206,7 @@ Lisa Seeman (Invited Expert)
 
 Sharon Snider (IBM Corporation)
 
-A.2 Other Personalization TF contributors, commenters, and previously active participants
+### A.2 Other Personalization TF contributors, commenters, and previously active participants
 
 Joanmarie Diggs (Igalia)
 
@@ -218,7 +214,7 @@ Richard Schwerdtfeger (Knowbility, Inc.)
 
 Jason White (Educational Testing Service)
 
-## A.3 Enabling funders
+### A.3 Enabling funders
 
 This publication has been funded in part with U.S. Federal funds from the Health and Human Services, National Institute on 
 Disability, Independent Living, and Rehabilitation Research (NIDILRR) under contract number HHSP23301500054C. The content 
