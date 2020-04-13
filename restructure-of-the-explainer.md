@@ -77,7 +77,9 @@ These alternatives were analysed for the following considerations:
 * Strategy - avoid segregation of accessibility from other features, provide a clear path to join with other W3C personalization efforts, and stable enough to avoid modification of authored content over time
 
 
-We presented some of these options at the TPAC 2018 Personalization Plenary Day presentation and provided a working example using the data-* attribute to add personalization features. The data-* solution was recommended by representatives of several working groups attending our presentation and discussions. See the Vocabulary Implementations section in the Explainer document for further details on the use of data-* attributes. The details of our research and discussion is documented on the Comparison of ways to use vocabulary in content and Prototypes with data dash pages in our Wiki.
+We presented some of these options at the TPAC 2018 Personalization Plenary Day presentation and provided a working example using the data-* attribute to add personalization features. <b>The data-* solution was recommended by representatives of several working groups attending our presentation and discussions.</b> See the Vocabulary Implementations section in the Explainer document for further details on the use of data-* attributes. 
+
+The details of our research and discussion is documented on the Comparison of ways to use vocabulary in content and Prototypes with data dash pages in our Wiki.
 
 ## Examples of Motivating Use Cases, or Scenarios
 Note that this work is limited to adding element-level information to authored content. The design of the user agents is outside the scope of this work.
