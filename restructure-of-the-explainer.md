@@ -52,7 +52,7 @@ The HTML data-* attribute syntax is not intended to be used for long-term wide-s
 
 
 ## Detailed design discussion and technology comparison summary
-The task force  [reviewed various vocabulary options](https://github.com/w3c/personalization-semantics/wiki/Comparison-of-ways-to-use-vocabulary-in-content) before deciding upon the use of the data- HTML attribute syntax. The list of technologies included:
+The task force  [reviewed various vocabulary options](https://github.com/w3c/personalization-semantics/wiki/Comparison-of-ways-to-use-vocabulary-in-content) before deciding upon the use of the data-* HTML attribute syntax. 
 
 ### Considered alternatives:
 Alternatives considered include: 
