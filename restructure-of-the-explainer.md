@@ -30,7 +30,7 @@ While the intention of this work is to introduce a new set of attributes to supp
 * Develop or produce an authoring tool to support the new attributes
 * Produce a symbol set for data-symbol
 
-We encourage a the development of these items, and a list of implementations can be found on our wiki.
+We encourage a the development of these items, and a list of implementations can be found on our [wiki](https://github.com/w3c/personalization-semantics/wiki).
 
 ## Vocabulary Implementations
 
