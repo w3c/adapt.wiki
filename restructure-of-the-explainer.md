@@ -169,13 +169,15 @@ Here we have  the same page loaded, but the user agent has removed content and a
 ![screen shot with less content and symbols ](https://user-images.githubusercontent.com/8376341/79741694-5cea6c00-830a-11ea-80f6-6c7b632a451d.png)
 
 Here we have  the same page loaded, but the user agent has removed content and added different symbols that this use is more familiar with:
-![screen shot with diffrent symbolsa (bliss)](https://user-images.githubusercontent.com/8376341/79741698-5d830280-830a-11ea-9976-f7816c4748be.png)
+![screen shot with diffrent symbols (bliss)](https://user-images.githubusercontent.com/8376341/79741698-5d830280-830a-11ea-9976-f7816c4748be.png)
+
 
 It should be noted that for users who depend on symbols for daily communication needs, they often also struggle the most with mis-translations, as they frequently have severe language disabilities. Inferring what was meant by using an incorrect symbol will not be achievable for many users. This rules out relying on machine learning until it is almost error free.
 
 The user agent will allow the user to associate a familiar image with a concepts in the page.
 ![examples setting  from a user agent](https://user-images.githubusercontent.com/8376341/79741693-5c51d580-830a-11ea-9d5a-f454f6bab70e.png)
 
+(example screenshots from the Athena ICT extension)
 ----------
 **[JF: is this final section really in scope? Which of our proposed data-* attributes are envisioned for this use-case? 
  LS: look at module 3]**
