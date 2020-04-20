@@ -4,7 +4,7 @@
 
 People have very different needs. Some people cannot process numeric information (dyscalculia), but others prefer numbers to words. Some people with severe language disabilities use symbols to represent words; some people need (or want) simplified user-interfaces. One of the main challenges is transforming content for these different needs. 
 
-** This specification is designed to enable authors to add extra semantic information about content to enable personalisation for the individual user, including providing extra support and enabling new user agents for people with learning and cognitive disabilities. The authors can add extra semantic information using a collection of new attribute(s) and values, with (in most cases) a fixed token list (taxonomies).**
+This specification is designed to enable authors to add extra semantic information about content to enable personalisation for the individual user, including providing extra support and enabling new user agents for people with learning and cognitive disabilities. The authors can add extra semantic information using a collection of new attribute(s) and values, with (in most cases) a fixed token list (taxonomies).
 
 ## Goals
 The goal of these attributes and values is to enable personalisation for the individual user, including providing extra support, transforming the UI through the addition, removal, or adaptation of content that has a negative impact on the primary user-group, and enabling new user agents for people with learning and cognitive disabilities.
@@ -16,12 +16,15 @@ The Specification consists of three modules and an Explainer, of which the Expla
 &nbsp;&nbsp;&nbsp;  **_It is_** `<span data-literal="raining hard">` **_raining cats and dogs_** `</span>`. 
 
 The bellow token example uses data-action and fixed term "save" 
+
 `<Div role= "button"  data-action="save">Done</Div>`
 
-In the user agent, the individual user can then choose to associate the save concept with the presentation that is easiest for them to understand. For example, an 18 year old may not find a floppy disc an intuitive symbol to learn,  and may an image of a USB. A person with early stage dementia who is new to web symbols, may prefer the text with the symbol.  
+In the user agent, the individual user can then choose to associate the save concept with the presentation that is easiest for them to understand. For example, an 18 year old may not find a floppy disc an intuitive symbol to learn,  and may an image of a USB. A person with early stage dementia who is new to web symbols, may prefer the text with the symbol. 
+The user could also decide when and how the icon is shown (such as on a hover event).   
 
 ![different ways to make a save button, some with text and different icons](https://user-images.githubusercontent.com/8376341/79743011-7e4c5780-830c-11ea-95f3-0d67792e8860.JPG)
 
+Note that the author only adds the token, and the user agent adapts the content to the needs of the individual use. 
 
 ### Modules: 
 
