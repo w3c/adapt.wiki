@@ -4,7 +4,7 @@
 
 People have very different needs. Some people cannot process numeric information (dyscalculia), but others prefer numbers to words. Some people with severe language disabilities use symbols to represent words; some people need (or want) simplified user-interfaces. One of the main challenges is transforming content for these different needs. 
 
-**This specification is designed to enable authors to add extra semantic information about content at the element level, using a collection of new attribute(s) and values, with (in most cases) a fixed token list (taxonomies).**
+** This specification is designed to enable authors to add extra semantic information about content to enable personalisation for the individual user, including providing extra support and enabling new user agents for people with learning and cognitive disabilities. The authors can add extra semantic information using a collection of new attribute(s) and values, with (in most cases) a fixed token list (taxonomies).**
 
 ## Goals
 The goal of these attributes and values is to enable personalisation for the individual user, including providing extra support, transforming the UI through the addition, removal, or adaptation of content that has a negative impact on the primary user-group, and enabling new user agents for people with learning and cognitive disabilities.
@@ -14,6 +14,9 @@ Adding the element-level semantics presented in these specifications will enable
 The Specification consists of three modules and an Explainer, of which the Explainer and First Module are currently at wide review, and the other two Modules currently under revision. Each of the modules consists of a collection of new attributes (currently using data-* naming convention), and each attribute references either a specific taxonomy term (token), or in [some instances](https://w3c.github.io/personalization-semantics/help/index.html#literal-explanation) requires additional strings of text from the content author, as illustrated in this example for data-literal: 
 
 &nbsp;&nbsp;&nbsp;  **_It is_** `<span data-literal="raining hard">` **_raining cats and dogs_** `</span>`. 
+
+`Token example using data-action and fixed term "undo" `
+`<button data-action="undo">Revert</button>`
 
 ### Modules: 
 
