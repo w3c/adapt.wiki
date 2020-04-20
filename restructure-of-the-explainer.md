@@ -1,6 +1,6 @@
 **Authors:** The Personalization Task force (Accessible Platform Architecture WG)
 
-# Facilitating Customization <br> (For Users with Cognitive Impairments)
+# Facilitating Customization <br> (Focused on Users with Cognitive and Learning Impairments)
 
 People have very different needs. Some people cannot process numeric information (dyscalculia), but others prefer numbers to words. Some people with severe language disabilities use symbols to represent words; some people need (or want) simplified user-interfaces. One of the main challenges is transforming content for these different needs. 
 
@@ -150,16 +150,26 @@ Using the data-symbol attribute, an author can make it programmatically known th
 
 For this reason, `data-symbol` will use a the number or series of numbers that are defined by the Bliss set. However we do anticipate other sets continuing to co-exist within the existing ecosystem.
 
-![Example of a proof-of-concept of symbols rendered in Firefox](https://user-images.githubusercontent.com/8715530/65338195-abc6fc00-db97-11e9-9423-19dce8e78928.png)
+![Example of a proof-of-concept of symbols rendered in Firefox, Athena ICT browser extension, and the Easyreading toolbar ](https://user-images.githubusercontent.com/8715530/65338195-abc6fc00-db97-11e9-9423-19dce8e78928.png)
 (Proof of Concept Example from Firefox. See also: https://github.com/w3c/personalization-semantics/issues/128)
+
+Original 
+![screen shot, no symbols](https://user-images.githubusercontent.com/8376341/79741687-5b20a880-830a-11ea-814d-97ed7132d7d1.png)
+
+Here we have  the same page loaded, but the user agent has removed content and added symbols 
+![screen shot with less content and symbols ](https://user-images.githubusercontent.com/8376341/79741694-5cea6c00-830a-11ea-80f6-6c7b632a451d.png)
+
+Here we have  the same page loaded, but the user agent has removed content and added different symbols that this use is more familiar with:
+![screen shot with diffrent symbolsa (bliss)](https://user-images.githubusercontent.com/8376341/79741698-5d830280-830a-11ea-9976-f7816c4748be.png)
 
 It should be noted that for users who depend on symbols for daily communication needs, they often also struggle the most with mis-translations, as they frequently have severe language disabilities. Inferring what was meant by using an incorrect symbol will not be achievable for many users. This rules out relying on machine learning until it is almost error free.
 
-[JF: Not clear on this last sentence]
-Finally, consider someone with autistic spectrum disorder and with a learning disability. They may be a slow reader but find numbers clear and precise. They may go to the same website and find all the word and images unclear and the animations cause cognitive overload. They want the same information with more numbers and less words.
+The user agent will allow the user to associate a familiar image with a concepts in the page.
+![examples setting  from a user agent](https://user-images.githubusercontent.com/8376341/79741693-5c51d580-830a-11ea-9d5a-f454f6bab70e.png)
 
 ----------
-**[JF: is this final section really in scope? Which of our proposed data-* attributes are envisioned for this use-case?]**
+**[JF: is this final section really in scope? Which of our proposed data-* attributes are envisioned for this use-case? 
+ LS: look at module 3]**
 #### Working Memory and Short-term Memory Impairment
 Users may have differences in both working and short-term memory. For some users, the duration of working memory may be shorter than the average which is between 10-15 seconds. For some users, the duration of short-term memory may be shorter than the average which is between 15-30 seconds.
 
