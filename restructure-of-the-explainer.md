@@ -20,7 +20,7 @@ The Specification consists of three modules and an Explainer, of which the Expla
 The token example bellow, uses data-action and fixed token "save": 
 
 
-&nbsp;&nbsp;&nbsp;  `<Div role= "button"  data-action="save">` **Done** `</Div>`
+&nbsp;&nbsp;&nbsp;  `<Div role= "button"  data-action="save">` **_Done_** `</Div>`
 
 In the user agent, the individual user can then choose to associate the save concept with the presentation that is easiest for them to understand. For example, an 18 year old with down syndrome, may not find a floppy disc an intuitive symbol to learn,  and may use an image of a USB. A person with early stage dementia who is new to web symbols, may prefer the text with an older symbol. 
 The user could also decide when and how the icon is shown (such as on a hover event).   
