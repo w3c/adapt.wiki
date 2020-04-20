@@ -4,7 +4,7 @@
 
 People have very different needs. Some people cannot process numeric information (dyscalculia), but others prefer numbers to words. Some people with severe language disabilities use symbols to represent words; some people need (or want) simplified user-interfaces. One of the main challenges is transforming content for these different needs. 
 
-This specification is designed to enable authors to add extra semantic information about content to enable personalisation for the individual user, including providing extra support and enabling new user agents for people with learning and cognitive disabilities. The authors can add extra semantic information using a collection of new attribute(s) and values, with (in most cases) a fixed token list (taxonomies).
+This specification is designed to enable authors to add extra semantic information about content to enable personalisation for the individual user, including providing extra support and enabling new user agents for people with learning and cognitive disabilities. **The authors can add extra semantic information using a collection of new attribute(s) and values, with (in most cases) a fixed token list (taxonomies)**.
 
 ## Goals
 The goal of these attributes and values is to enable personalisation for the individual user, including providing extra support, transforming the UI through the addition, removal, or adaptation of content that has a negative impact on the primary user-group, and enabling new user agents for people with learning and cognitive disabilities.
