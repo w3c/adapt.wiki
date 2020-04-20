@@ -25,7 +25,7 @@ The user could also decide when and how the icon is shown (such as on a hover ev
 
 ![different ways to make a save button, some with text and different icons](https://user-images.githubusercontent.com/8376341/79743011-7e4c5780-830c-11ea-95f3-0d67792e8860.JPG)
 
-Note that the author only adds the token, and the user agent adapts the content to the needs of the individual use. 
+Note that the author only adds the token, and the user agent adapts the content to the needs of the individual use. The user agent uses the token to create an easier, more consistent, user experience. 
 
 ### Modules: 
 
