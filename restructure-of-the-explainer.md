@@ -15,8 +15,11 @@ The Specification consists of three modules and an Explainer, of which the Expla
 
 &nbsp;&nbsp;&nbsp;  **_It is_** `<span data-literal="raining hard">` **_raining cats and dogs_** `</span>`. 
 
-`Token example using data-action and fixed term "undo" `
-`<button data-action="undo">Revert</button>`
+The bellow token example uses data-action and fixed term "save" `
+`<Div role= "button"  data-action="save">Done</Div>`
+In the user agent, the individual user can then choose to associate the save concept with the presentation that is easiest for them to understand. For example, an 18 year old may not find a floppy disc an intuitive symbol to learn,  and may choose a different symbol. A person with early stage dementia who is new to save symbols, may prefer the text with the symbol.  
+![different ways to make a save button, some with text and different icons](https://user-images.githubusercontent.com/8376341/79743011-7e4c5780-830c-11ea-95f3-0d67792e8860.JPG)
+
 
 ### Modules: 
 
