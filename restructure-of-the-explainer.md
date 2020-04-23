@@ -177,10 +177,8 @@ It should be noted that for users who depend on symbols for daily communication 
 The user agent will allow the user to associate a familiar image with a concepts in the page.
 ![examples setting  from a user agent](https://user-images.githubusercontent.com/8376341/79741693-5c51d580-830a-11ea-9d5a-f454f6bab70e.png)
 
-(example screenshots from the Athena ICT extension)
-----------
-**[JF: is this final section really in scope? Which of our proposed data-* attributes are envisioned for this use-case? 
- LS: look at module 3]**
+Example screenshots from the Athena ICT extension
+
 #### Working Memory and Short-term Memory Impairment
 Users may have differences in both working and short-term memory. For some users, the duration of working memory may be shorter than the average which is between 10-15 seconds. For some users, the duration of short-term memory may be shorter than the average which is between 15-30 seconds.
 
@@ -193,26 +191,6 @@ More examples can be found on Use-cases Wiki page. **[JF - retain? Link?]**
 More information on persona and user needs can be found in Coga usable document. **[JF - retain? Link?]**
 
 The task force understands that making a scalable solution may, therefore, make a solution not usable for the earlier use cases. We may need a multi-phase solution so that the earlier use cases are supported sooner. [JF - huh?]
-
-
-## Stakeholder Feedback / Opposition
-
-**To do: remove section?**
-
-[JF: I believe this section is for stating *WHO* is supporting or opposing our work, as opposed to listing who it is useful for]
-
-
-[Implementors and other stakeholders may already have publicly stated positions on this work. If you can, list them here with links to evidence as appropriate.]
-This document is useful for:
-
-* Content creators who want to accommodate as many users as possible, including AAC users, and people with learning & cognitive disabilities.
-* Content creators who want to create adaptable content that meets the users' preferred experience
-* Technology developers and providers who want to build technologies that enable more people to use the web effectively
-* Developers of symbol languages and related technologies
-* Students who wish to develop a new software project that meets a real need
-* Policy makers who want to understand what is possible for inclusion
-* For early implementations of content we suggest including a link to an extension an implementation that can maximize the benefit for users.
-
 
 ## References & acknowledgements
 
