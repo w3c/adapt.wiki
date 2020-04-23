@@ -187,7 +187,7 @@ Example: Many processes consist of a sequence of separate steps or actions which
 A step Indicator allows an author to define steps within a process or represent an entire user path outside of the context of a defined process, including steps between defined processes into breadcrumbs or linked steps that identify completed tasks. This allows the user to navigate back to completed steps and identify a user's current location in a path.
 
 
-More information on persona and user needs can be found in [[https://www.w3.org/TR/coga-usable/ Making content usable for people with cognitive and learning disabilities]]. 
+More information on persona and user needs can be found in  [Making content usable for people with cognitive and learning disabilities](https://www.w3.org/TR/coga-usable/). 
 
 
 
