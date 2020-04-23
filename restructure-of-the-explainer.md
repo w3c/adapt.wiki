@@ -13,7 +13,7 @@ The goal of these attributes and values is to enable personalisation for the ind
 
 Adding the element-level semantics presented in these specifications will enable user agents and helper-applications to adapt the content for the individual needs of the user.  It enables people with cognitive and learning disabilities to join the online community and share information and communicate across groups. It facilitates presenting content in very different ways, depending on the users' preference. 
 
-The Specification consists of three modules and an Explainer, of which the Explainer and First Module are currently at wide review, and the other two Modules currently under revision. Each of the modules consists of a collection of new attributes (currently using data-* naming convention), and each attribute references either a specific taxonomy term (token), or in [some instances](https://w3c.github.io/personalization-semantics/help/index.html#literal-explanation) requires additional strings of text from the content author, as illustrated in this example for data-literal: 
+The Specification consists of three modules and an Explainer, of which the Explainer and First Module are currently at wide review, and the other two Modules currently under revision. Each of the modules consists of a collection of new attributes (currently using data-* naming convention, explained further in [Reason for data- attributes](#user-content-reason-for-data--attributes)), and each attribute references either a specific taxonomy term (token), or in [some instances](https://w3c.github.io/personalization-semantics/help/index.html#literal-explanation) requires additional strings of text from the content author, as illustrated in this example for data-literal: 
 
 &nbsp;&nbsp;&nbsp;  **_It is_** `<span data-literal="raining hard">` **_raining cats and dogs_** `</span>`. 
 
@@ -46,9 +46,12 @@ While the intention of this work is to introduce a new set of attributes to supp
 
 We encourage a the development of these items, and a list of implementations can be found on our [wiki](https://github.com/w3c/personalization-semantics/wiki).
 
-## Vocabulary Implementations
+## Reason for data- attributes
 
-At the present stage of development, the Personalization Semantics vocabulary can be used in HTML content using data-* attributes [html5]. Attributes in this form can be used in valid HTML to implement features recognized by browser extensions or other special processors. Personalization Semantics is using this approach to gain early implementation experience of the features in a way that is simple and likely to be accepted within the web ecosystem as an interim approach.
+At the present stage of development, the Personalization Semantics vocabulary can be used in HTML content using [HTML data-* attributes](https://html.spec.whatwg.org/multipage/dom.html#embedding-custom-non-visible-data-with-the-data-*-attributes). Attributes in this form can be used in valid HTML to implement features recognized by browser extensions or other special processors. Personalization Semantics is using this approach to gain early implementation experience of the features in a way that is simple and likely to be accepted within the web ecosystem as an interim approach.
+
+**NOTE**
+The HTML data-* attribute syntax is not intended to be used for long-term wide-scale features. The task force is using this approach at the moment to gain implementation experience and demonstrate the usefulness of Personalization Semantics in practice, using this HTML extension mechanism. Before the specifications are finalized, the group intends to identify a final approach that does not use extension features. Content authors and user agent implementers should be aware that the recommended approach to use the vocabulary is expected to change, and structure their implementation in a manner that will facilitate the transition to a new syntax.
 
 For this publication of Personalization Semantics, the task force has accepted the name and values of three attributes from the Content module:
 
@@ -59,11 +62,6 @@ For this publication of Personalization Semantics, the task force has accepted t
 Other properties in the vocabulary are not yet mature enough to suggest using them in production HTML with data-* attributes. Code examples of those properties in the modules are to facilitate review, not to suggest implementation. 
 
 See the discussion [Prototypes with data dash](https://github.com/w3c/personalization-semantics/wiki/Prototypes-with-data-dash-*-(Take-2)) for more background. (NOTE: this document shows some additional code examples)
-
-**NOTE**
-The HTML data-* attribute syntax is not intended to be used for long-term wide-scale features. The task force is using this approach at the moment to gain implementation experience and demonstrate the usefulness of Personalization Semantics in practice. Content authors and user agent implementers should be aware that the recommended approach to use the vocabulary is expected to change, and structure their implementation in a manner that will facilitate the transition to a new syntax.
-
-
 
 ## Considered alternatives and  comparison summary
 The task force  [reviewed various vocabulary options](https://github.com/w3c/personalization-semantics/wiki/Comparison-of-ways-to-use-vocabulary-in-content) before deciding upon the use of the data-* HTML attribute syntax. 
