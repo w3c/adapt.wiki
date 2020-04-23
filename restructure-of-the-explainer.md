@@ -29,7 +29,7 @@ The user could also decide when and how the icon is shown (such as on a hover ev
 
 Note that the author only adds the token, and the user agent adapts the content to the needs of the individual use. The user agent uses the token to create an easier, more consistent, user experience. 
 ht
-For more information, see our [requirements](https://github.com/w3c/personalization-semantics/wiki/Requirements-(draft))
+For more information, see our [requirements](https://github.com/w3c/personalization-semantics/wiki/Requirements-(draft)).
 ### Modules: 
 
 The Personalization Semantics will consists of three modules. They are:
