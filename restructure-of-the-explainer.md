@@ -186,11 +186,10 @@ Example: Many processes consist of a sequence of separate steps or actions which
 
 A step Indicator allows an author to define steps within a process or represent an entire user path outside of the context of a defined process, including steps between defined processes into breadcrumbs or linked steps that identify completed tasks. This allows the user to navigate back to completed steps and identify a user's current location in a path.
 
-More examples can be found on Use-cases Wiki page. **[JF - retain? Link?]**
 
-More information on persona and user needs can be found in Coga usable document. **[JF - retain? Link?]**
+More information on persona and user needs can be found in [[https://www.w3.org/TR/coga-usable/ Coga usable]] document. 
 
-The task force understands that making a scalable solution may, therefore, make a solution not usable for the earlier use cases. We may need a multi-phase solution so that the earlier use cases are supported sooner. [JF - huh?]
+
 
 ## References & acknowledgements
 
@@ -199,7 +198,7 @@ The following organizations and people have contributed to the development of th
 
 * [Blissymbolics Communication International](http://www.blissymbolics.org/index.php/resources)
 * [UNICEF](https://www.unicef.org)
-* EA [JF: what is this?]
+* EA Daffren 
 * [Cognitive and Learning Disabilities Accessibility Task Force (Coga TF)](https://www.w3.org/WAI/GL/task-forces/coga/)  
 
 ### A.1 Participants active in the Personalization TF at the time of publication
