@@ -198,8 +198,7 @@ The following organizations and people have contributed to the development of th
 
 
 * [Blissymbolics Communication International](http://www.blissymbolics.org/index.php/resources)
-* [UNICEF](https://www.unicef.org)
-* EA Daffren 
+* EA Dafren 
 * [Cognitive and Learning Disabilities Accessibility Task Force (Coga TF)](https://www.w3.org/WAI/GL/task-forces/coga/)  
 
 ### A.1 Participants active in the Personalization TF at the time of publication
