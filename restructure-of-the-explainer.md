@@ -210,12 +210,12 @@ The following organizations and people have contributed to the development of th
 * Lisa Seeman (Invited Expert)
 * Sharon Snider (IBM Corporation)
 
-### A.2 Other Personalization TF contributors, commenters, and previously active participants
+### A.2 Other W3C contributors, commenters, and previously active participants
 
 * Joanmarie Diggs (Igalia)
 * Richard Schwerdtfeger (Knowbility, Inc.)
 * Jason White (Educational Testing Service)
-* EA Dafren 
+* E.A. Draffan (University of Southampton) 
 
 ### A.3 Enabling funders
 
