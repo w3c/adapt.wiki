@@ -2,7 +2,7 @@
 
 # Facilitating Customization <br> (Focused on Users with Cognitive and Learning Impairments)
 
-People have very different needs. Some people cannot process numeric information (dyscalculia), but others prefer numbers to words. Some people with severe language disabilities use symbols to represent words; some people need (or want) simplified user-interfaces. One of the main challenges is transforming content for these different needs. 
+People have very different needs. Some people cannot process numeric information (dyscalculia), but others understand numbers better then words. Some people with severe language disabilities use symbols to represent words; some people need (or want) simplified user-interfaces. One of the main challenges is transforming content for these different needs. 
 
 This specification is designed to enable authors to add extra semantic information about content to enable personalisation for the individual user, including providing extra support and enabling user agents for people with learning and cognitive disabilities. 
 
