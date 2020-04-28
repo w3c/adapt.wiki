@@ -17,7 +17,7 @@ The Specification consists of three modules and an Explainer, of which the Expla
 
 &nbsp;&nbsp;&nbsp;  **_It is_** `<span data-literal="raining hard">` **_raining cats and dogs_** `</span>`. 
 
-The token example below, uses data-action and the fixed token value of "save": 
+The example below, uses data-action and the fixed token value of "save": 
 
 
 &nbsp;&nbsp;&nbsp;  `<button  data-action="save">` **_Done_** `</button>`
