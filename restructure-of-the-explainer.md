@@ -28,11 +28,11 @@ The user could also decide when and how the icon is shown (such as on a hover ev
 ![different ways to make a save button, some with text and different icons](https://user-images.githubusercontent.com/8376341/79743011-7e4c5780-830c-11ea-95f3-0d67792e8860.JPG)
 
 Note that the author only adds the token, and the user agent adapts the content to the needs of the individual use. The user agent uses the token to create an easier, more consistent, user experience. 
-ht
+
 For more information, see our [requirements](https://github.com/w3c/personalization-semantics/wiki/Requirements-(draft)).
 ### Modules: 
 
-The Personalization Semantics will consists of three modules. They are:
+The Personalization Semantics consists of three modules. They are:
 * **[Content](https://w3c.github.io/personalization-semantics/content/index.html):** The Content module provides a vocabulary of terms that can be used to enhance web content with information about controls, symbols, and user interface elements,
 * **[Help and Support](w3c.github.io/personalization-semantics/help/index.html):** The Help and Support module addresses adding information about the content to enable help scaffolding and additional support for different user scenarios and 
 * **[Tools](https://w3c.github.io/personalization-semantics/tools/index.html):** The Tools module addresses adding information about the content to enable user agents and new extensions that support the user such as adaptable breadcrumbs. Explainer and 1st  modules are currently at wide review.
@@ -47,14 +47,14 @@ While the intention of this work is to introduce a new set of attributes to supp
 
 We encourage a the development of these items, and a list of implementations can be found on our [wiki](https://github.com/w3c/personalization-semantics/wiki).
 
-## Reason for data- attributes
+## Reason for data-* attributes
 
 At the present stage of development, the Personalization Semantics vocabulary can be used in HTML content using [HTML data-* attributes](https://html.spec.whatwg.org/multipage/dom.html#embedding-custom-non-visible-data-with-the-data-*-attributes). Attributes in this form can be used in valid HTML to implement features recognized by browser extensions or other special processors. Personalization Semantics is using this approach to gain early implementation experience of the features in a way that is simple and likely to be accepted within the web ecosystem as an interim approach.
 
 **NOTE**
 The HTML data-* attribute syntax is not intended to be used for long-term wide-scale features. The task force is using this approach at the moment to gain implementation experience and demonstrate the usefulness of Personalization Semantics in practice, using this HTML extension mechanism. Before the specifications are finalized, the group intends to identify a final approach that does not use extension features. Content authors and user agent implementers should be aware that the recommended approach to use the vocabulary is expected to change, and structure their implementation in a manner that will facilitate the transition to a new syntax.
 
-For this publication of Personalization Semantics, the task force has accepted the name and values of three attributes from the Content module:
+For this publication of Personalization Semantics, the task force has reached consensus on the names and values of three attributes from the Content module:
 
 * data-action
 * data-destination
