@@ -13,16 +13,15 @@ The goal of these attributes and values is to enable personalisation for the ind
 
 Adding the element-level semantics presented in these specifications will enable user agents and helper-applications to adapt the content for the individual needs of the user.  It enables people with cognitive and learning disabilities to join the online community and share information and communicate across groups. It facilitates presenting content in very different ways, depending on the users' preference. 
 
-The Specification consists of three modules and an Explainer, of which the Explainer and First Module are currently at wide review, and the other two Modules currently under revision. Each of the modules consists of a collection of new attributes (currently using data-* naming convention, explained further in [Reason for data- attributes](#user-content-reason-for-data--attributes)), and each attribute references either a specific taxonomy term (token), or in [some instances](https://w3c.github.io/personalization-semantics/help/index.html#literal-explanation) requires additional strings of text from the content author, as illustrated in this example for data-literal: 
+The Specification consists of three modules and an Explainer, of which the Explainer and First Module are currently at wide review, and the other two Modules currently under revision. Each of the modules consists of a collection of new attributes (currently using data-* naming convention, explained further in [Reason for data-* attributes](#user-content-reason-for-data--attributes)), and each attribute references either a specific taxonomy term (token), or in [some instances](https://w3c.github.io/personalization-semantics/help/index.html#literal-explanation) requires additional strings of text from the content author, as illustrated in this example for `data-literal`: 
 
 &nbsp;&nbsp;&nbsp;  **_It is_** `<span data-literal="raining hard">` **_raining cats and dogs_** `</span>`. 
 
-The example below, uses data-action and the fixed token value of "save": 
-
+The example below, uses `data-action` and the fixed token value of "save": 
 
 &nbsp;&nbsp;&nbsp;  `<button  data-action="save">` **_Done_** `</button>`
 
-In the user agent or helper application, the individual user can then choose to associate the save concept with the presentation that is easiest for them to understand. For example, an 18 year old with Down syndrome, may not find a floppy disc an intuitive symbol to learn,  and may use an image of a USB. A person with early stage dementia who is new to web symbols, may prefer the text with an older symbol. 
+In the user agent (or helper application / third-party tool), the individual user can then choose to associate the **save** concept with the presentation that is easiest for them to understand. For example, an 18 year old with Down syndrome, may not find a floppy disc an intuitive symbol to learn,  and may use an image of a USB memory-stick. A person with early stage dementia who is new to web symbols, may prefer the text with an older symbol. 
 The user could also decide when and how the icon is shown (such as on a hover event).   
 
 ![different ways to make a save button, some with text and different icons](https://user-images.githubusercontent.com/8376341/79743011-7e4c5780-830c-11ea-95f3-0d67792e8860.JPG)
