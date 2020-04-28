@@ -176,7 +176,7 @@ Here we have  the same page loaded, but the user agent has removed content and a
 It should be noted that for users who depend on symbols for daily communication needs, they often also struggle the most with mis-translations, as they frequently have severe language disabilities. Inferring what was meant by using an incorrect symbol will not be achievable for many users. This rules out relying on machine learning until it is almost error free.
 
 The user agent will allow the user to associate a familiar image with a concepts in the page.
-![examples setting  from a user agent](https://user-images.githubusercontent.com/8376341/79741693-5c51d580-830a-11ea-9d5a-f454f6bab70e.png)
+![examples setting  from a user agent](https://user-images.githubusercontent.com/8376341/80513041-24403780-8987-11ea-83a2-e2c8d6b681dd.PNG)
 
 Example screenshots from the Athena ICT extension
 
