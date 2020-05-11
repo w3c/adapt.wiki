@@ -1,5 +1,13 @@
 NOTE: Make sure you spell out the feature names
-# Demos
+# Implementations
+easyreader.eu (all of module 1)
+Athena extension for chrome (all of module 1)
+
+# alphas
+FIrefox - See https://github.com/w3c/personalization-semantics/issues/128
+
+
+# Demos and opensource scripts the author can include
 * Open source demo https://rawgit.com/ayelet-seeman/coga.personalisation/demo/conactUs.html . This project consists of 4 parts:
 * * https://github.com/ayelet-seeman/coga.personalisation/tree/JSON-Script" -JSON files for user setting
 * * Proposal for new syntax: (This document) 
