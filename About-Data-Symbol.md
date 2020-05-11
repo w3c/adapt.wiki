@@ -1,12 +1,34 @@
 Data-Symbols allows you to map you content to common concepts used in symbol libaries so that symbols can be accurately converted to text in any language and then presented to other users in their preferred symbol library. The ability to personalize a webpage and present symbols instead can help those easily understand the content being provided.
 
-Example: 
+
+Example 1: 
 
 
 `<span data-symbol="15410" >Make</span> a Good <span data-symbol="13621" >Cup</span> <span data-symbol="12324" >of</span> <span data-symbol="17511" >Tea</span>`
 
 You could also say
 `<image data-symbol="13621 12324 17511" alt = "cup of Tea" href="cuptea.gif" />`
+
+More then one value can be included in the value. This is very useful for languages with more conjugation then English. Note that the object reference should be first. 
+
+
+Example 2: 
+
+In this example a Hebrew word \שמה\ is used - that means \her name \ 
+
+IE \name\ conjugated  for a female
+
+`<span data-symbol="15691+14707" > שמה</span>`
+
+In this example the value for data-symbol is "15691+14707" (name+her)
+
+If the sex is not important you can just use  data-symbol="15691". 
+
+Also note that many of the references numbers include conjugation information. 
+
+
+
+
 
 The numbers are the same references numbers used in Bliss (BCI numbers)Note at some point we may add terms or new numbers.
 
