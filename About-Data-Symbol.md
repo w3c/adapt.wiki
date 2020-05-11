@@ -9,7 +9,7 @@ Example 1:
 You could also say
 `<image data-symbol="13621 12324 17511" alt = "cup of Tea" href="cuptea.gif" />`
 
-More then one value can be included in the value. This is very useful for languages with more conjugation then English. Note that the object reference should be first. 
+More then one value can be included in the value attribute. This is very useful for languages with more conjugation then English. Note that the object reference should be first. 
 
 
 Example 2: 
