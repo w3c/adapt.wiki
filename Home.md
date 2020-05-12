@@ -1,9 +1,9 @@
 Welcome to the personalization-semantics wiki! Feel free to see our [[Getting started with personalization semantics]] page and [Personalization homepage in W3C](https://www.w3.org/WAI/APA/task-forces/personalization/).
 ## Documents
 **Last published drafts**
-* [Explainer]
+* [[Explainer]]
 * Module 1 [Adaptable Content](https://www.w3.org/TR/personalization-semantics-content-1.0/)
-* [Requirements]
+* [[Requirements]]
 * Module 2 [Adaptable Help and Support](https://www.w3.org/TR/personalization-semantics-help-1.0/)
 * Module 3 [Adaptable Tools](https://www.w3.org/TR/personalization-semantics-tools-1.0/)
 
