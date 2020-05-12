@@ -1,6 +1,7 @@
 **Authors:** The Personalization Task Force (Accessible Platform Architecture WG)
 
-# Facilitating Customization <br> (Focused on Users with Cognitive and Learning Impairments)
+# Explainer for Personalization 
+## Facilitating Customization <br> (Focused on Users with Cognitive and Learning Impairments)
 
 People have very different needs. Some people cannot process numeric information (dyscalculia), but others understand numbers better than words. Some people with severe language disabilities use symbols to represent words; some people need (or want) simplified user-interfaces. One of the main challenges is transforming content for these different needs. 
 
