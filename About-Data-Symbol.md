@@ -61,3 +61,8 @@ More resources
 From Mats:  Bliss lexicon with priority tagging, matched against a number of English (mostly US) core vocabulary and word frequency lists. you will find the tagged lexicon spreadsheet file at: http://www.symbolnet.org/bliss/BCI-AV_2018-04-16_(en+sv+no+fi+hu+de+nl+af+ru+lv+po+fr+es+pt+it+dk)+derivations+tag-sorted.zip
  work sheet that I have been using to match the material at: http://www.symbolnet.org/bliss/bliss_template+1st100+YACR-freq1000-329wl.ods 
 This sheet includes comments for missing Bliss-words (rows with orange background colour). There you will also note that rows for words that are inflections of words covered by Bliss-words are marked with light yellow background colour. Bliss-word entries with green text colour are duplicates of entries elsewhere in the list.
+
+[[mapping of symbols and BCI references  http://www.symbolnet.org/bliss/bliss_template+1st100+YACR-freq1000-329wl.ods]]
+[[ SYMBERED editing tool http://www.symbolnet.org/]]
+[[bliss rules  http://www.blissymbolics.org/images/bliss-rules.pdf]]
+[[how is bliss used http://www.blissymbolics.org/index.php/how-is-bliss-used/10-bliss-workshop]]
