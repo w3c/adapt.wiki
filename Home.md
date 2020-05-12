@@ -1,13 +1,14 @@
 Welcome to the personalization-semantics wiki! Feel free to see our [[Getting started with personalization semantics]] page and [Personalization homepage in W3C](https://www.w3.org/WAI/APA/task-forces/personalization/).
 ## Documents
 **Last published drafts**
-* [Explainer](https://www.w3.org/TR/personalization-semantics-1.0/)
+* [Explainer]
 * Module 1 [Adaptable Content](https://www.w3.org/TR/personalization-semantics-content-1.0/)
+* [Requirements]
 * Module 2 [Adaptable Help and Support](https://www.w3.org/TR/personalization-semantics-help-1.0/)
 * Module 3 [Adaptable Tools](https://www.w3.org/TR/personalization-semantics-tools-1.0/)
 
 **Drafts we are currently working on (editors drafts)**
-* [Explainer](https://w3c.github.io/personalization-semantics/)
+* [Explainer](https://github.com/w3c/personalization-semantics/wiki/Explainer)-(restructured) - old erion at (https://www.w3.org/TR/personalization-semantics-1.0/)
 * Module 1 [Adaptable Content](https://w3c.github.io/personalization-semantics/content/index.html)
 * Module 2 [Adaptable Help and Support](https://w3c.github.io/personalization-semantics/help/index.html)
 * Module 3 [Adaptable Tools](https://w3c.github.io/personalization-semantics/tools/index.html)
@@ -39,6 +40,7 @@ We explore ideas in this wiki. Current pages are
 
 
 Older scratchpads pages are
+old [[explainer]] (https://w3c.github.io/personalization-semantics/)
 * [[Comparison of ways to use vocabulary in content]]
 
 
