@@ -46,7 +46,7 @@ While the intention of this work is to introduce a new set of attributes to supp
 * Produce a symbol set for data-symbol
 
 We encourage the development of these items, and a [list of implementations](https://github.com/w3c/personalization-semantics/wiki/Implementations-of-Semantics) can be found on our [wiki](https://github.com/w3c/personalization-semantics/wiki).
-Also, although our goals include enabling translation between symbol sets in the same natural language, we do not attempt to enable translates between symbol sets in different natural languages.  (We hope however that our specification may be useful for translations in any scenario.)
+Also, although our goals include enabling translation between symbol sets in the same natural language, we do not attempt to enable translates between symbol sets in different natural languages.  (It should be noted that we are using Bliss values which is intended to be an international symbol set and we have best practices to enable conjugation. We hope however that our specification may be useful for translations in any scenario.) 
 
 
 ## Reason for data-* attributes
