@@ -8,7 +8,10 @@ hear is an [[https://lists.w3.org/Archives/Public/public-personalization-tf/2020
 ## More then one value needed
 
 Example: Hebrew word: שמה (her name)
-Proposed value - data-symbol="15691+14707" (name+her)
+Proposed value - data-symbol="15691 + 14707" (name+her)
+
+There must be a space before and after the /+/.
+
 If the sex is not important you can just use 15691. Also note that many of the references include conjugation. 
 
 ## 2. several words may map are represented by a single symbol
