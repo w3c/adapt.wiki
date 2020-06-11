@@ -1,5 +1,6 @@
-module 1 to CR
+Questions: can we just be a vocabulary, and not have whatthewg stuff before PR?
 
+* module 1 to CR
 * bring in developers
 * web incubator community group proposal
 * then go to whatthewg
