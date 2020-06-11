@@ -1,7 +1,10 @@
-Questions: can we just be a vocabulary, and not have whatthewg stuff before PR?
+Questions: 
+* can we just be a vocabulary, and not have whatthewg stuff before PR?
+* do we need implementations to go to the web incubator community group proposal
 
+todo (draft)
 * module 1 to CR
-* bring in developers
+* bring in developers and implementations
 * web incubator community group proposal
 * then go to whatthewg
 * best practices
