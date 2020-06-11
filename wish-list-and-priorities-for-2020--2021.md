@@ -6,6 +6,7 @@ Questions: can we just be a vocabulary, and not have whatthewg stuff before PR?
 * then go to whatthewg
 * best practices
 * test harness
+* tag review
 * module 1 to PR
 
 wish list- may be done in parrel
