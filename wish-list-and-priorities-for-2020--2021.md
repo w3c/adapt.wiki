@@ -1,21 +1,18 @@
 module 1 to CR
 
-module 1 to PR
+* bring in developers
+* web incubator community group proposal
+* then go to whatthewg
+* best practices
+* test harness
+* module 1 to PR
 
-rest harness
-
-best practices
-
-new metadata
-
-bring in devlopers
-
-module 2 draft
-
-incorporate other accessibility metadata and extarnal files
-
-triggers
-
+wish list may be done in parrel
+* module 2 draft
+* new metadata
+* draft for metadata  incorporate other accessibility metadata and external files
+* - triggers - do we want to add this to module 1
+* module 3 draft
 
 
 
