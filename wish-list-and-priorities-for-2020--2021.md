@@ -7,7 +7,7 @@ module 1 to CR
 * test harness
 * module 1 to PR
 
-wish list may be done in parrel
+wish list- may be done in parrel
 * module 2 draft
 * new metadata
 * draft for metadata  incorporate other accessibility metadata and external files
