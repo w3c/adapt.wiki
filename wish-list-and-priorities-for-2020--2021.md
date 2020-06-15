@@ -6,11 +6,11 @@ todo (draft)
 * redlining
 * module 1 to CR
 * bring in developers and implementations
-* web incubator community group proposal
+* web incubator community group - for which we may need proposal
 * then go to whatthewg
 * best practices
 * test harness
-* tag review
+* tag review ??
 * module 1 to PR
 
 wish list- may be done in parrel
