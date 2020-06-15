@@ -3,6 +3,7 @@ Questions:
 * do we need implementations to go to the web incubator community group proposal
 
 todo (draft)
+* redlining
 * module 1 to CR
 * bring in developers and implementations
 * web incubator community group proposal
