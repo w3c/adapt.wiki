@@ -1,5 +1,4 @@
 Questions: 
-* can we just be a vocabulary, and not have whatthewg stuff before PR?
 * do we need implementations to go to the web incubator community group proposal
 
 todo (draft)
@@ -12,7 +11,6 @@ todo (draft)
 * then go to whatthewg
 * best practices
 * test harness
-* tag review ??
 * module 1 to PR
 
 wish list- may be done in parrel
