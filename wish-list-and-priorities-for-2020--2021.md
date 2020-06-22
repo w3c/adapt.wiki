@@ -5,7 +5,7 @@ Questions:
 todo (draft)
 * redlining
 * hopefully add editors note with a suggested new prefix
-* respond to TAG and Internationalization
+* respond to TAG and Internationalization *ana von kcestern, Dan and leioni - heads up)
 * ** module 1 to CR (CFC in APA)**
 * bring in developers and implementations
 * web incubator community group - for which we may need proposal
