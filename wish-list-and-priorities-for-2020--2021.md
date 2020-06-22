@@ -4,8 +4,9 @@ Questions:
 
 todo (draft)
 * redlining
-* hopefully add editors not with a suggested new prefix
-* module 1 to CR
+* hopefully add editors note with a suggested new prefix
+* respond to TAG and Internationalization
+*** module 1 to CR (CFC in APA)**
 * bring in developers and implementations
 * web incubator community group - for which we may need proposal
 * then go to whatthewg
