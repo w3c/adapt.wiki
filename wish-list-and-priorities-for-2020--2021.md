@@ -4,7 +4,9 @@ Questions:
 todo (draft)
 * redlining
 * hopefully add editors note with a suggested new prefix
+* streamline the explainer and requirements in TR space and wiki?
 * respond to TAG and Internationalization *ana von kcestern, Dan and leioni - heads up)
+* draft Blog post and tweet post (managment - https://www.w3.org/wiki/WAI/announcements)
 * ** module 1 to CR (CFC in APA)**
 * bring in developers and implementations
 * web incubator community group - for which we may need proposal
