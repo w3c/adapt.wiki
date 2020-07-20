@@ -2,6 +2,8 @@ Questions:
 * do we need implementations to go to the web incubator community group proposal
 
 todo (draft)
+* new charter - deliverbles by 2024
+
 * redlining
 * hopefully add editors note with a plan for future such as a suggested new prefix 
 * streamline the explainer and requirements in TR space and wiki?
@@ -16,7 +18,7 @@ todo (draft)
 * module 1 to PR
 
 wish list- may be done in parrel
-* new charter
+
 * module 2 draft
 * new metadata
 * draft for metadata  incorporate other accessibility metadata and external files
