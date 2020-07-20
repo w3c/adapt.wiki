@@ -16,6 +16,7 @@ todo (draft)
 * module 1 to PR
 
 wish list- may be done in parrel
+* new charter
 * module 2 draft
 * new metadata
 * draft for metadata  incorporate other accessibility metadata and external files
