@@ -1,5 +1,5 @@
 Questions: 
-* do we need implementations to go to the web incubator community group proposal
+* do we need implementations to go to the web incubator community group proposal - no....
 
 todo (draft)
 * new charter - deliverbles by 2024
