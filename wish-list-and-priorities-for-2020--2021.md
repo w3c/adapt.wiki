@@ -3,7 +3,7 @@ Questions:
 
 todo (draft)
 * redlining
-* hopefully add editors note with a suggested new prefix
+* hopefully add editors note with a plan for future such as a suggested new prefix oe 
 * streamline the explainer and requirements in TR space and wiki?
 * respond to TAG and Internationalization *ana von kcestern, Dan and leioni - heads up)
 * draft Blog post and tweet post (managment - https://www.w3.org/wiki/WAI/announcements)
