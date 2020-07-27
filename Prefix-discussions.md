@@ -2,7 +2,7 @@ This page is for us to collect ideas on prefixes
 
 ## no prefix
 pros:
-* getoized
+* prefix can be getoized
 * 
 * 
 
