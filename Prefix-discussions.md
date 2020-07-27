@@ -1,4 +1,7 @@
+current proposed ed note: we say we are using data- in our editors note and pointer to the URI, we expect this to change to some assigned or may become native HTML but has yet to be determined. (minetes from 27/07/2020)
+
 This page is for us to collect ideas on prefixes
+
 
 ## no prefix
 pros of a prefix:
