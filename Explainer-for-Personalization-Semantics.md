@@ -143,7 +143,7 @@ Additionally, because reading content for some users is extremely time-consuming
 
 #### Severe Language Impairment
 
-Some users might have a severe speech and/or physical impairment and communicate using symbols, rather than written text, as part of an Augmentative and Alternative Communication (AAC) system. The use of symbols to represent words is their primary means of communication for both consuming and producing information. Symbol users face a wide variety of barriers to accessing web content, but one of the main challenges is a lack of standard inter-operability or a mechanism for translating the same concept in different symbol sets. 
+Some users might have a severe speech and/or physical impairment and communicate using symbols, rather than written text, as part of an [Augmentative and Alternative Communication](https://en.wikipedia.org/wiki/Augmentative_and_alternative_communication) (AAC) system. The use of symbols to represent words is their primary means of communication for both consuming and producing information. Symbol users face a wide variety of barriers to accessing web content, but one of the main challenges is a lack of standard inter-operability or a mechanism for translating the same concept in different symbol sets. 
 
 User-stories include:
 
