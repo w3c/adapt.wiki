@@ -1,7 +1,7 @@
 ## Authors
 
 * Lisa Seeman-Kestenbaum
-* Roy Ran
+
 
 ## Participate
 
