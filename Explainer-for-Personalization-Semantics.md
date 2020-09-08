@@ -10,6 +10,39 @@
 
 ## Table of Contents
 
+<ul>
+	<li><a href="#authors">Authors</a></li>
+	<li><a href="#participate">Participate</a></li>
+	<li><a href="#table-of-contents">Table of Contents</a></li>
+	<li><a href="#introduction">Introduction</a></li>
+	<li><a href="#goals">Goals</a></li>
+	<li><a href="#non-goals">Non-goals</a></li>
+	<li><a href="#personalization-semantics-structure">Personalization Semantics Structure</a><ul>
+			<li><a href="#modules">Modules:</a></li>
+		</ul>
+	</li>
+	<li><a href="#considered-alternatives-and-comparison-summary">Considered alternatives and comparison summary</a><ul>
+			<li><a href="#data--attributes">data-* attributes</a></li>
+			<li><a href="#alternatives-considered-include">Alternatives considered include:</a></li>
+		</ul>
+	</li>
+	<li><a href="#key-scenarios">Key scenarios</a><ul>
+			<li><a href="#easily-distracted--overwhelmed">Easily Distracted / Overwhelmed</a></li>
+			<li><a href="#difficulty-understanding-numbers">Difficulty Understanding Numbers</a></li>
+			<li><a href="#mild-moderate-language-impairment--learning-disability">Mild-Moderate Language Impairment / Learning Disability</a></li>
+			<li><a href="#severe-language-impairment">Severe Language Impairment</a></li>
+			<li><a href="#working-memory-and-short-term-memory-impairment">Working Memory and Short-term Memory Impairment</a></li>
+		</ul>
+	</li>
+	<li><a href="#stakeholder-feedback--opposition">Stakeholder Feedback / Opposition</a></li>
+	<li><a href="#references--acknowledgements">References &amp; acknowledgements</a><ul>
+			<li><a href="#participants-active-in-the-personalization-tf-at-the-time-of-publication">Participants active in the Personalization TF at the time of publication</a></li>
+			<li><a href="#other-w3c-contributors-commenters-and-previously-active-participants">Other W3C contributors, commenters, and previously active participants</a></li>
+			<li><a href="#enabling-funders">Enabling funders</a></li>
+		</ul>
+	</li>
+</ul>
+
 ## Introduction
 
 Personalization Semantics Facilitates Customization of content for users with cognitive and learning impairments.
@@ -212,7 +245,7 @@ The following organizations and people have contributed to the development of th
 * [Blissymbolics Communication International](http://www.blissymbolics.org/index.php/resources)
 * [Cognitive and Learning Disabilities Accessibility Task Force (Coga TF)](https://www.w3.org/WAI/GL/task-forces/coga/)  
 
-### A.1 Participants active in the Personalization TF at the time of publication
+### Participants active in the Personalization TF at the time of publication
 * Thaddeus Cambron (Invited Expert)
 * Michael Cooper (W3C/MIT)
 * John Foliot (Deque Systems, Inc.)
@@ -222,14 +255,14 @@ The following organizations and people have contributed to the development of th
 * Lisa Seeman (Invited Expert)
 * Sharon Snider (IBM Corporation)
 
-### A.2 Other W3C contributors, commenters, and previously active participants
+### Other W3C contributors, commenters, and previously active participants
 
 * Joanmarie Diggs (Igalia)
 * Richard Schwerdtfeger (Knowbility, Inc.)
 * Jason White (Educational Testing Service)
 * E.A. Draffan (University of Southampton) 
 
-### A.3 Enabling funders
+### Enabling funders
 
 This publication has been funded in part with U.S. Federal funds from the Health and Human Services, National Institute on 
 Disability, Independent Living, and Rehabilitation Research (NIDILRR) under contract number HHSP23301500054C. The content of this publication does not necessarily reflect the views or policies of the U.S. Department of Health and Human Services, nor does mention of trade names, commercial products, or organizations imply endorsement by the U.S. Government. Some of the work on this project has also received funding from the European Union’s Horizon 2020 research and innovation programme under grant agreement No.780529 and 643399.
