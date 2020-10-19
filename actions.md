@@ -4,9 +4,9 @@
 * Desion email on cfc on wd for requirements : https://raw.githack.com/w3c/personalization-semantics/requirements-punctuation-edits09-29/requirements/index.html 
 * tag response [[https://github.com/w3ctag/design-reviews/issues/476 476]]
 
-** add  to the spciefication content moule - about distraction basied on [[https://lists.w3.org/Archives/Public/public-personalization-tf/2020Oct/0003.html beckies email]]
+** add  to the spciefication content moule - about distraction basied on [[https://lists.w3.org/Archives/Public/public-personalization-tf/2020Oct/0003.html beckies email]]  also see [[https://lists.w3.org/Archives/Public/public-personalization-tf/2020Oct/0001.html janinas email]]
 
-** add to tag explainer - also see [[https://lists.w3.org/Archives/Public/public-personalization-tf/2020Oct/0001.html janinas email]]
+** add to tag explainer  links as above
 
 ** respond again to the tag 
  (last responce draft was https://lists.w3.org/Archives/Public/public-personalization-tf/2020Oct/0009.html)
