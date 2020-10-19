@@ -3,7 +3,7 @@
 
 * cfc on wd for requirements : https://raw.githack.com/w3c/personalization-semantics/requirements-punctuation-edits09-29/requirements/index.html 
 * tag response (last responce was https://lists.w3.org/Archives/Public/public-personalization-tf/2020Sep/0018.html)
-* how are we referencing the bci numbers - add refrences on best practice and expainer
+* how are we referencing the bci numbers - add refrences on best practice and expainer (currently waiting for feedback from michael)
 * issue #155 https://lists.w3.org/Archives/Public/public-personalization-tf/2020Sep/0022.html
 * cfc on wd explainer
 * close/respond issues 146, 139, 159
