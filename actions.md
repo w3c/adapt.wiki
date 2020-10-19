@@ -24,4 +24,6 @@
  See the discussion at:  https://www.w3.org/2020/09/14-personalization-minutes.html and using email from janina  - 
 * show issue to epub and pronociation
 
-
+## Proposed actions
+* Deciding were we store actions, 
+* Policy on decisions
