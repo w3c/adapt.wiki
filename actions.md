@@ -8,6 +8,7 @@
 * cfc on wd explainer
 * close/respond issues 146, 139, 159
 * close issues
+* check link to requirements and explainer
 
 ## Current action items 
 * Open issue to request a reserved prefix from WHAT-WG to replace our use of data- in Module 1.
