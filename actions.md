@@ -27,3 +27,4 @@
 ## Proposed actions
 * Deciding were we store actions, 
 * Policy on decisions
+* wiki page to record decisions
