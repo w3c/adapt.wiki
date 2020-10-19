@@ -3,10 +3,14 @@
 
 * cfc on wd for requirements : https://raw.githack.com/w3c/personalization-semantics/requirements-punctuation-edits09-29/requirements/index.html 
 * tag response [[https://github.com/w3ctag/design-reviews/issues/476 476]]
+
 ** add  to the spciefication content moule - about distraction basied on [[https://lists.w3.org/Archives/Public/public-personalization-tf/2020Oct/0003.html beckies email]]
+
 ** add to tag explainer - also see [[https://lists.w3.org/Archives/Public/public-personalization-tf/2020Oct/0001.html janinas email]]
+
 ** respond again to the tag 
  (last responce draft was https://lists.w3.org/Archives/Public/public-personalization-tf/2020Oct/0009.html)
+
 * how are we referencing the bci numbers - add refrences on best practice and expainer (currently waiting for feedback from michael)
 * issue #155 https://lists.w3.org/Archives/Public/public-personalization-tf/2020Sep/0022.html
 * reline explainer on tr page (lisa)
