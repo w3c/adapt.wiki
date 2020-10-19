@@ -1,4 +1,4 @@
-## Current action items
+## Current todo items
 (Please add item, the person assigned  and due date)
 
 * cfc on wd for requirements : https://raw.githack.com/w3c/personalization-semantics/requirements-punctuation-edits09-29/requirements/index.html 
@@ -8,7 +8,7 @@
 * cfc on wd explainer
 * close/respond issues 146, 139, 159
 
-Other items 
+## Current action items 
 * Open issue to request a reserved prefix from WHAT-WG to replace our use of data- in Module 1.
  See the discussion at:  https://www.w3.org/2020/09/14-personalization-minutes.html
 
