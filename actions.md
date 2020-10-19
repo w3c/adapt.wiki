@@ -13,7 +13,7 @@
 
 * Roy -- how are we referencing the bci numbers - add refrences on best practice and expainer (currently waiting for feedback from michael)
 * Roy - pul request for   https://raw.githack.com/w3c/personalization-semantics/issue155/content/index.html for issue #155  (see https://lists.w3.org/Archives/Public/public-personalization-tf/2020Sep/0022.html)
-* reline explainer on tr page (lisa)
+* reline explainer on tr page (lisa, then Janina)
 * cfc on wd explainer
 * close/respond issues 146, 139, 159
 * close issues
