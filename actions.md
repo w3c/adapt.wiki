@@ -5,6 +5,7 @@
 * tag response 476(last responce was https://lists.w3.org/Archives/Public/public-personalization-tf/2020Sep/0018.html)
 * how are we referencing the bci numbers - add refrences on best practice and expainer (currently waiting for feedback from michael)
 * issue #155 https://lists.w3.org/Archives/Public/public-personalization-tf/2020Sep/0022.html
+* reline explainer on tr page (lisa)
 * cfc on wd explainer
 * close/respond issues 146, 139, 159
 * close issues
