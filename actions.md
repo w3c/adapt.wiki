@@ -28,3 +28,4 @@
 * Deciding were we store actions, 
 * Policy on decisions
 * wiki page to record decisions
+* update home page with videos etc
