@@ -2,9 +2,10 @@
 (Please add item, the person assigned  and due date)
 
 * cfc on wd for requirements : https://raw.githack.com/w3c/personalization-semantics/requirements-punctuation-edits09-29/requirements/index.html 
-* tag response 
+* tag response (last responce was https://lists.w3.org/Archives/Public/public-personalization-tf/2020Sep/0018.html)
 * how are we referencing the bci numbers - add refrences on best practice and expainer
+* issue #155 https://lists.w3.org/Archives/Public/public-personalization-tf/2020Sep/0022.html
 * cfc on wd explainer
-* close issues 146, 139,155, 159
+* close/respond issues 146, 139, 159
 
 
