@@ -20,8 +20,8 @@
 * check link to requirements and explainer
 
 ## Current action items 
-* Open issue to request a reserved prefix from WHAT-WG to replace our use of data- in Module 1.
- See the discussion at:  https://www.w3.org/2020/09/14-personalization-minutes.html
-* show issue to epub for pronociation
+* (Pending tag explainer finished) Open issue to request a reserved prefix from WHAT-WG to replace our use of data- in Module 1.
+ See the discussion at:  https://www.w3.org/2020/09/14-personalization-minutes.html and using email from janina  - 
+* show issue to epub and pronociation
 
 
