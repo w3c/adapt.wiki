@@ -7,6 +7,7 @@
 * issue #155 https://lists.w3.org/Archives/Public/public-personalization-tf/2020Sep/0022.html
 * cfc on wd explainer
 * close/respond issues 146, 139, 159
+* close issues
 
 ## Current action items 
 * Open issue to request a reserved prefix from WHAT-WG to replace our use of data- in Module 1.
