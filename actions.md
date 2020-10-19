@@ -8,4 +8,8 @@
 * cfc on wd explainer
 * close/respond issues 146, 139, 159
 
+Other items 
+* Open issue to request a reserved prefix from WHAT-WG to replace our use of data- in Module 1.
+ See the discussion at:  https://www.w3.org/2020/09/14-personalization-minutes.html
+
 
