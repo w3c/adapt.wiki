@@ -12,6 +12,7 @@ Note we have redundent actions for people who use RSS at [[https://www.w3.org/WA
 
 ** add to tag explainer  links as above 
 
+
 ** respond again to the tag 
  (last responce draft was https://lists.w3.org/Archives/Public/public-personalization-tf/2020Oct/0009.html)  - 
 
@@ -22,6 +23,8 @@ Note we have redundent actions for people who use RSS at [[https://www.w3.org/WA
 * close issues
 * check link to requirements and explainer
 
+* add to explainer responses to tag and internationalization
+ 
 ## Current action items 
 * (Pending tag explainer finished) Open issue to request a reserved prefix from WHAT-WG to replace our use of data- in Module 1.
  See the discussion at:  https://www.w3.org/2020/09/14-personalization-minutes.html and using email from janina  - 
