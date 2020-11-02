@@ -23,7 +23,7 @@ Note we have redundent actions for people who use RSS at [[https://www.w3.org/WA
 * close issues
 * check link to requirements and explainer
 
-* add to explainer responses to tag and internationalization
+* add to explainers responses to tag and internationalization
  
 ## Current action items 
 * (Pending tag explainer finished) Open issue to request a reserved prefix from WHAT-WG to replace our use of data- in Module 1.
