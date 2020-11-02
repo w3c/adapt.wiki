@@ -7,6 +7,7 @@ Note we have redundent actions for people who use RSS at [[https://www.w3.org/WA
 
 
 * Lisa to update the tag respond from beckies email https://lists.w3.org/Archives/Public/public-personalization-tf/2020Oct/0015.html - tag response [[https://github.com/w3ctag/design-reviews/issues/476]]
+Then  send to michael for sanity check
 
 ** add  to the spciefication content moule - about distraction basied on [[https://lists.w3.org/Archives/Public/public-personalization-tf/2020Oct/0003.html beckies email]]  also see [[https://lists.w3.org/Archives/Public/public-personalization-tf/2020Oct/0001.html janinas email]]
 
