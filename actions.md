@@ -3,11 +3,10 @@ Note we have redundent actions for people who use RSS at [[https://www.w3.org/WA
 ## Current todo items
 (Please add item, the person assigned  and due date)
 
-* ask michael to check if tag email is ok (https://lists.w3.org/Archives/Public/public-personalization-tf/2020Nov/att-0010/00-part) then Sharon respond to tag (based on Lisa to update the tag respond from beckies email https://lists.w3.org/Archives/Public/public-personalization-tf/2020Oct/0015.html - tag response [[https://github.com/w3ctag/design-reviews/issues/476]]
-Then  send to michael for sanity check)
+* ask michael to check if tag email is ok (
 
 * Roy -- how are we referencing the bci numbers - add refrences on best practice and expainer as per https://lists.w3.org/Archives/Public/public-personalization-tf/2020Nov/0011.html 
-* change bci editors notes s per https://lists.w3.org/Archives/Public/public-personalization-tf/2020Nov/0011.html
+* roy : change bci editors notes s per https://lists.w3.org/Archives/Public/public-personalization-tf/2020Nov/0011.html with change  after publications should be after publication
 * Janina - reline explainer on tr page =
 * cfc on wd explainer
 * check if there are open  issues
