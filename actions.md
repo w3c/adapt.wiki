@@ -23,6 +23,9 @@ Then  send to michael for sanity check)
 * add to tr explainer - user needs from email to atg
 
 ## Proposed actions
+* what do we want in m2
+* track wtwg
+* implamntations
 * Deciding were we store actions, 
 * Policy on decisions
 * wiki page to record decisions
