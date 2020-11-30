@@ -11,6 +11,7 @@ Note we have redundent actions for people who use RSS at [[https://www.w3.org/WA
 * Janina - reline explainer on tr page (based on Lisa's changes)
 * cfc on wd explainer
 
+* Janina - draft responce to alice on media queries and distractions
 * check if there are open  issues
 * lisa draft responce to issue #78
 
