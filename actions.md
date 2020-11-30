@@ -25,7 +25,7 @@ Note we have redundent actions for people who use RSS at [[https://www.w3.org/WA
 * add to tr explainer - user needs from email to atg
 
 ## Proposed actions
-* consider removing :sensory distactions, and expand the others
+* consider removing :sensory distactions, and expand the others - See [issue #170](https://github.com/w3c/personalization-semantics/issues/170)
 * what do we want in m2
 * track wtwg
 * implamntations
