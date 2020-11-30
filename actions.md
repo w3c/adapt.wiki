@@ -12,6 +12,7 @@ Note we have redundent actions for people who use RSS at [[https://www.w3.org/WA
 * cfc on wd explainer
 
 * Janina - draft responce to alice on media queries and distractions
+
 * check if there are open  issues
 * lisa draft responce to issue #78
 
@@ -24,6 +25,7 @@ Note we have redundent actions for people who use RSS at [[https://www.w3.org/WA
 * add to tr explainer - user needs from email to atg
 
 ## Proposed actions
+* consider removing :sensory distactions, and expand the others
 * what do we want in m2
 * track wtwg
 * implamntations
