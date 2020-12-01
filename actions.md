@@ -3,8 +3,6 @@ Note we have redundent actions for people who use RSS at [[https://www.w3.org/WA
 ## Current todo items
 (Please add item, the person assigned  and due date)
 
-* ask michael to check if tag email is ok (latest is at https://lists.w3.org/Archives/Public/public-personalization-tf/2020Nov/0016.html)
-
 * roy : change bci editors notes s per https://lists.w3.org/Archives/Public/public-personalization-tf/2020Nov/0011.html with change  after publications should be after publication
 * Roy -- how are we referencing the bci numbers - add refrences on best practice and expainer as per https://lists.w3.org/Archives/Public/public-personalization-tf/2020Nov/0011.html 
 
@@ -12,6 +10,8 @@ Note we have redundent actions for people who use RSS at [[https://www.w3.org/WA
 * cfc on wd explainer
 
 * Janina - draft responce to alice on media queries and distractions
+* consider removing :sensory distactions, and expand the others - See [issue #170](https://github.com/w3c/personalization-semantics/issues/170)
+
 
 * check if there are open  issues
 * lisa draft responce to issue #78
@@ -25,7 +25,6 @@ Note we have redundent actions for people who use RSS at [[https://www.w3.org/WA
 * add to tr explainer - user needs from email to atg
 
 ## Proposed actions
-* consider removing :sensory distactions, and expand the others - See [issue #170](https://github.com/w3c/personalization-semantics/issues/170)
 * what do we want in m2
 * track wtwg
 * implamntations
