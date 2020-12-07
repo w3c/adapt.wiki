@@ -8,6 +8,7 @@ Note we have redundent actions for people who use RSS at [[https://www.w3.org/WA
 * Janina - draft responce to alice on media queries and distractions
 * Becky   examples (none motion such as earcon or haptic feedbak, pings for updates) for sensory distactions, and expand the others - See [issue #170](https://github.com/w3c/personalization-semantics/issues/170)
 * check if there are open  issues
+* john to draft responce to issue 76
 * check link to requirements and explainer
 * cfc on wd explainer
 
