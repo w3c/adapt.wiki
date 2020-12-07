@@ -6,9 +6,8 @@ Note we have redundent actions for people who use RSS at [[https://www.w3.org/WA
 
 * Roy -- ask the patent folks on how are we referencing the bci numbers - add refrences on best practice and expainer as per https://lists.w3.org/Archives/Public/public-personalization-tf/2020Nov/0011.html 
 * Janina - draft responce to alice on media queries and distractions
-* consider removing :sensory distactions, and expand the others - See [issue #170](https://github.com/w3c/personalization-semantics/issues/170)
+* Becky   examples (none motion such as earcon or haptic feedbak, pings for updates) for sensory distactions, and expand the others - See [issue #170](https://github.com/w3c/personalization-semantics/issues/170)
 * check if there are open  issues
-* lisa draft responce to issue #78
 * check link to requirements and explainer
 * cfc on wd explainer
 
