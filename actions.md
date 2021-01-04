@@ -26,6 +26,7 @@ Open issue to request a reserved prefix from WHAT-WG to replace our use of data-
 * john: steve falkner tpg?
 * becky: perason
 * sharron: ibm
+* steve : gpii
 
 ## Proposed actions
 * Janina - reline explainer on tr page (based on Lisa's changes)
