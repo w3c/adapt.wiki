@@ -9,6 +9,7 @@ Note we have redundent actions for people who use RSS at [[https://www.w3.org/WA
 * check if there are open  issues
 * john to draft responce to issue 76
 * lisa check link to requirements and explainer
+* roy add video to home page
 * cfc on wd explainer?
 
 ## Current action items 
@@ -17,6 +18,14 @@ Open issue to request a reserved prefix from WHAT-WG to replace our use of data-
  See the discussion at:  https://www.w3.org/2020/09/14-personalization-minutes.html and using email from janina  - 
 * show issue to epub and pronociation
 * add to tr explainer - user needs from email to atg
+
+## recruting and personlization
+* lisa MS, user 1st, bcc
+* charles: epub group, benetec diagram senter, book share?
+* jania: peter korn/amazon
+* john: steve falkner tpg?
+* becky: perason
+* sharron: ibm
 
 ## Proposed actions
 * Janina - reline explainer on tr page (based on Lisa's changes)
