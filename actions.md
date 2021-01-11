@@ -4,13 +4,12 @@ Note we have redundent actions for people who use RSS at [[https://www.w3.org/WA
 (Please add item, the person assigned  and due date)
 
 
-* Roy -- ask the patent folks on how are we referencing the bci numbers - add refrences on best practice and expainer as per https://lists.w3.org/Archives/Public/public-personalization-tf/2020Nov/0011.html 
-* check we happy with the  pull request for Becky   examples at https://lists.w3.org/Archives/Public/public-personalization-tf/2020Dec/0008.html- See [issue #170](https://github.com/w3c/personalization-semantics/issues/170)
-* check if there are open  issues
-* john to draft responce to issue 76
-* lisa check link to requirements and explainer
-* roy add video to home page
-* cfc on wd explainer?
+* Roy -- ask the patent folks on how are we referencing the bci numbers - add references on best practice and explainer as per https://lists.w3.org/Archives/Public/public-personalization-tf/2020Nov/0011.html 
+* Check if there are open  issues
+* John to draft response to issue #76
+* Roy to check links are correct for Explainer and Requirements
+* CFC on WD of Explainer
+* Lisa to draft Editors note about data- changing. Other Editors notes will need to be reviewed and updated
 
 ## Current action items 
 * **Janina-** draft...
