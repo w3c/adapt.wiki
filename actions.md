@@ -21,7 +21,7 @@ Open issue to request a reserved prefix from WHAT-WG to replace our use of data-
 
 ## recruting and personlization
 * lisa MS, user 1st, bcc
-* charles: epub group, benetec diagram senter, book share?
+* charles: epub group, Benetech DIAGRAM Center, Bookshare?
 * jania: peter korn/amazon
 * john: steve falkner tpg?
 * becky: perason
