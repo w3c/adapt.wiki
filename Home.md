@@ -85,8 +85,8 @@ note we want to make a publication every three months if possible.
 Note that the explainer can change until the last minute as it is editorial However, we should be happy with it before CR
 
 ###  Other proposed  deadlines  
-* Module 2 Q2 2024  
-* Module 3 June 2020  wide review draft
+* Module 2 CR Q2 2024  
+* Module 3 updated working draft 
 * Module 4 — on hold
 
 
