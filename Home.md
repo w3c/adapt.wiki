@@ -69,9 +69,14 @@ old [[explainer]] (https://w3c.github.io/personalization-semantics/)
 ## Timelines
 note we want to make a publication every three months if possible.
 
-###  Module 1 and the explainer 
-* Wide review -  December 2019
-* CR  January 2020
+###  Explainer
+* Publish Updated WD — March 2021
+
+###  Module 1 
+* Wide review - Dec 2019
+* CR  March 2021
+* PR  Q1 2022
+* TR Q4 2022
 * * include a review of explainer
 * * include security review and others
 * * process issues
