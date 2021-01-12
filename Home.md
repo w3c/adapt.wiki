@@ -74,14 +74,14 @@ note we want to make a publication every three months if possible.
 
 ###  Module 1 
 * Wide review - Dec 2019
+* * process issues - in progress
+* * include a review of explainer
+* * include security review and others - believe this is complete
+* * process issues
 * CR  March 2021
 * PR  Q1 2022
 * TR Q4 2022
-* * include a review of explainer
-* * include security review and others
-* * process issues
-* PR  April 2020 
-* * process issues
+
 
 WCAG are going for wide review beginning march and  CR in May 2020 - They need us to be at the recommendation stage by then for simplification.
 
