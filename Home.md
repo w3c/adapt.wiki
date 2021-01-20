@@ -67,7 +67,7 @@ old [[explainer]] (https://w3c.github.io/personalization-semantics/)
 * priority   2   do we need to look at  architectures beyond what we have
 
 ## Timelines
-Please find timeline in [timeline of personalization tf](https://github.com/w3c/personalization-semantics/wiki/Timeline), note we want to make a publication every three months if possible.
+Please find timeline in [page of personalization timeline](https://github.com/w3c/personalization-semantics/wiki/Timeline), note we want to make a publication every three months if possible.
 
 
 
