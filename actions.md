@@ -6,7 +6,7 @@ Note we have redundant actions for people who use RSS at [[https://www.w3.org/WA
 
 * Roy -- ask the patent folks on how are we referencing the bci numbers - add references on best practice and explainer as per https://lists.w3.org/Archives/Public/public-personalization-tf/2020Nov/0011.html 
 * Review and respond to i18n issue #144 and #145
-* John to draft response to issue #76
+* John to draft response to issue #76 [CLOSED]
 * Roy to check links are correct for Explainer and Requirements
 * CFC on WD of Explainer
 * Lisa to draft Editors note about data- changing. Other Editors notes will need to be reviewed and updated
