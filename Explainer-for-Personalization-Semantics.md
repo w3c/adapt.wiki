@@ -6,6 +6,10 @@ This Explainer created for TAG
 ## Authors
 
 * Lisa Seeman-Kestenbaum
+* Charles LaPierre
+* Sharon Sinder
+* John Foliot
+* Becky Gibson
 
 
 ## Participate
