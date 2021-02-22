@@ -1,3 +1,8 @@
+This Explainer created for TAG
+
+# TR Explainer
+[TR Personalization Explainer](https://w3c.github.io/personalization-semantics/)
+
 ## Authors
 
 * Lisa Seeman-Kestenbaum
