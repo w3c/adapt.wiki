@@ -11,7 +11,8 @@ Note we have redundant actions for people who use RSS at [[https://www.w3.org/WA
 * Roy to update link in content module 1.3 needs to change to TR version of the Explainer instead of the wiki.
 * Lisa to draft Editors note about data- changing. Other Editors notes will need to be reviewed and updated.
 * Check if there are open issues
-* Roy -- confirm we ar ok with bliss - add references on best practice and explainer as per https://lists.w3.org/Archives/Public/public-personalization-tf/2020Nov/0011.html 
+* review editers notes
+* add terms from coga glossary 
 
 ## Current action items 
 * **Janina-** draft...
