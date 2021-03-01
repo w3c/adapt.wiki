@@ -7,8 +7,8 @@ Note we have redundant actions for people who use RSS at [[https://www.w3.org/WA
 * John draft respond to i18n issue #144 and #145 (Action 77)
 * John to investigate Research @rel versus @action and @destination and report back to tf (Action 78)
 * John to write up a draft question for TAG, APA, WHAT-WG and send it to our mailing list (related to Action 79) then send it to the other groups. 
-* Roy to check links are correct for Explainer and Requirements 
-* Roy to update link in content module 1.3 needs to change to TR version of the Explainer instead of the wiki.
+* Done(I will check twice before publication.) - Roy to check links are correct for Explainer and Requirements 
+* Done - Roy to update link in content module 1.3 needs to change to TR version of the Explainer instead of the wiki.
 * Lisa to draft Editors note about data- changing. Other Editors notes will need to be reviewed and updated.
 * Check if there are open issues
 * review editers notes
