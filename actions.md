@@ -8,7 +8,7 @@ Note we have redundant actions for people who use RSS at [[https://www.w3.org/WA
 * John to investigate Research @rel versus @action and @destination and report back to tf (Action 78)
 * John to write up a draft question for TAG, APA, WHAT-WG and send it to our mailing list (related to Action 79) then send it to the other groups. 
 * Roy - Editors notes according to the tasks in march 1st call.
-* Roy replace section 2 with include for  coga glossary V1
+* Roy replace section 2 with include for  coga glossary V1, and check links
 * Check if there are open issues
 
 ## Current action items 
