@@ -4,6 +4,7 @@ Note we have redundant actions for people who use RSS at [[https://www.w3.org/WA
 (Please add item, the person assigned and due date)
 
 
+* Janina to ask to write text that our valuses, such as 'language' is an attribute VALUE, and not an attribute seeking which language is being used. ]Content authors will also need to ensure that language, localization concerns such as date and time  and bi-directional concerns *related to the form* are addressed, using the relavent specification such as hTML 5 and https://www.rfc-editor.org/rfc/bcp/bcp47.txt
 * John draft respond to i18n issue #144 and #145 (Action 77)
 * John to investigate Research @rel versus @action and @destination and report back to tf (Action 78)
 * John to write up a draft question for TAG, APA, WHAT-WG and send it to our mailing list (related to Action 79) then send it to the other groups. 
