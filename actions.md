@@ -1,15 +1,17 @@
 Note we have redundant actions for people who use RSS at [[https://www.w3.org/WAI/APA/task-forces/personalization/track/actions/open  actions tracer]]
 
 ## Current todo items
-(Please add item, the person assigned and due date)
+(Please add new items, the person assigned, and the due date)
 
 
-* Janina to ask to write text that our valuses, such as 'language' is an attribute VALUE, and not an attribute seeking which language is being used. ]Content authors will also need to ensure that language, localization concerns such as date and time  and bi-directional concerns *related to the form* are addressed, using the relavent specification such as hTML 5 and https://www.rfc-editor.org/rfc/bcp/bcp47.txt
+* Janina asked to write the text that our values, such as 'language' are an attribute VALUE, and not an attribute seeking which language is being used. ]Content authors will also need to ensure that language, localization concerns such as date and time  and bi-directional concerns *related to the form* are addressed, using the relevant specification such as HTML 5 and https://www.rfc-editor.org/rfc/bcp/bcp47.txt - This also relates to [issue #175](https://github.com/w3c/personalization-semantics/issues/175)
 * John draft respond to i18n issue #144 and #145 (Action 77)
 * John to investigate Research @rel versus @action and @destination and report back to tf (Action 78)
+* John to submit a PR related to Action 79 and the [email sent to list 22 Mar 2021].(https://lists.w3.org/Archives/Public/public-personalization-tf/2021Mar/0025.html). Charles will review the PR.
 * John to write up a draft question for TAG, APA, WHAT-WG and send it to our mailing list (related to Action 79) then send it to the other groups. 
-* Roy - Editors notes according to the tasks in march 1st call.
-* Roy replace section 2 with include for  coga glossary V1, and check links
+* Roy to fix content module 1.3 table format and editors note
+  * Roy - Editors notes according to the tasks in march 1st call.
+  * Roy replace section 2 with include for COGA glossary V1, and check links
 * Check if there are open issues
 
 ## Current action items 
