@@ -3,11 +3,9 @@ Note we have redundant actions for people who use RSS at [[https://www.w3.org/WA
 ## Current todo items
 (Please add new items, the person assigned, and the due date)
 
-
-* Janina asked to write the text that our values, such as 'language' are an attribute VALUE, and not an attribute seeking which language is being used. ]Content authors will also need to ensure that language, localization concerns such as date and time  and bi-directional concerns *related to the form* are addressed, using the relevant specification such as HTML 5 and https://www.rfc-editor.org/rfc/bcp/bcp47.txt - This also relates to [issue #175](https://github.com/w3c/personalization-semantics/issues/175)
-* John draft respond to i18n issue #144 and #145 (Action 77)
+* Becki drafted a response to i18n issue #144 (waiting for a response back) 
+* John responded to issue #175 (waiting for a response back) If we do not get a response we will add a note to data-purpose related i18n issue.
 * John to investigate Research @rel versus @action and @destination and report back to tf (Action 78)
-* John to submit a PR related to Action 79 and the [email sent to list 22 Mar 2021].(https://lists.w3.org/Archives/Public/public-personalization-tf/2021Mar/0025.html). Charles will review the PR.
 * John to write up a draft question for TAG, APA, WHAT-WG and send it to our mailing list (related to Action 79) then send it to the other groups. 
 * Roy to fix content module 1.3 table format and editors note
   * Roy - Editors notes according to the tasks in march 1st call.
@@ -32,7 +30,6 @@ Open issue to request a reserved prefix from WHAT-WG to replace our use of data-
 
 ## Proposed actions
 * Janina - reline explainer on tr page (based on Lisa's changes)
-
 * what do we want in m2
 * track wtwg
 * implamntations
