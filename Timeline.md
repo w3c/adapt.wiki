@@ -10,7 +10,7 @@ note we want to make a publication every three months if possible.
 * * include a review of explainer
 * * include security review and others - believe this is complete
 * * process issues
-* CR  March 2021
+* CR  June 2021
 * PR  Q1 2023
 * TR Q4 2023
 
