@@ -60,6 +60,8 @@ old [[explainer]] (https://w3c.github.io/personalization-semantics/)
 
 [[Privacy Implications]]
 
+[[Resolutions-and-supporting-documentation]]
+
 
 ## Work and priorities 
 * priority  1. semantics (and we need to close the prefix)
