@@ -4,7 +4,6 @@ Note we have redundant actions for people who use RSS at [[https://www.w3.org/WA
 (Please add new items, the person assigned, and the due date)
 
 * Becki drafted a response to i18n issue #144 (waiting for a response back) 
-* John responded to issue #175 (waiting for a response back) If we do not get a response we will add a note to data-purpose related i18n issue.
 * John to investigate Research @rel versus @action and @destination and report back to tf (Action 78)
 * John to write up a draft question for TAG, APA, WHAT-WG and send it to our mailing list (related to Action 79) then send it to the other groups. 
 * Roy to fix content module 1.3 table format and editors note
