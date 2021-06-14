@@ -45,8 +45,8 @@ Here is the full matrix of possible code samples. **Please note this table requi
 </thead>
 <tbody>
 <tr class="odd">
-<td><p><strong>Copy to clipboard button</strong></p>
-<p>A traditional button that would trigger a copy of the selected content to be placed on the clipboard.</p></td>
+<th scope="row"><p><strong>Copy to clipboard button</strong></p>
+<p>A traditional button that would trigger a copy of the selected content to be placed on the clipboard.</p></th>
 <td>
 
 ``` html
@@ -77,8 +77,8 @@ Here is the full matrix of possible code samples. **Please note this table requi
 </td>
 </tr>
 <tr class="even">
-<td><p><strong>Help link</strong></p>
-<p>A traditional hyperlink to a separate HTML document that provides help information.</p></td>
+<th scope="row"><p><strong>Help link</strong></p>
+<p>A traditional hyperlink to a separate HTML document that provides help information.</p></th>
 <td>
 
 ``` html
@@ -109,8 +109,8 @@ Here is the full matrix of possible code samples. **Please note this table requi
 </td>
 </tr>
 <tr class="odd">
-<td><p><strong>Telephone number input</strong></p>
-<p>A traditional input element that requests the user's home phone number. HTML autocomplete values are used to convey the meaning.</p></td>
+<th scope="row"><p><strong>Telephone number input</strong></p>
+<p>A traditional input element that requests the user's home phone number. HTML autocomplete values are used to convey the meaning.</p></th>
 <td>
 
 ``` html
@@ -141,8 +141,8 @@ Here is the full matrix of possible code samples. **Please note this table requi
 </td>
 </tr>
 <tr class="even">
-<td><p><strong>Button to submit log-in form</strong></p>
-<p>The button on the actual log in form (whether this is on a separate page, or in a dialog) to submit the log in form to the server.</p></td>
+<th scope="row"><p><strong>Button to submit log-in form</strong></p>
+<p>The button on the actual log in form (whether this is on a separate page, or in a dialog) to submit the log in form to the server.</p></th>
 <td>
 
 ``` html
@@ -173,8 +173,8 @@ Here is the full matrix of possible code samples. **Please note this table requi
 </td>
 </tr>
 <tr class="odd">
-<td><p><strong>Link to log in page</strong></p>
-<p>Another example of a traditional hyperlink to a separate HTML document, specifically one that provides a form that allows the user to log in.</p></td>
+<th scope="row"><p><strong>Link to log in page</strong></p>
+<p>Another example of a traditional hyperlink to a separate HTML document, specifically one that provides a form that allows the user to log in.</p></th>
 <td>
 
 ``` html
@@ -205,9 +205,9 @@ Here is the full matrix of possible code samples. **Please note this table requi
 </td>
 </tr>
 <tr class="even">
-<td><p><strong>Link to start the checkout process on a new page</strong></p>
+<th scope="row"><p><strong>Link to start the checkout process on a new page</strong></p>
 <p>A traditional HTML link that initiates the checkout process by taking the user to a simplified full-page experience (common with online shopping sites, to improve success rates).</p>
-<p>Note: "checkout" is specified as an action so is not valid to attach to links in the current spe</p></td>
+<p>Note: "checkout" is specified as an action so is not valid to attach to links in the current spe</p></th>
 <td>(out of scope)</td>
 <td>
 
@@ -232,8 +232,8 @@ Here is the full matrix of possible code samples. **Please note this table requi
 </td>
 </tr>
 <tr class="odd">
-<td><p><strong>Help button</strong></p>
-<p>A traditional button that triggers a dialog to open; the contents of the dialog provide help information.</p></td>
+<th scope="row"><p><strong>Help button</strong></p>
+<p>A traditional button that triggers a dialog to open; the contents of the dialog provide help information.</p></th>
 <td>
 
 ``` html
@@ -264,8 +264,8 @@ Here is the full matrix of possible code samples. **Please note this table requi
 </td>
 </tr>
 <tr class="even">
-<td><p><strong>Contact telephone number (content)</strong></p>
-<p>Static content in the document that has some meaning.</p></td>
+<th scope="row"><p><strong>Contact telephone number (content)</strong></p>
+<p>Static content in the document that has some meaning.</p></th>
 <td>(out of scope)</td>
 <td>(out of scope)</td>
 <td>
@@ -284,8 +284,8 @@ Here is the full matrix of possible code samples. **Please note this table requi
 </td>
 </tr>
 <tr class="odd">
-<td><p><strong>Button to open a log in form</strong></p>
-<p>A traditional button that opens a dialog on the current page that contains a log in form.</p></td>
+<th scope="row"><p><strong>Button to open a log in form</strong></p>
+<p>A traditional button that opens a dialog on the current page that contains a log in form.</p></th>
 <td>(out of scope)</td>
 <td>
 
@@ -329,8 +329,8 @@ This represents the spec as-is.
 </thead>
 <tbody>
 <tr class="odd">
-<td><p><strong>Copy to clipboard button</strong></p>
-<p>A traditional button that would trigger a copy of the selected content to be placed on the clipboard.</p></td>
+<th scope="row"><p><strong>Copy to clipboard button</strong></p>
+<p>A traditional button that would trigger a copy of the selected content to be placed on the clipboard.</p></th>
 <td>
 
 ``` html
@@ -340,8 +340,8 @@ This represents the spec as-is.
 </td>
 </tr>
 <tr class="even">
-<td><p><strong>Help link</strong></p>
-<p>A traditional hyperlink to a separate HTML document that provides help information.</p></td>
+<th scope="row"><p><strong>Help link</strong></p>
+<p>A traditional hyperlink to a separate HTML document that provides help information.</p></th>
 <td>
 
 ``` html
@@ -351,8 +351,8 @@ This represents the spec as-is.
 </td>
 </tr>
 <tr class="odd">
-<td><p><strong>Telephone number input</strong></p>
-<p>A traditional input element that requests the user's home phone number. HTML autocomplete values are used to convey the meaning.</p></td>
+<th scope="row"><p><strong>Telephone number input</strong></p>
+<p>A traditional input element that requests the user's home phone number. HTML autocomplete values are used to convey the meaning.</p></th>
 <td>
 
 ``` html
@@ -362,8 +362,8 @@ This represents the spec as-is.
 </td>
 </tr>
 <tr class="even">
-<td><p><strong>Button to submit log-in form</strong></p>
-<p>The button on the actual log in form (whether this is on a separate page, or in a dialog) to submit the log in form to the server.</p></td>
+<th scope="row"><p><strong>Button to submit log-in form</strong></p>
+<p>The button on the actual log in form (whether this is on a separate page, or in a dialog) to submit the log in form to the server.</p></th>
 <td>
 
 ``` html
@@ -373,8 +373,8 @@ This represents the spec as-is.
 </td>
 </tr>
 <tr class="odd">
-<td><p><strong>Link to log in page</strong></p>
-<p>Another example of a traditional hyperlink to a separate HTML document, specifically one that provides a form that allows the user to log in.</p></td>
+<th scope="row"><p><strong>Link to log in page</strong></p>
+<p>Another example of a traditional hyperlink to a separate HTML document, specifically one that provides a form that allows the user to log in.</p></th>
 <td>
 
 ``` html
@@ -384,14 +384,14 @@ This represents the spec as-is.
 </td>
 </tr>
 <tr class="even">
-<td><p><strong>Link to start the checkout process on a new page</strong></p>
+<th scope="row"><p><strong>Link to start the checkout process on a new page</strong></p>
 <p>A traditional HTML link that initiates the checkout process by taking the user to a simplified full-page experience (common with online shopping sites, to improve success rates).</p>
-<p>Note: "checkout" is specified as an action so is not valid to attach to links in the current spe</p></td>
+<p>Note: "checkout" is specified as an action so is not valid to attach to links in the current spe</p></th>
 <td>(out of scope)</td>
 </tr>
 <tr class="odd">
-<td><p><strong>Help button</strong></p>
-<p>A traditional button that triggers a dialog to open; the contents of the dialog provide help information.</p></td>
+<th scope="row"><p><strong>Help button</strong></p>
+<p>A traditional button that triggers a dialog to open; the contents of the dialog provide help information.</p></th>
 <td>
 
 ``` html
@@ -401,13 +401,13 @@ This represents the spec as-is.
 </td>
 </tr>
 <tr class="even">
-<td><p><strong>Contact telephone number (content)</strong></p>
-<p>Static content in the document that has some meaning.</p></td>
+<th scope="row"><p><strong>Contact telephone number (content)</strong></p>
+<p>Static content in the document that has some meaning.</p></th>
 <td>(out of scope)</td>
 </tr>
 <tr class="odd">
-<td><p><strong>Button to open a log in form</strong></p>
-<p>A traditional button that opens a dialog on the current page that contains a log in form.</p></td>
+<th scope="row"><p><strong>Button to open a log in form</strong></p>
+<p>A traditional button that opens a dialog on the current page that contains a log in form.</p></th>
 <td>(out of scope)</td>
 </tr>
 </tbody>
@@ -441,8 +441,8 @@ This allows some of the attribute values to be shared between action and destina
 </thead>
 <tbody>
 <tr class="odd">
-<td><p><strong>Copy to clipboard button</strong></p>
-<p>A traditional button that would trigger a copy of the selected content to be placed on the clipboard.</p></td>
+<th scope="row"><p><strong>Copy to clipboard button</strong></p>
+<p>A traditional button that would trigger a copy of the selected content to be placed on the clipboard.</p></th>
 <td>
 
 ``` html
@@ -452,8 +452,8 @@ This allows some of the attribute values to be shared between action and destina
 </td>
 </tr>
 <tr class="even">
-<td><p><strong>Help link</strong></p>
-<p>A traditional hyperlink to a separate HTML document that provides help information.</p></td>
+<th scope="row"><p><strong>Help link</strong></p>
+<p>A traditional hyperlink to a separate HTML document that provides help information.</p></th>
 <td>
 
 ``` html
@@ -463,8 +463,8 @@ This allows some of the attribute values to be shared between action and destina
 </td>
 </tr>
 <tr class="odd">
-<td><p><strong>Telephone number input</strong></p>
-<p>A traditional input element that requests the user's home phone number. HTML autocomplete values are used to convey the meaning.</p></td>
+<th scope="row"><p><strong>Telephone number input</strong></p>
+<p>A traditional input element that requests the user's home phone number. HTML autocomplete values are used to convey the meaning.</p></th>
 <td>
 
 ``` html
@@ -474,8 +474,8 @@ This allows some of the attribute values to be shared between action and destina
 </td>
 </tr>
 <tr class="even">
-<td><p><strong>Button to submit log-in form</strong></p>
-<p>The button on the actual log in form (whether this is on a separate page, or in a dialog) to submit the log in form to the server.</p></td>
+<th scope="row"><p><strong>Button to submit log-in form</strong></p>
+<p>The button on the actual log in form (whether this is on a separate page, or in a dialog) to submit the log in form to the server.</p></th>
 <td>
 
 ``` html
@@ -485,8 +485,8 @@ This allows some of the attribute values to be shared between action and destina
 </td>
 </tr>
 <tr class="odd">
-<td><p><strong>Link to log in page</strong></p>
-<p>Another example of a traditional hyperlink to a separate HTML document, specifically one that provides a form that allows the user to log in.</p></td>
+<th scope="row"><p><strong>Link to log in page</strong></p>
+<p>Another example of a traditional hyperlink to a separate HTML document, specifically one that provides a form that allows the user to log in.</p></th>
 <td>
 
 ``` html
@@ -496,9 +496,9 @@ This allows some of the attribute values to be shared between action and destina
 </td>
 </tr>
 <tr class="even">
-<td><p><strong>Link to start the checkout process on a new page</strong></p>
+<th scope="row"><p><strong>Link to start the checkout process on a new page</strong></p>
 <p>A traditional HTML link that initiates the checkout process by taking the user to a simplified full-page experience (common with online shopping sites, to improve success rates).</p>
-<p>Note: "checkout" is specified as an action so is not valid to attach to links in the current spe</p></td>
+<p>Note: "checkout" is specified as an action so is not valid to attach to links in the current spe</p></th>
 <td>
 
 ``` html
@@ -508,8 +508,8 @@ This allows some of the attribute values to be shared between action and destina
 </td>
 </tr>
 <tr class="odd">
-<td><p><strong>Help button</strong></p>
-<p>A traditional button that triggers a dialog to open; the contents of the dialog provide help information.</p></td>
+<th scope="row"><p><strong>Help button</strong></p>
+<p>A traditional button that triggers a dialog to open; the contents of the dialog provide help information.</p></th>
 <td>
 
 ``` html
@@ -519,13 +519,13 @@ This allows some of the attribute values to be shared between action and destina
 </td>
 </tr>
 <tr class="even">
-<td><p><strong>Contact telephone number (content)</strong></p>
-<p>Static content in the document that has some meaning.</p></td>
+<th scope="row"><p><strong>Contact telephone number (content)</strong></p>
+<p>Static content in the document that has some meaning.</p></th>
 <td>(out of scope)</td>
 </tr>
 <tr class="odd">
-<td><p><strong>Button to open a log in form</strong></p>
-<p>A traditional button that opens a dialog on the current page that contains a log in form.</p></td>
+<th scope="row"><p><strong>Button to open a log in form</strong></p>
+<p>A traditional button that opens a dialog on the current page that contains a log in form.</p></th>
 <td>
 
 ``` html
@@ -566,8 +566,8 @@ This merges the current “action” and “destination” attributes and calls 
 </thead>
 <tbody>
 <tr class="odd">
-<td><p><strong>Copy to clipboard button</strong></p>
-<p>A traditional button that would trigger a copy of the selected content to be placed on the clipboard.</p></td>
+<th scope="row"><p><strong>Copy to clipboard button</strong></p>
+<p>A traditional button that would trigger a copy of the selected content to be placed on the clipboard.</p></th>
 <td>
 
 ``` html
@@ -577,8 +577,8 @@ This merges the current “action” and “destination” attributes and calls 
 </td>
 </tr>
 <tr class="even">
-<td><p><strong>Help link</strong></p>
-<p>A traditional hyperlink to a separate HTML document that provides help information.</p></td>
+<th scope="row"><p><strong>Help link</strong></p>
+<p>A traditional hyperlink to a separate HTML document that provides help information.</p></th>
 <td>
 
 ``` html
@@ -588,8 +588,8 @@ This merges the current “action” and “destination” attributes and calls 
 </td>
 </tr>
 <tr class="odd">
-<td><p><strong>Telephone number input</strong></p>
-<p>A traditional input element that requests the user's home phone number. HTML autocomplete values are used to convey the meaning.</p></td>
+<th scope="row"><p><strong>Telephone number input</strong></p>
+<p>A traditional input element that requests the user's home phone number. HTML autocomplete values are used to convey the meaning.</p></th>
 <td>
 
 ``` html
@@ -599,8 +599,8 @@ This merges the current “action” and “destination” attributes and calls 
 </td>
 </tr>
 <tr class="even">
-<td><p><strong>Button to submit log-in form</strong></p>
-<p>The button on the actual log in form (whether this is on a separate page, or in a dialog) to submit the log in form to the server.</p></td>
+<th scope="row"><p><strong>Button to submit log-in form</strong></p>
+<p>The button on the actual log in form (whether this is on a separate page, or in a dialog) to submit the log in form to the server.</p></th>
 <td>
 
 ``` html
@@ -610,8 +610,8 @@ This merges the current “action” and “destination” attributes and calls 
 </td>
 </tr>
 <tr class="odd">
-<td><p><strong>Link to log in page</strong></p>
-<p>Another example of a traditional hyperlink to a separate HTML document, specifically one that provides a form that allows the user to log in.</p></td>
+<th scope="row"><p><strong>Link to log in page</strong></p>
+<p>Another example of a traditional hyperlink to a separate HTML document, specifically one that provides a form that allows the user to log in.</p></th>
 <td>
 
 ``` html
@@ -621,9 +621,9 @@ This merges the current “action” and “destination” attributes and calls 
 </td>
 </tr>
 <tr class="even">
-<td><p><strong>Link to start the checkout process on a new page</strong></p>
+<th scope="row"><p><strong>Link to start the checkout process on a new page</strong></p>
 <p>A traditional HTML link that initiates the checkout process by taking the user to a simplified full-page experience (common with online shopping sites, to improve success rates).</p>
-<p>Note: "checkout" is specified as an action so is not valid to attach to links in the current spe</p></td>
+<p>Note: "checkout" is specified as an action so is not valid to attach to links in the current spe</p></th>
 <td>
 
 ``` html
@@ -633,8 +633,8 @@ This merges the current “action” and “destination” attributes and calls 
 </td>
 </tr>
 <tr class="odd">
-<td><p><strong>Help button</strong></p>
-<p>A traditional button that triggers a dialog to open; the contents of the dialog provide help information.</p></td>
+<th scope="row"><p><strong>Help button</strong></p>
+<p>A traditional button that triggers a dialog to open; the contents of the dialog provide help information.</p></th>
 <td>
 
 ``` html
@@ -644,8 +644,8 @@ This merges the current “action” and “destination” attributes and calls 
 </td>
 </tr>
 <tr class="even">
-<td><p><strong>Contact telephone number (content)</strong></p>
-<p>Static content in the document that has some meaning.</p></td>
+<th scope="row"><p><strong>Contact telephone number (content)</strong></p>
+<p>Static content in the document that has some meaning.</p></th>
 <td>
 
 ``` html
@@ -655,8 +655,8 @@ This merges the current “action” and “destination” attributes and calls 
 </td>
 </tr>
 <tr class="odd">
-<td><p><strong>Button to open a log in form</strong></p>
-<p>A traditional button that opens a dialog on the current page that contains a log in form.</p></td>
+<th scope="row"><p><strong>Button to open a log in form</strong></p>
+<p>A traditional button that opens a dialog on the current page that contains a log in form.</p></th>
 <td>
 
 ``` html
@@ -694,8 +694,8 @@ This merges the current “action” and “destination” attributes and calls 
 </thead>
 <tbody>
 <tr class="odd">
-<td><p><strong>Copy to clipboard button</strong></p>
-<p>A traditional button that would trigger a copy of the selected content to be placed on the clipboard.</p></td>
+<th scope="row"><p><strong>Copy to clipboard button</strong></p>
+<p>A traditional button that would trigger a copy of the selected content to be placed on the clipboard.</p></th>
 <td>
 
 ``` html
@@ -705,8 +705,8 @@ This merges the current “action” and “destination” attributes and calls 
 </td>
 </tr>
 <tr class="even">
-<td><p><strong>Help link</strong></p>
-<p>A traditional hyperlink to a separate HTML document that provides help information.</p></td>
+<th scope="row"><p><strong>Help link</strong></p>
+<p>A traditional hyperlink to a separate HTML document that provides help information.</p></th>
 <td>
 
 ``` html
@@ -716,8 +716,8 @@ This merges the current “action” and “destination” attributes and calls 
 </td>
 </tr>
 <tr class="odd">
-<td><p><strong>Telephone number input</strong></p>
-<p>A traditional input element that requests the user's home phone number. HTML autocomplete values are used to convey the meaning.</p></td>
+<th scope="row"><p><strong>Telephone number input</strong></p>
+<p>A traditional input element that requests the user's home phone number. HTML autocomplete values are used to convey the meaning.</p></th>
 <td>
 
 ``` html
@@ -727,8 +727,8 @@ This merges the current “action” and “destination” attributes and calls 
 </td>
 </tr>
 <tr class="even">
-<td><p><strong>Button to submit log-in form</strong></p>
-<p>The button on the actual log in form (whether this is on a separate page, or in a dialog) to submit the log in form to the server.</p></td>
+<th scope="row"><p><strong>Button to submit log-in form</strong></p>
+<p>The button on the actual log in form (whether this is on a separate page, or in a dialog) to submit the log in form to the server.</p></th>
 <td>
 
 ``` html
@@ -738,8 +738,8 @@ This merges the current “action” and “destination” attributes and calls 
 </td>
 </tr>
 <tr class="odd">
-<td><p><strong>Link to log in page</strong></p>
-<p>Another example of a traditional hyperlink to a separate HTML document, specifically one that provides a form that allows the user to log in.</p></td>
+<th scope="row"><p><strong>Link to log in page</strong></p>
+<p>Another example of a traditional hyperlink to a separate HTML document, specifically one that provides a form that allows the user to log in.</p></th>
 <td>
 
 ``` html
@@ -749,9 +749,9 @@ This merges the current “action” and “destination” attributes and calls 
 </td>
 </tr>
 <tr class="even">
-<td><p><strong>Link to start the checkout process on a new page</strong></p>
+<th scope="row"><p><strong>Link to start the checkout process on a new page</strong></p>
 <p>A traditional HTML link that initiates the checkout process by taking the user to a simplified full-page experience (common with online shopping sites, to improve success rates).</p>
-<p>Note: "checkout" is specified as an action so is not valid to attach to links in the current spe</p></td>
+<p>Note: "checkout" is specified as an action so is not valid to attach to links in the current spe</p></th>
 <td>
 
 ``` html
@@ -761,8 +761,8 @@ This merges the current “action” and “destination” attributes and calls 
 </td>
 </tr>
 <tr class="odd">
-<td><p><strong>Help button</strong></p>
-<p>A traditional button that triggers a dialog to open; the contents of the dialog provide help information.</p></td>
+<th scope="row"><p><strong>Help button</strong></p>
+<p>A traditional button that triggers a dialog to open; the contents of the dialog provide help information.</p></th>
 <td>
 
 ``` html
@@ -772,8 +772,8 @@ This merges the current “action” and “destination” attributes and calls 
 </td>
 </tr>
 <tr class="even">
-<td><p><strong>Contact telephone number (content)</strong></p>
-<p>Static content in the document that has some meaning.</p></td>
+<th scope="row"><p><strong>Contact telephone number (content)</strong></p>
+<p>Static content in the document that has some meaning.</p></th>
 <td>
 
 ``` html
@@ -783,8 +783,8 @@ This merges the current “action” and “destination” attributes and calls 
 </td>
 </tr>
 <tr class="odd">
-<td><p><strong>Button to open a log in form</strong></p>
-<p>A traditional button that opens a dialog on the current page that contains a log in form.</p></td>
+<th scope="row"><p><strong>Button to open a log in form</strong></p>
+<p>A traditional button that opens a dialog on the current page that contains a log in form.</p></th>
 <td>
 
 ``` html
