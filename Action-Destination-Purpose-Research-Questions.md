@@ -160,7 +160,7 @@ Here is the full matrix of possible code samples. **Please note this table requi
 <td>
 
 ``` html
-<button type="submit" purpose="submit">Submit</button>
+<button type="submit" action-destination="submit">Submit</button>
 ```
 
 </td>
