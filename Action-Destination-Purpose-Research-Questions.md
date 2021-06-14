@@ -1,11 +1,17 @@
+-   [Introduction](#introduction)
+-   [Feedback requested](#feedback-requested)
+-   [Summary: Full table for comparison](#summary-full-table-for-comparison)
+-   [Approaches](#approaches)
+    -   [Current: Three separate attributes](#current-three-separate-attributes)
+    -   [Three separate attributes with shared values](#three-separate-attributes-with-shared-values)
+    -   [Merging action and destination attribute names](#merging-action-and-destination-attribute-names)
+    -   [Merging action, destination and purpose attribute names](#merging-action-destination-and-purpose-attribute-names)
+
 ## Introduction
 
-This specification details a set of attributes named “action”,
-“destination” and “purpose” as well as their allowed values. We have
-considered some alternatives to this specific set of attribute names and
-values. You can find an overview of these on this page. We are seeking
-feedback from web content authors and user agent/extension implementers
-on these options.
+**This document is in the early stages of development and its URL may change before it is ready for public review.**
+
+This specification details a set of attributes named “action”, “destination” and “purpose” as well as their allowed values. We have considered some alternatives to this specific set of attribute names and values. You can find an overview of these on this page. We are seeking feedback from web content authors and user agent/extension implementers on these options.
 
 **Note: Matthew is working on a link to the demo page, to be added here.**
 
@@ -18,6 +24,293 @@ Here are some specific questions we are seeking feedback on.
 -   Do you have important use cases that were not covered?
 
 -   Do you have important use cases that would not be possible under any given approach?
+
+## Summary: Full table for comparison
+
+Here is the full matrix of possible code samples. **Please note this table requires horizontal scrolling.**
+
+<table>
+<thead>
+<tr class="header">
+<th><strong>Use-case</strong></th>
+<th><strong>Current spec</strong></th>
+<th><p><strong>Current spec with some shared attribute values</strong></p>
+<p>@action and @destination are separate but some of the values are shared.</p></th>
+<th><p><strong>Merging action and destination</strong></p>
+<p>@action and @destination are merged and called @purpose</p>
+<p>@meaning is used for form controls (instead of @purpose)</p></th>
+<th><p><strong>Merging action, destination and purpose</strong></p>
+<p>Instead of @action, @destination and @purpose, there is a single @purpose attribute.</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><p><strong>Copy to clipboard button</strong></p>
+<p>A traditional button that would trigger a copy of the selected content to be placed on the clipboard.</p></td>
+<td>
+
+``` html
+<button action="copy">Copy</button>
+```
+
+</td>
+<td>
+
+``` html
+<button action="copy">Copy</button>
+```
+
+</td>
+<td>
+
+``` html
+<button purpose="copy">Copy</button>
+```
+
+</td>
+<td>
+
+``` html
+<button purpose="copy">Copy</button>
+```
+
+</td>
+</tr>
+<tr class="even">
+<td><p><strong>Help link</strong></p>
+<p>A traditional hyperlink to a separate HTML document that provides help information.</p></td>
+<td>
+
+``` html
+<a href="..." destination="help">Help</a>
+```
+
+</td>
+<td>
+
+``` html
+<a href="..." destination="help">Help</a>
+```
+
+</td>
+<td>
+
+``` html
+<a href="..." purpose="help">Help</a>
+```
+
+</td>
+<td>
+
+``` html
+<a href="..." purpose="help">Help</a>
+```
+
+</td>
+</tr>
+<tr class="odd">
+<td><p><strong>Telephone number input</strong></p>
+<p>A traditional input element that requests the user's home phone number. HTML autocomplete values are used to convey the meaning.</p></td>
+<td>
+
+``` html
+<input purpose="home tel">
+```
+
+</td>
+<td>
+
+``` html
+<input purpose="home tel">
+```
+
+</td>
+<td>
+
+``` html
+<input meaning="home tel">
+```
+
+</td>
+<td>
+
+``` html
+<input purpose="home tel">
+```
+
+</td>
+</tr>
+<tr class="even">
+<td><p><strong>Button to submit log-in form</strong></p>
+<p>The button on the actual log in form (whether this is on a separate page, or in a dialog) to submit the log in form to the server.</p></td>
+<td>
+
+``` html
+<button type="submit" action="submit">Submit</button>
+```
+
+</td>
+<td>
+
+``` html
+<button type="submit" action="submit">Submit</button>
+```
+
+</td>
+<td>
+
+``` html
+<button type="submit" purpose="submit">Submit</button>
+```
+
+</td>
+<td>
+
+``` html
+<button type="submit" purpose="submit">Submit</button>
+```
+
+</td>
+</tr>
+<tr class="odd">
+<td><p><strong>Link to log in page</strong></p>
+<p>Another example of a traditional hyperlink to a separate HTML document, specifically one that provides a form that allows the user to log in.</p></td>
+<td>
+
+``` html
+<a href="..." destination="signin">Log in</a>
+```
+
+</td>
+<td>
+
+``` html
+<a href="..." destination="signin">Log in</a>
+```
+
+</td>
+<td>
+
+``` html
+<a href="..." purpose="signin">Log in</a>
+```
+
+</td>
+<td>
+
+``` html
+<a href="..." purpose="signin">Log in</a>
+```
+
+</td>
+</tr>
+<tr class="even">
+<td><p><strong>Link to start the checkout process on a new page</strong></p>
+<p>A traditional HTML link that initiates the checkout process by taking the user to a simplified full-page experience (common with online shopping sites, to improve success rates).</p>
+<p>Note: "checkout" is specified as an action so is not valid to attach to links in the current spe</p></td>
+<td>(out of scope)</td>
+<td>
+
+``` html
+<a href="..." destination="checkout">Check out</a>
+```
+
+</td>
+<td>
+
+``` html
+<a href="..." purpose="checkout">Check out</a>
+```
+
+</td>
+<td>
+
+``` html
+<a href="..." purpose="checkout">Check out</a>
+```
+
+</td>
+</tr>
+<tr class="odd">
+<td><p><strong>Help button</strong></p>
+<p>A traditional button that triggers a dialog to open; the contents of the dialog provide help information.</p></td>
+<td>
+
+``` html
+<button action="opens-in-page-dialog" destination="help">Help</button>
+```
+
+</td>
+<td>
+
+``` html
+<button action="help">Help</button>
+```
+
+</td>
+<td>
+
+``` html
+<button purpose="help">Help</button>
+```
+
+</td>
+<td>
+
+``` html
+<button purpose="help">Help</button>
+```
+
+</td>
+</tr>
+<tr class="even">
+<td><p><strong>Contact telephone number (content)</strong></p>
+<p>Static content in the document that has some meaning.</p></td>
+<td>(out of scope)</td>
+<td>(out of scope)</td>
+<td>
+
+``` html
+<p meaning="work tel">
+```
+
+</td>
+<td>
+
+``` html
+<p purpose="work tel">
+```
+
+</td>
+</tr>
+<tr class="odd">
+<td><p><strong>Button to open a log in form</strong></p>
+<p>A traditional button that opens a dialog on the current page that contains a log in form.</p></td>
+<td>(out of scope)</td>
+<td>
+
+``` html
+<button action="signin">Log in</button>
+```
+
+</td>
+<td>
+
+``` html
+<button purpose="signin">Log in</button>
+```
+
+</td>
+<td>
+
+``` html
+<button purpose="signin">Log in</button>
+```
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ## Approaches
 
@@ -40,7 +333,7 @@ This represents the spec as-is.
 <p>A traditional button that would trigger a copy of the selected content to be placed on the clipboard.</p></td>
 <td>
 
-```html
+``` html
 <button action="copy">Copy</button>
 ```
 
@@ -51,7 +344,7 @@ This represents the spec as-is.
 <p>A traditional hyperlink to a separate HTML document that provides help information.</p></td>
 <td>
 
-```html
+``` html
 <a href="..." destination="help">Help</a>
 ```
 
@@ -62,7 +355,7 @@ This represents the spec as-is.
 <p>A traditional input element that requests the user's home phone number. HTML autocomplete values are used to convey the meaning.</p></td>
 <td>
 
-```html
+``` html
 <input purpose="home tel">
 ```
 
@@ -73,7 +366,7 @@ This represents the spec as-is.
 <p>The button on the actual log in form (whether this is on a separate page, or in a dialog) to submit the log in form to the server.</p></td>
 <td>
 
-```html
+``` html
 <button type="submit" action="submit">Submit</button>
 ```
 
@@ -84,7 +377,7 @@ This represents the spec as-is.
 <p>Another example of a traditional hyperlink to a separate HTML document, specifically one that provides a form that allows the user to log in.</p></td>
 <td>
 
-```html
+``` html
 <a href="..." destination="signin">Log in</a>
 ```
 
@@ -101,7 +394,7 @@ This represents the spec as-is.
 <p>A traditional button that triggers a dialog to open; the contents of the dialog provide help information.</p></td>
 <td>
 
-```html
+``` html
 <button action="opens-in-page-dialog" destination="help">Help</button>
 ```
 
@@ -134,9 +427,7 @@ This represents the spec as-is.
 
 ### Three separate attributes with shared values
 
-This allows some of the attribute values to be shared between action and
-destination attributes, but the two separate attributes can still be
-named.
+This allows some of the attribute values to be shared between action and destination attributes, but the two separate attributes can still be named.
 
 #### Code samples
 
@@ -154,7 +445,7 @@ named.
 <p>A traditional button that would trigger a copy of the selected content to be placed on the clipboard.</p></td>
 <td>
 
-```html
+``` html
 <button action="copy">Copy</button>
 ```
 
@@ -165,7 +456,7 @@ named.
 <p>A traditional hyperlink to a separate HTML document that provides help information.</p></td>
 <td>
 
-```html
+``` html
 <a href="..." destination="help">Help</a>
 ```
 
@@ -176,7 +467,7 @@ named.
 <p>A traditional input element that requests the user's home phone number. HTML autocomplete values are used to convey the meaning.</p></td>
 <td>
 
-```html
+``` html
 <input purpose="home tel">
 ```
 
@@ -187,7 +478,7 @@ named.
 <p>The button on the actual log in form (whether this is on a separate page, or in a dialog) to submit the log in form to the server.</p></td>
 <td>
 
-```html
+``` html
 <button type="submit" action="submit">Submit</button>
 ```
 
@@ -198,7 +489,7 @@ named.
 <p>Another example of a traditional hyperlink to a separate HTML document, specifically one that provides a form that allows the user to log in.</p></td>
 <td>
 
-```html
+``` html
 <a href="..." destination="signin">Log in</a>
 ```
 
@@ -210,7 +501,7 @@ named.
 <p>Note: "checkout" is specified as an action so is not valid to attach to links in the current spe</p></td>
 <td>
 
-```html
+``` html
 <a href="..." destination="checkout">Check out</a>
 ```
 
@@ -221,7 +512,7 @@ named.
 <p>A traditional button that triggers a dialog to open; the contents of the dialog provide help information.</p></td>
 <td>
 
-```html
+``` html
 <button action="help">Help</button>
 ```
 
@@ -237,7 +528,7 @@ named.
 <p>A traditional button that opens a dialog on the current page that contains a log in form.</p></td>
 <td>
 
-```html
+``` html
 <button action="signin">Log in</button>
 ```
 
@@ -260,9 +551,7 @@ named.
 
 ### Merging action and destination attribute names
 
-This merges the current “action” and “destination” attributes and calls
-them “purpose”, and renames the current “purpose” attribute (for inputs)
-to “meaning”.
+This merges the current “action” and “destination” attributes and calls them “purpose”, and renames the current “purpose” attribute (for inputs) to “meaning”.
 
 #### Code samples
 
@@ -281,7 +570,7 @@ to “meaning”.
 <p>A traditional button that would trigger a copy of the selected content to be placed on the clipboard.</p></td>
 <td>
 
-```html
+``` html
 <button purpose="copy">Copy</button>
 ```
 
@@ -292,7 +581,7 @@ to “meaning”.
 <p>A traditional hyperlink to a separate HTML document that provides help information.</p></td>
 <td>
 
-```html
+``` html
 <a href="..." purpose="help">Help</a>
 ```
 
@@ -303,7 +592,7 @@ to “meaning”.
 <p>A traditional input element that requests the user's home phone number. HTML autocomplete values are used to convey the meaning.</p></td>
 <td>
 
-```html
+``` html
 <input meaning="home tel">
 ```
 
@@ -314,7 +603,7 @@ to “meaning”.
 <p>The button on the actual log in form (whether this is on a separate page, or in a dialog) to submit the log in form to the server.</p></td>
 <td>
 
-```html
+``` html
 <button type="submit" purpose="submit">Submit</button>
 ```
 
@@ -325,7 +614,7 @@ to “meaning”.
 <p>Another example of a traditional hyperlink to a separate HTML document, specifically one that provides a form that allows the user to log in.</p></td>
 <td>
 
-```html
+``` html
 <a href="..." purpose="signin">Log in</a>
 ```
 
@@ -337,7 +626,7 @@ to “meaning”.
 <p>Note: "checkout" is specified as an action so is not valid to attach to links in the current spe</p></td>
 <td>
 
-```html
+``` html
 <a href="..." purpose="checkout">Check out</a>
 ```
 
@@ -348,7 +637,7 @@ to “meaning”.
 <p>A traditional button that triggers a dialog to open; the contents of the dialog provide help information.</p></td>
 <td>
 
-```html
+``` html
 <button purpose="help">Help</button>
 ```
 
@@ -359,7 +648,7 @@ to “meaning”.
 <p>Static content in the document that has some meaning.</p></td>
 <td>
 
-```html
+``` html
 <p meaning="work tel">
 ```
 
@@ -370,7 +659,7 @@ to “meaning”.
 <p>A traditional button that opens a dialog on the current page that contains a log in form.</p></td>
 <td>
 
-```html
+``` html
 <button purpose="signin">Log in</button>
 ```
 
@@ -409,7 +698,7 @@ to “meaning”.
 <p>A traditional button that would trigger a copy of the selected content to be placed on the clipboard.</p></td>
 <td>
 
-```html
+``` html
 <button purpose="copy">Copy</button>
 ```
 
@@ -420,7 +709,7 @@ to “meaning”.
 <p>A traditional hyperlink to a separate HTML document that provides help information.</p></td>
 <td>
 
-```html
+``` html
 <a href="..." purpose="help">Help</a>
 ```
 
@@ -431,7 +720,7 @@ to “meaning”.
 <p>A traditional input element that requests the user's home phone number. HTML autocomplete values are used to convey the meaning.</p></td>
 <td>
 
-```html
+``` html
 <input purpose="home tel">
 ```
 
@@ -442,7 +731,7 @@ to “meaning”.
 <p>The button on the actual log in form (whether this is on a separate page, or in a dialog) to submit the log in form to the server.</p></td>
 <td>
 
-```html
+``` html
 <button type="submit" purpose="submit">Submit</button>
 ```
 
@@ -453,7 +742,7 @@ to “meaning”.
 <p>Another example of a traditional hyperlink to a separate HTML document, specifically one that provides a form that allows the user to log in.</p></td>
 <td>
 
-```html
+``` html
 <a href="..." purpose="signin">Log in</a>
 ```
 
@@ -465,7 +754,7 @@ to “meaning”.
 <p>Note: "checkout" is specified as an action so is not valid to attach to links in the current spe</p></td>
 <td>
 
-```html
+``` html
 <a href="..." purpose="checkout">Check out</a>
 ```
 
@@ -476,7 +765,7 @@ to “meaning”.
 <p>A traditional button that triggers a dialog to open; the contents of the dialog provide help information.</p></td>
 <td>
 
-```html
+``` html
 <button purpose="help">Help</button>
 ```
 
@@ -487,7 +776,7 @@ to “meaning”.
 <p>Static content in the document that has some meaning.</p></td>
 <td>
 
-```html
+``` html
 <p purpose="work tel">
 ```
 
@@ -498,7 +787,7 @@ to “meaning”.
 <p>A traditional button that opens a dialog on the current page that contains a log in form.</p></td>
 <td>
 
-```html
+``` html
 <button purpose="signin">Log in</button>
 ```
 
@@ -518,290 +807,3 @@ to “meaning”.
 -   Lower readability for human authors
 
 -   (placeholder)
-
-## Appendix: Full table for comparison
-
-Here is the full matrix of possible code samples.
-
-<table>
-<thead>
-<tr class="header">
-<th><strong>Use-case</strong></th>
-<th><strong>Current spec</strong></th>
-<th><p><strong>Current spec with some shared attribute values</strong></p>
-<p>@action and @destination are separate but some of the values are shared.</p></th>
-<th><p><strong>Merging action and destination</strong></p>
-<p>@action and @destination are merged and called @purpose</p>
-<p>@meaning is used for form controls (instead of @purpose)</p></th>
-<th><p><strong>Merging action, destination and purpose</strong></p>
-<p>Instead of @action, @destination and @purpose, there is a single @purpose attribute.</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td><p><strong>Copy to clipboard button</strong></p>
-<p>A traditional button that would trigger a copy of the selected content to be placed on the clipboard.</p></td>
-<td>
-
-```html
-<button action="copy">Copy</button>
-```
-
-</td>
-<td>
-
-```html
-<button action="copy">Copy</button>
-```
-
-</td>
-<td>
-
-```html
-<button purpose="copy">Copy</button>
-```
-
-</td>
-<td>
-
-```html
-<button purpose="copy">Copy</button>
-```
-
-</td>
-</tr>
-<tr class="even">
-<td><p><strong>Help link</strong></p>
-<p>A traditional hyperlink to a separate HTML document that provides help information.</p></td>
-<td>
-
-```html
-<a href="..." destination="help">Help</a>
-```
-
-</td>
-<td>
-
-```html
-<a href="..." destination="help">Help</a>
-```
-
-</td>
-<td>
-
-```html
-<a href="..." purpose="help">Help</a>
-```
-
-</td>
-<td>
-
-```html
-<a href="..." purpose="help">Help</a>
-```
-
-</td>
-</tr>
-<tr class="odd">
-<td><p><strong>Telephone number input</strong></p>
-<p>A traditional input element that requests the user's home phone number. HTML autocomplete values are used to convey the meaning.</p></td>
-<td>
-
-```html
-<input purpose="home tel">
-```
-
-</td>
-<td>
-
-```html
-<input purpose="home tel">
-```
-
-</td>
-<td>
-
-```html
-<input meaning="home tel">
-```
-
-</td>
-<td>
-
-```html
-<input purpose="home tel">
-```
-
-</td>
-</tr>
-<tr class="even">
-<td><p><strong>Button to submit log-in form</strong></p>
-<p>The button on the actual log in form (whether this is on a separate page, or in a dialog) to submit the log in form to the server.</p></td>
-<td>
-
-```html
-<button type="submit" action="submit">Submit</button>
-```
-
-</td>
-<td>
-
-```html
-<button type="submit" action="submit">Submit</button>
-```
-
-</td>
-<td>
-
-```html
-<button type="submit" purpose="submit">Submit</button>
-```
-
-</td>
-<td>
-
-```html
-<button type="submit" purpose="submit">Submit</button>
-```
-
-</td>
-</tr>
-<tr class="odd">
-<td><p><strong>Link to log in page</strong></p>
-<p>Another example of a traditional hyperlink to a separate HTML document, specifically one that provides a form that allows the user to log in.</p></td>
-<td>
-
-```html
-<a href="..." destination="signin">Log in</a>
-```
-
-</td>
-<td>
-
-```html
-<a href="..." destination="signin">Log in</a>
-```
-
-</td>
-<td>
-
-```html
-<a href="..." purpose="signin">Log in</a>
-```
-
-</td>
-<td>
-
-```html
-<a href="..." purpose="signin">Log in</a>
-```
-
-</td>
-</tr>
-<tr class="even">
-<td><p><strong>Link to start the checkout process on a new page</strong></p>
-<p>A traditional HTML link that initiates the checkout process by taking the user to a simplified full-page experience (common with online shopping sites, to improve success rates).</p>
-<p>Note: "checkout" is specified as an action so is not valid to attach to links in the current spe</p></td>
-<td>(out of scope)</td>
-<td>
-
-```html
-<a href="..." destination="checkout">Check out</a>
-```
-
-</td>
-<td>
-
-```html
-<a href="..." purpose="checkout">Check out</a>
-```
-
-</td>
-<td>
-
-```html
-<a href="..." purpose="checkout">Check out</a>
-```
-
-</td>
-</tr>
-<tr class="odd">
-<td><p><strong>Help button</strong></p>
-<p>A traditional button that triggers a dialog to open; the contents of the dialog provide help information.</p></td>
-<td>
-
-```html
-<button action="opens-in-page-dialog" destination="help">Help</button>
-```
-
-</td>
-<td>
-
-```html
-<button action="help">Help</button>
-```
-
-</td>
-<td>
-
-```html
-<button purpose="help">Help</button>
-```
-
-</td>
-<td>
-
-```html
-<button purpose="help">Help</button>
-```
-
-</td>
-</tr>
-<tr class="even">
-<td><p><strong>Contact telephone number (content)</strong></p>
-<p>Static content in the document that has some meaning.</p></td>
-<td>(out of scope)</td>
-<td>(out of scope)</td>
-<td>
-
-```html
-<p meaning="work tel">
-```
-
-</td>
-<td>
-
-```html
-<p purpose="work tel">
-```
-
-</td>
-</tr>
-<tr class="odd">
-<td><p><strong>Button to open a log in form</strong></p>
-<p>A traditional button that opens a dialog on the current page that contains a log in form.</p></td>
-<td>(out of scope)</td>
-<td>
-
-```html
-<button action="signin">Log in</button>
-```
-
-</td>
-<td>
-
-```html
-<button purpose="signin">Log in</button>
-```
-
-</td>
-<td>
-
-```html
-<button purpose="signin">Log in</button>
-```
-
-</td>
-</tr>
-</tbody>
-</table>
