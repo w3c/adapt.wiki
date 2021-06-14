@@ -1,3 +1,5 @@
+**Note: This document is in the early stages of development and its URL may change before it is ready for public review.**
+
 -   [Introduction](#introduction)
 -   [Feedback requested](#feedback-requested)
 -   [Summary: Full table for comparison](#summary-full-table-for-comparison)
@@ -8,8 +10,6 @@
     -   [Merging action, destination and purpose attribute names](#merging-action-destination-and-purpose-attribute-names)
 
 ## Introduction
-
-**This document is in the early stages of development and its URL may change before it is ready for public review.**
 
 This specification details a set of attributes named “action”, “destination” and “purpose” as well as their allowed values. We have considered some alternatives to this specific set of attribute names and values. You can find an overview of these on this page. We are seeking feedback from web content authors and user agent/extension implementers on these options.
 
