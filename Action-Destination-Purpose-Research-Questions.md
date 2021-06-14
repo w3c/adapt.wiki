@@ -37,8 +37,8 @@ Here is the full matrix of possible code samples. **Please note this table requi
 <th><p><strong>Current spec with some shared attribute values</strong></p>
 <p>@action and @destination are separate but some of the values are shared.</p></th>
 <th><p><strong>Merging action and destination</strong></p>
-<p>@action and @destination are merged and called @purpose</p>
-<p>@meaning is used for form controls (instead of @purpose)</p></th>
+<p>@action and @destination are merged and called @action-destination (a placeholder name)</p>
+<p>@purpose is used for input controls, and static content.</p></th>
 <th><p><strong>Merging action, destination and purpose</strong></p>
 <p>Instead of @action, @destination and @purpose, there is a single @purpose attribute.</p></th>
 </tr>
@@ -64,7 +64,7 @@ Here is the full matrix of possible code samples. **Please note this table requi
 <td>
 
 ``` html
-<button purpose="copy">Copy</button>
+<button action-destination="copy">Copy</button>
 ```
 
 </td>
@@ -96,7 +96,7 @@ Here is the full matrix of possible code samples. **Please note this table requi
 <td>
 
 ``` html
-<a href="..." purpose="help">Help</a>
+<a href="..." action-destination="help">Help</a>
 ```
 
 </td>
@@ -128,7 +128,7 @@ Here is the full matrix of possible code samples. **Please note this table requi
 <td>
 
 ``` html
-<input meaning="home tel">
+<input purpose="home tel">
 ```
 
 </td>
@@ -192,7 +192,7 @@ Here is the full matrix of possible code samples. **Please note this table requi
 <td>
 
 ``` html
-<a href="..." purpose="signin">Log in</a>
+<a href="..." action-destination="signin">Log in</a>
 ```
 
 </td>
@@ -219,7 +219,7 @@ Here is the full matrix of possible code samples. **Please note this table requi
 <td>
 
 ``` html
-<a href="..." purpose="checkout">Check out</a>
+<a href="..." action-destination="checkout">Check out</a>
 ```
 
 </td>
@@ -251,7 +251,7 @@ Here is the full matrix of possible code samples. **Please note this table requi
 <td>
 
 ``` html
-<button purpose="help">Help</button>
+<button action-destination="help">Help</button>
 ```
 
 </td>
@@ -271,7 +271,7 @@ Here is the full matrix of possible code samples. **Please note this table requi
 <td>
 
 ``` html
-<p meaning="work tel">
+<p purpose="work tel">
 ```
 
 </td>
@@ -297,7 +297,7 @@ Here is the full matrix of possible code samples. **Please note this table requi
 <td>
 
 ``` html
-<button purpose="signin">Log in</button>
+<button action-destination="signin">Log in</button>
 ```
 
 </td>
@@ -551,7 +551,7 @@ This allows some of the attribute values to be shared between action and destina
 
 ### Merging action and destination attribute names
 
-This merges the current “action” and “destination” attributes and calls them “purpose”, and renames the current “purpose” attribute (for inputs) to “meaning”.
+This merges the current “action” and “destination” attributes and calls them “action-destination”, which is a placeholder name. The current “purpose” attribute is kept for inputs, and can be applied to static content.
 
 #### Code samples
 
@@ -560,8 +560,8 @@ This merges the current “action” and “destination” attributes and calls 
 <tr class="header">
 <th><strong>Use-case</strong></th>
 <th><p><strong>Merging action and destination</strong></p>
-<p>@action and @destination are merged and called @purpose</p>
-<p>@meaning is used for form controls (instead of @purpose)</p></th>
+<p>@action and @destination are merged and called @action-destination (a placeholder name)</p>
+<p>@purpose is used for input controls, and static content.</p></th>
 </tr>
 </thead>
 <tbody>
@@ -571,7 +571,7 @@ This merges the current “action” and “destination” attributes and calls 
 <td>
 
 ``` html
-<button purpose="copy">Copy</button>
+<button action-destination="copy">Copy</button>
 ```
 
 </td>
@@ -582,7 +582,7 @@ This merges the current “action” and “destination” attributes and calls 
 <td>
 
 ``` html
-<a href="..." purpose="help">Help</a>
+<a href="..." action-destination="help">Help</a>
 ```
 
 </td>
@@ -593,7 +593,7 @@ This merges the current “action” and “destination” attributes and calls 
 <td>
 
 ``` html
-<input meaning="home tel">
+<input purpose="home tel">
 ```
 
 </td>
@@ -604,7 +604,7 @@ This merges the current “action” and “destination” attributes and calls 
 <td>
 
 ``` html
-<button type="submit" purpose="submit">Submit</button>
+<button type="submit" action-destination="submit">Submit</button>
 ```
 
 </td>
@@ -615,7 +615,7 @@ This merges the current “action” and “destination” attributes and calls 
 <td>
 
 ``` html
-<a href="..." purpose="signin">Log in</a>
+<a href="..." action-destination="signin">Log in</a>
 ```
 
 </td>
@@ -627,7 +627,7 @@ This merges the current “action” and “destination” attributes and calls 
 <td>
 
 ``` html
-<a href="..." purpose="checkout">Check out</a>
+<a href="..." action-destination="checkout">Check out</a>
 ```
 
 </td>
@@ -638,7 +638,7 @@ This merges the current “action” and “destination” attributes and calls 
 <td>
 
 ``` html
-<button purpose="help">Help</button>
+<button action-destination="help">Help</button>
 ```
 
 </td>
@@ -649,7 +649,7 @@ This merges the current “action” and “destination” attributes and calls 
 <td>
 
 ``` html
-<p meaning="work tel">
+<p purpose="work tel">
 ```
 
 </td>
@@ -660,7 +660,7 @@ This merges the current “action” and “destination” attributes and calls 
 <td>
 
 ``` html
-<button purpose="signin">Log in</button>
+<button action-destination="signin">Log in</button>
 ```
 
 </td>
