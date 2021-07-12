@@ -1,24 +1,22 @@
-Note we have redundant actions for people who use RSS at [[https://www.w3.org/WAI/APA/task-forces/personalization/track/actions/open  actions tracer]]
+Note we have redundant actions for people who use [RSS Action Tracker](https://www.w3.org/WAI/APA/task-forces/personalization/track/actions/open).
 
-## Current todo items
+## Current Agenda items
 (Please add new items, the person assigned, and the due date)
 
-* Becki drafted a response to i18n issue #144 (waiting for a response back) 
-* John to investigate Research @rel versus @action and @destination and report back to tf (Action 78)
-* John to write up a draft question for TAG, APA, WHAT-WG and send it to our mailing list (related to Action 79) then send it to the other groups. 
-* Roy to fix content module 1.3 table format and editors note
-  * Roy - Editors notes according to the tasks in march 1st call.
-  * Roy replace section 2 with include for COGA glossary V1, and check links
-* Check if there are open issues
+* TPAC planning #1, prioritize the list, https://www.w3.org/WAI/APA/wiki/Meetings/TPAC_2021
+* TPAC planning #2, clarify goal of each meeting, propose agenda
+* Janina to draft a response to i18n issue #144  
+* (John) [Action Tracker #89](https://www.w3.org/WAI/APA/task-forces/personalization/track/actions/open) - Make proposed structural edits to modules 2 & 3 
+* Check [Content Module 1 open issues](https://github.com/w3c/personalization-semantics/issues?q=is%3Aopen+is%3Aissue+label%3A%221%29+content+module%22)
 
 ## Current action items 
 * **Janina-** draft...
 Open issue to request a reserved prefix from WHAT-WG to replace our use of data- in Module 1.
- See the discussion at:  https://www.w3.org/2020/09/14-personalization-minutes.html and using email from janina  - 
-* show issue to epub and pronociation
+See the discussion at:  https://www.w3.org/2020/09/14-personalization-minutes.html and using email from janina  - 
+* show issue to epub and pronunciation
 * add to tr explainer - user needs from email to atg
 
-## recruiting and personalization
+## Recruiting and personalization
 * lisa MS, user 1st, bcc
 * charles: epub group, Benetech DIAGRAM Center, Bookshare?
 * jania: peter korn/amazon
@@ -28,12 +26,8 @@ Open issue to request a reserved prefix from WHAT-WG to replace our use of data-
 * steve : gpii
 
 ## Proposed actions
-* Janina - reline explainer on tr page (based on Lisa's changes)
-* what do we want in m2
-* track wtwg
-* implamntations
-* recute
-* Deciding were we store actions, 
-* Policy on decisions
-* wiki page to record decisions
+* what do we want in Module 2
+* track WTWG
+* implementations
+* recruit
 * update home page with videos etc
