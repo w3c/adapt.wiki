@@ -27,7 +27,7 @@ Here are some specific questions we are seeking feedback on.
 
 ## Summary: Full table for comparison
 
-Here is the full matrix of possible code samples. **Please note this table requires horizontal scrolling.** A [standalone version of the summary table was posted to our mailing list](https://lists.w3.org/Archives/Public/public-personalization-tf/2021Jun/att-0014/matrix.html).
+Here is the full matrix of possible code samples. **Please note this table requires horizontal scrolling.** A [standalone version of the summary table](https://w3c.github.io/personalization-semantics/review-of-approaches-for-action-destination-purpose.html) is available—and will need to be kept up-to-date with any changes here.
 
 <table>
 <thead>
