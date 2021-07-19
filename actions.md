@@ -11,23 +11,7 @@ Note we have redundant actions for people who use [RSS Action Tracker](https://w
 
 ## Current action items 
 * **Janina-** draft...
-Open issue to request a reserved prefix from WHAT-WG to replace our use of data- in Module 1.
+[On Hold until after CR - LW] Open issue to request a reserved prefix from WHAT-WG to replace our use of data- in Module 1.
 See the discussion at:  https://www.w3.org/2020/09/14-personalization-minutes.html and using email from janina  - 
-* show issue to epub and pronunciation
-* add to tr explainer - user needs from email to atg
-
-## Recruiting and personalization
-* lisa MS, user 1st, bcc
-* charles: epub group, Benetech DIAGRAM Center, Bookshare?
-* jania: peter korn/amazon
-* john: steve falkner tpg?
-* becky: perason
-* sharon: ibm
-* steve : gpii
-
-## Proposed actions
-* what do we want in Module 2
-* track WTWG
-* implementations
-* recruit
-* update home page with videos etc
+** show issue to epub and pronunciation [part of the above] 
+* add to tr explainer - user needs from email to tag [Need clarification]
