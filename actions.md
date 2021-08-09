@@ -8,6 +8,7 @@ Note we have redundant actions for people who use [RSS Action Tracker](https://w
 * Check [Content Module 1 open issues](https://github.com/w3c/personalization-semantics/issues?q=is%3Aopen+is%3Aissue+label%3A%221%29+content+module%22)
 
 ## Current action items 
+* See action tracker at https://www.w3.org/WAI/APA/task-forces/personalization/track/actions/
 * **Janina-** draft...
 [On Hold until after CR - LW] Open issue to request a reserved prefix from WHAT-WG to replace our use of data- in Module 1.
 See the discussion at:  https://www.w3.org/2020/09/14-personalization-minutes.html and using email from janina  - 
