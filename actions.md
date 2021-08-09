@@ -3,10 +3,8 @@ Note we have redundant actions for people who use [RSS Action Tracker](https://w
 ## Current Agenda items
 (Please add new items, the person assigned, and the due date)
 
-* TPAC planning #1, prioritize the list, https://www.w3.org/WAI/APA/wiki/Meetings/TPAC_2021
-* TPAC planning #2, clarify goal of each meeting, propose agenda
+* TPAC planning: meeting owners preparing as per list, https://www.w3.org/WAI/APA/wiki/Meetings/TPAC_2021
 * Janina to draft a response to i18n issue #144  
-* (John) [Action Tracker #89](https://www.w3.org/WAI/APA/task-forces/personalization/track/actions/open) - Make proposed structural edits to modules 2 & 3 
 * Check [Content Module 1 open issues](https://github.com/w3c/personalization-semantics/issues?q=is%3Aopen+is%3Aissue+label%3A%221%29+content+module%22)
 
 ## Current action items 
