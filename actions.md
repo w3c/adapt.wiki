@@ -3,9 +3,10 @@ Note we have redundant actions for people who use [RSS Action Tracker](https://w
 ## Current Agenda items
 (Please add new items, the person assigned, and the due date)
 
+* Janina to draft a response to [i18n issue #144](https://github.com/w3c/personalization-semantics/issues/144) 
+* Write up from John on [issue #170](https://github.com/w3c/personalization-semantics/issues/170)
+* How we track actions: review of [git](https://github.com/w3c/personalization-semantics/issues), [wiki](https://github.com/w3c/personalization-semantics/wiki/actions) & [IRC action tracker](https://www.w3.org/WAI/APA/task-forces/personalization/track/actions/open)
 * TPAC planning: meeting owners preparing as per list, https://www.w3.org/WAI/APA/wiki/Meetings/TPAC_2021
-* Janina to draft a response to i18n issue #144  
-* Check [Content Module 1 open issues](https://github.com/w3c/personalization-semantics/issues?q=is%3Aopen+is%3Aissue+label%3A%221%29+content+module%22)
 
 ## Current action items 
 * See action tracker at https://www.w3.org/WAI/APA/task-forces/personalization/track/actions/
