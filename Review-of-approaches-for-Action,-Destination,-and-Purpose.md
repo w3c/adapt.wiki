@@ -27,7 +27,7 @@ Here are some specific questions we are seeking feedback on.
 
 ## Summary: Full table for comparison
 
-Here is the full matrix of possible code samples. **Please note this table requires horizontal scrolling.** A [standalone version of the summary table](https://w3c.github.io/personalization-semantics/review-of-approaches-for-action-destination-purpose.html) is available—and will need to be kept up-to-date with any changes here.
+Here is the full matrix of possible code samples. **Please note this table requires horizontal scrolling.** A [standalone version of the summary table](https://raw.githack.com/w3c/personalization-semantics/gh-pages/review-of-approaches-for-action-destination-purpose.html) is available—and will need to be kept up-to-date with any changes here.
 
 <table>
 <thead>
