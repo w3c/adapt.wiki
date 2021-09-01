@@ -907,7 +907,7 @@ Note: In the 3 attribute example 'aui' will still contain microSyntax for all ot
 
 The table below compares approaches by various characteristics. The comparison is over-simplified to allow a binary "yes / no" for each feature, to facilitate overall coverage grokking. Features are worded, sometimes awkwardly, to result in a positive outcome being the one that gets an X for the feature.
 
-###Michaels table
+### Michaels table
 
 <table>
 	<thead>
