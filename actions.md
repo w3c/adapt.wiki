@@ -3,7 +3,7 @@ Note: We have redundant actions for people who use [RSS Action Tracker](https://
 ## Current Agenda items
 (Please add new items, the person assigned, and the due date)
 
-The APA Personalization Task Force Teleconference - 04 Oct
+The APA Personalization Task Force Teleconference - 01 November
 Monday 2021 Agenda:
 
 * TPAC feedback and lessons learned 
