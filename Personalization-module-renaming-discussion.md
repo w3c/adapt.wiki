@@ -62,3 +62,14 @@ Comments:
 
 ### Personalization Enabling Adaptation Semantics: [name] Module
 Comments:
+
+### Transformation Semantics: [name] Module
+Comments: other variants:
+* Personalized Transformation: [name] Module
+* Personalized Transformation Semantics: [name] Module (quite a mouthful!)
+
+### Some other words to consider
+* Adaptive
+* Individualized
+* Accommodation(s)
+* Alteration(s)
