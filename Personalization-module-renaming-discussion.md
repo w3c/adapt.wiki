@@ -3,9 +3,9 @@ Link to - [Work statement](https://www.w3.org/WAI/APA/task-forces/personalizatio
 The mission of the Personalization Task Force is to refine the Personalization Semantics specification, in consultation with the APA Working Group. The task force provides a focused forum for this work while the Working Group continues its work on APA development. Personalization Semantics was listed in the APA charter as "User Context" but was renamed as work progressed.
 
 ## Current titles
-Personalization Semantics Content Module 1.0
-Personalization Help and Support 1.0
-Personalization Tools 1.0 
+* Personalization Semantics Content Module 1.0
+* Personalization Help and Support 1.0
+* Personalization Tools 1.0 
 
 **Note:** Comments included in this document are from the [Personalization Task Force Teleconference 24 January 2022](https://www.w3.org/2022/01/24-personalization-minutes.html)
 
