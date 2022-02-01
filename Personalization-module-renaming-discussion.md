@@ -54,6 +54,11 @@ Comments:
 ### Adaptation: [name] Module
 Comments:
 
+### Adaptable Personalization: <title> Module
+
+- Pro: It suggests that the content CAN BE adapted, but that the spec does not prescribe how that could or should happen.
+- Con: "Adaptability" for some of our proposed attributes is a bit of a stretch in practice.
+
 ### Enabling Adaptation
 Comments:
 
