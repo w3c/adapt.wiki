@@ -1,3 +1,7 @@
+**NOTE:** This page is no longer maintained.
+
+---
+
 Examples of best practices for symbol values
 
 ## How many values to use?
