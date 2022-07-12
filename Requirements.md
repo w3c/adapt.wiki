@@ -1,3 +1,5 @@
+NOTE: we have published the requirements document in W3C as W3C Group Draft Note at: https://www.w3.org/TR/adapt-requirements/
+
 ## Aim
 This specification is designed to enable authors to add extra information about content, to enable personalisation for the individual user, including providing extra support and enabling new user agents for people with learning and cognitive disabilities.
 
