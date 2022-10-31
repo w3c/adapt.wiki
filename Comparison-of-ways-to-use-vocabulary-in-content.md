@@ -15,8 +15,7 @@ This relates to the issue [Does personalization semantics work as an ARIA module
 * [JavaScript Object](#9)
 * **[Dataset(s) (data-*)](#10) - shortlist item? removed from tpac **
 
-</div>
-
+Note that the [[Related-vocabularies]] page mentions [microformats](http://microformats.org/wiki/about) (which are distinct from microdata).
 
 ## <a name="1"></a>RDFa
 
