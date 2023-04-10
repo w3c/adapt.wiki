@@ -9,7 +9,7 @@ The [WAI-Adapt specifications](https://www.w3.org/WAI/adapt/) enable web authors
 * [simplification](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#simplification-explanation)
 * [distraction](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#distraction-explanation)
 
-In the process of defining the specification, comparisons were drawn between proposed attributes and existing specifications. These were loosely captured in a [wiki page here](https://github.com/w3c/adapt/wiki/Related-vocabularies). Following the FPWD publication and socializing the proposal, new questions were raised regarding the need for new attributes, and whether current or planned HTML attributes already delivered such benefits. [The WAI-Adapt Task Force](https://www.w3.org/WAI/APA/task-forces/adapt/) decided to undertake a detailed gap analysis, comparing the proposed WAI_Adapt attribute with any other markup that may be perceived delivering the same or similar benefit. 
+Comparisons between the proposed WAI-Adapt attributes and existing specifications are often heard in our work. Some of these were listed in this [wiki page](https://github.com/w3c/adapt/wiki/Related-vocabularies). Following the FPWD publication and socializing the proposal, new questions were raised regarding the need for new attributes, and whether current or planned HTML attributes already delivered such benefits. [The WAI-Adapt Task Force](https://www.w3.org/WAI/APA/task-forces/adapt/) decided to undertake a detailed gap analysis, comparing the proposed WAI_Adapt attribute with any other markup that may be perceived delivering the same or similar benefit. 
 
 This wiki page presents the gap analysis undertaken. 
 
@@ -37,7 +37,7 @@ Decision: The WAI-Adapt TF then memorializes its decision regarding the items co
 
 ### Microformat
 
-Microformats [1] 
+Microformats [1] are ....
 
 OVERLAP:
 * can express element-level semantics 
@@ -55,11 +55,16 @@ DELTA:
 
 ### @REL
 
+The rel attribute defines the relationship between a linked resource and the current document [1].
+
 OVERLAP:
 * can express element-level semantics 
 
+[1] https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/rel
 
 ### Autocomplete
+
+Autocomplete works in tandem with browsers and enables.... [1]
 
 DELTA:
 * autocomplete is only for form fields. WAI-Adapt can go on any element, not just form fields.
@@ -67,10 +72,17 @@ DELTA:
 OPEN QUESTIONS:
 * Can we ask WHATWG can we put autocomplete on more things? 
 
+[1] https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/autocomplete
+
 
 ### CSS Media Queries
 
+CSS Media Queries Media allow authors to conditionally apply styles.... 
+
+
 ### DPUB
+
+Definition....
 
 ## Conclusion
 
