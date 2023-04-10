@@ -1,0 +1,80 @@
+# Wiki Page: Gap Analysis Methodology
+
+## Introduction and Audience
+
+The [WAI-Adapt specifications](https://www.w3.org/WAI/adapt/) enable web authors to personalize how content is presented in order to meet their needs and preferences. A working draft of attributes proposed includes
+* [action](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#action-explanation)
+* [destination](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#destination-explanation)
+* [purpose](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#purpose-explanation)
+* [simplification](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#simplification-explanation)
+* [distraction](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#distraction-explanation)
+
+In the process of defining the specification, comparisons were drawn between proposed attributes and existing specifications. These were loosely captured in a [wiki page here](https://github.com/w3c/adapt/wiki/Related-vocabularies). Following the FPWD publication and socializing the proposal, new questions were raised regarding the need for new attributes, and whether current or planned HTML attributes already delivered such benefits. [The WAI-Adapt Task Force](https://www.w3.org/WAI/APA/task-forces/adapt/) decided to undertake a detailed gap analysis, comparing the proposed WAI_Adapt attribute with any other markup that may be perceived delivering the same or similar benefit. 
+
+This wiki page presents the gap analysis undertaken. 
+
+The target audience for this page is professionals who are responsible for evaluating organizational processes and identifying areas for improvement.
+
+## Methodology
+
+The gap analysis methodology is a useful tool for identifying the differences between two items. This technique involves comparing the current item (this item, from our proposed specification) with a reference item (that item, from another source) to identify similarities and differences. The analysis can be used to identify areas of overlap, and take decisions regarding whether current item's abilities exceed the reference item's.
+
+### Gap Analysis Table
+
+| This item | That item | Similarities | Delta |
+|-----------|-----------|--------------|-------|
+| Item A    | Item B    | Both are products | Item A is a physical product, while Item B is a digital product |
+| Process X | Process Y | Both involve customer interactions | Process X is manual, while Process Y is automated |
+| Attribute O | Attribute P | Both turn the element blue | P cannot turn a single letter blue; O enables more granular control |
+
+### Impact assessment and decision
+
+Impact assessment: Once the gap has been established, an impact assessment articulates the impact that the gap has on the user's experience. 
+
+Decision: The WAI-Adapt TF then memorializes its decision regarding the items compared.
+
+## Gap Analyses 
+
+### Microformat
+
+Microformats [1] 
+
+OVERLAP:
+* can express element-level semantics 
+* can express the types of semantics that we want to convey in WAI-Adapt
+* they are very flexible. 
+
+DELTA: 
+* no fixed versioning
+* downstream tooling like AT may need versioning
+* does not use semantic elements
+
+
+[1] https://github.com/w3c/adapt/wiki/Related-vocabularies
+[2] http://microformats.org/wiki/about
+
+### @REL
+
+OVERLAP:
+* can express element-level semantics 
+
+
+### Autocomplete
+
+DELTA:
+* autocomplete is only for form fields. WAI-Adapt can go on any element, not just form fields.
+
+OPEN QUESTIONS:
+* Can we ask WHATWG can we put autocomplete on more things? 
+
+
+### CSS Media Queries
+
+### DPUB
+
+## Conclusion
+
+Should WAI-Adapt decide to accept one of the existing alternatives, and do not pass a new specification, the TF should consider publishing a note advocating for these attributes being used in the ways intended by WAI-Adapt, as they assist people to personalize web sites in general, and particularly for people with certain types of disabilities. 
+
+
+
