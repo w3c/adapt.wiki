@@ -9,7 +9,7 @@ The [WAI-Adapt specifications](https://www.w3.org/WAI/adapt/) enable web authors
 * [simplification](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#simplification-explanation)
 * [distraction](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#distraction-explanation)
 
-Comparisons between the proposed WAI-Adapt attributes and existing specifications are often heard in our work. Some of these were listed in this [wiki page](https://github.com/w3c/adapt/wiki/Related-vocabularies). Following the FPWD publication and socializing the proposal, new questions were raised regarding the need for new attributes, and whether current or planned HTML attributes already delivered such benefits. [The WAI-Adapt Task Force](https://www.w3.org/WAI/APA/task-forces/adapt/) decided to undertake a detailed gap analysis, comparing the proposed WAI_Adapt attribute with any other markup that may be perceived delivering the same or similar benefit. 
+In our work at WAI-Adapt we often compare our proposals with existing specifications. Some of these were listed in this [wiki page](https://github.com/w3c/adapt/wiki/Related-vocabularies). Following the FPWD publication and socializing the proposal, new questions were raised regarding the need for new attributes, and whether current or planned HTML attributes already delivered such benefits. [The WAI-Adapt Task Force](https://www.w3.org/WAI/APA/task-forces/adapt/) decided to undertake a detailed gap analysis, comparing the proposed WAI_Adapt attribute with any other markup that may be perceived delivering the same or similar benefit. 
 
 This wiki page presents the gap analysis undertaken. 
 
