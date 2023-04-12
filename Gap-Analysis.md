@@ -116,7 +116,7 @@ OVERLAP:
 
 DELTA:
 * rel has many potential values which can deluge and confuse authors.
-* rel restricts which values can apply to which types of tags. For example, [external may not be used with the tag, <link>](https://html.spec.whatwg.org/multipage/links.html#link-type-external). 
+* rel restricts which values can apply to which types of tags. For example, [external may not be used with the link tag](https://html.spec.whatwg.org/multipage/links.html#link-type-external). 
 
 [1] https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/rel
 
