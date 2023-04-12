@@ -37,7 +37,7 @@ Decision: The WAI-Adapt TF then memorializes its decision regarding the items co
 
 ### Microformat
 
-Microformats [1] are ....
+Microformats are a set of defined HTML classes created to serve as consistent and descriptive metadata about an element, designating it as representing a certain type of data (such as contact information geographic coordinates, events, blog posts, products, recipes, etc.).[3] They allow software to process the information reliably by marking up the HTML with set classes such as [h-adr](http://microformats.org/wiki/microformats2#h-adr) for physical and postal addresses.
 
 OVERLAP:
 * can express element-level semantics 
@@ -46,19 +46,26 @@ OVERLAP:
 
 DELTA: 
 * no fixed versioning
+* relies on generic HTML 
 * downstream tooling like AT may need versioning
 * does not use semantic elements
 
 
 [1] https://github.com/w3c/adapt/wiki/Related-vocabularies
-[2] http://microformats.org/wiki/about
+[2] http://microformats.org/wiki/about, http://microformats.org/wiki/microformats2
+[3] https://en.wikipedia.org/wiki/Microformat
 
 ### @REL
 
-The rel attribute defines the relationship between a linked resource and the current document [1].
+The rel attribute defines the relationship between a linked resource and the current document [1]. 142 various values are sourced from the [IANA](https://www.iana.org/assignments/link-relations/link-relations.xhtml) registry defined by [RFC 8288](https://www.rfc-editor.org/rfc/rfc8288.html)listing 121 values at the time of this writing; the WHATWG HTML5 list of [link types](https://html.spec.whatwg.org/multipage/links.html#link-type-external) that lists 24; and the Microformats Wiki list of [existing rel values](https://microformats.org/wiki/existing-rel-values) that lists 39. 
+
 
 OVERLAP:
 * can express element-level semantics 
+
+DELTA:
+* rel has many potential values which can deluge and confuse authors.
+* rel restricts which values can apply to which types of tags. For example, [external may not be used with the tag, <link>](https://html.spec.whatwg.org/multipage/links.html#link-type-external). 
 
 [1] https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/rel
 
@@ -87,6 +94,10 @@ Definition....
 ## Conclusion
 
 Should WAI-Adapt decide to accept one of the existing alternatives, and do not pass a new specification, the TF should consider publishing a note advocating for these attributes being used in the ways intended by WAI-Adapt, as they assist people to personalize web sites in general, and particularly for people with certain types of disabilities. 
+
+## References
+
+[A] [Sample implementations](http://matatk.agrip.org.uk/personalization-semantics-explorations/module1-2020-01.html) of [action](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#action-explanation), [destination](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#destination-explanation) and [purpose](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#purpose-explanation)
 
 
 
