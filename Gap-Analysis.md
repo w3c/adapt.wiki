@@ -39,6 +39,53 @@ Decision: The WAI-Adapt TF then memorializes its decision regarding the items co
 
 Microformats are a set of defined HTML classes created to serve as consistent and descriptive metadata about an element, designating it as representing a certain type of data (such as contact information geographic coordinates, events, blog posts, products, recipes, etc.).[3] They allow software to process the information reliably by marking up the HTML with set classes such as [h-adr](http://microformats.org/wiki/microformats2#h-adr) for physical and postal addresses.
 
+The microformat [h-event](http://microformats.org/wiki/microformats2#h-event), formerly known as h-calendar, is a good example of the mature and rich semantics that microformats can provide. The [sample MDN markup](https://moz.com/blog/markup-events-hcalendar-microformat) shows this non-marked up event, 
+
+`<font color="#ff0000"><div>
+ <a href="http://www.wirelessfestival.co.uk/lineup/">Wireless 2010</a>
+ <img src="wireless.jpg" />World class acts playing across four stages - 
+ but Wireless is about so much more than just amazing music...
+ When: Saturday 3rd July, 12:00pm - 11:00pm
+ Where: Hyde Park, London
+ Category: Concert
+ <div></font>`
+
+Followed by this marked up with h-calendar,
+
+`<font color="#ff0000"><div class=”vevent”>
+ <a href=”http://www.wireless.co.uk/” class=”url summary”>Wireless 2010</a>
+ <img src=”wireless.jpg” class=”photo” />
+ <span class=”description”>World class acts playing across four stages - 
+ but Wireless is about so much more than just amazing music</span>
+ When:
+ <span class="dtstart">
+ July 3rd, 2:00PM<span class="value-title" title="2010-07-03T1200Z00"></span>
+ </span>-
+ <span class="dtend">
+ ~11:00PM<span class="value-title" title="2010-07-03T2300Z00"></span>
+ </span>
+ Where:
+ <div class="location vcard">
+ <span class="fn org">Hyde Park</span>,
+ <span class="adr">
+ <span class="street-address">Hyde Park</span>,
+ <span class="locality">Paddington</span>,
+ <span class="region">London</span>
+ </span>
+ <span class="geo">
+ <span class="latitude">
+ <span class="value-title" title="51.50716" ></span>
+ </span>
+ <span class="longitude">
+ <span class="value-title" title="-0.17066"></span>
+ </span>
+ </span>
+ </div>
+ Category: <span class="category">Concert</span>
+ </div></font>`
+
+Google on the other hand recommends [JSON-LD](https://developers.google.com/search/docs/appearance/structured-data/event) for the same effect. 
+
 OVERLAP:
 * can express element-level semantics 
 * can express the types of semantics that we want to convey in WAI-Adapt
@@ -57,7 +104,11 @@ DELTA:
 
 ### @REL
 
-The rel attribute defines the relationship between a linked resource and the current document [1]. 142 various values are sourced from the [IANA](https://www.iana.org/assignments/link-relations/link-relations.xhtml) registry defined by [RFC 8288](https://www.rfc-editor.org/rfc/rfc8288.html)listing 121 values at the time of this writing; the WHATWG HTML5 list of [link types](https://html.spec.whatwg.org/multipage/links.html#link-type-external) that lists 24; and the Microformats Wiki list of [existing rel values](https://microformats.org/wiki/existing-rel-values) that lists 39. 
+The rel attribute defines the relationship between a linked resource and the current document [1]. 142 various values are sourced from the [IANA](https://www.iana.org/assignments/link-relations/link-relations.xhtml) registry defined by [RFC 8288](https://www.rfc-editor.org/rfc/rfc8288.html) listing 121 values at the time of this writing; the WHATWG HTML5 list of [link types](https://html.spec.whatwg.org/multipage/links.html#link-type-external) that lists 24; and the Microformats Wiki list of [existing rel values](https://microformats.org/wiki/existing-rel-values) that lists 39. 33 of the values are listed on more than one of these sources. These 33 are  alternate, appendix, author, bookmark, canonical, chapter, contents, copyright, dns-prefetch, external, glossary, help, icon, license, manifest, modulepreload, next, nofollow, noopener, noreferrer, opener, pingback, preconnect, prefetch, preload, prev, previous, search, section, start, stylesheet, subsection, tag. 
+
+[The rel attribute 'help' ](https://html.spec.whatwg.org/multipage/links.html#link-type-help) is provided with the following example, 
+
+`<p><label> Topic: <input name=topic> <a href="help/topic.html" rel="help">(Help)</a></label></p>`
 
 
 OVERLAP:
