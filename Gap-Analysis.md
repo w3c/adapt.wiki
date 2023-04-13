@@ -39,18 +39,7 @@ Decision: The WAI-Adapt TF then memorializes its decision regarding the items co
 
 Microformats are a set of defined HTML classes created to serve as consistent and descriptive metadata about an element, designating it as representing a certain type of data (such as contact information geographic coordinates, events, blog posts, products, recipes, etc.).[3] They allow software to process the information reliably by marking up the HTML with set classes such as [h-adr](http://microformats.org/wiki/microformats2#h-adr) for physical and postal addresses.
 
-The microformat [h-event](http://microformats.org/wiki/microformats2#h-event), formerly known as h-calendar, is a good example of the mature and rich semantics that microformats can provide. The [sample MDN markup](https://moz.com/blog/markup-events-hcalendar-microformat) shows this non-marked up event, 
-
-`< font color="#ff0000">< div>
- <a href="http://www.wirelessfestival.co.uk/lineup/">Wireless 2010</a>
- <img src="wireless.jpg" />World class acts playing across four stages - 
- but Wireless is about so much more than just amazing music...
- When: Saturday 3rd July, 12:00pm - 11:00pm
- Where: Hyde Park, London
- Category: Concert
- < div>< /font>`
-
-... marked up as follows with h-calendar [11]. 
+The microformat [h-event](http://microformats.org/wiki/microformats2#h-event), formerly known as h-calendar, is a good example of the mature and rich semantics that microformats can provide. MDN shows a sample event, before and after [h-calendar markup](https://moz.com/blog/markup-events-hcalendar-microformat) [11]. 
 
 Google on the other hand recommends [JSON-LD](https://developers.google.com/search/docs/appearance/structured-data/event) for the same effect. 
 
@@ -72,7 +61,17 @@ DELTA:
 
 [3] https://en.wikipedia.org/wiki/Microformat
 
-[11] h-calendar markup sample:
+[11] h-calendar markup sample: Before, 
+`< font color="#ff0000">< div>
+ <a href="http://www.wirelessfestival.co.uk/lineup/">Wireless 2010</a>
+ <img src="wireless.jpg" />World class acts playing across four stages - 
+ but Wireless is about so much more than just amazing music...
+ When: Saturday 3rd July, 12:00pm - 11:00pm
+ Where: Hyde Park, London
+ Category: Concert
+ < div>< /font>`
+
+... marked up as follows with h-calendar,
 `< font color="#ff0000">< div class=”vevent”>
  <a href=”http://www.wireless.co.uk/” class=”url summary”>Wireless 2010</a>
  <img src=”wireless.jpg” class=”photo” />
