@@ -107,11 +107,19 @@ DELTA:
 
 ### @REL
 
-The rel attribute defines the relationship between a linked resource and the current document [4]. 142 various values are defined in the various sources [8], and this attribute is used on most web pages today[9]. 
+The rel attribute defines the relationship between a linked resource and the current document[4]. Rel can have an effect on <link>, <a>, <area> or <form>. Rel is used on most web pages today[9] in association with <link>. 
 
-[The rel attribute 'help' ](https://html.spec.whatwg.org/multipage/links.html#link-type-help) is provided with the following example, 
+WAI-Adapt's [destination](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#destination-explanation) is likewise intended to clarify the relationship between a linked resource and the current document. Destination currently proposes 21 attributes, of which 6 are listed as valid for rel such as about, contact, help, related, services and terms. [15]
 
-`<p><label> Topic: <input name=topic> <a href="help/topic.html" rel="help">(Help)</a></label></p>`
+
+Let's look at 'help' as it would be implemented with rel and Adapt. 
+
+Help, using rel [12] 
+`<label> Topic: <input name=topic> <a href="help/topic.html" rel="help">(Help)</a></label>`
+
+Help, using Adapt
+`<label> Topic: <input name=topic> <a href="help/topic.html" adapt-destination="help">(Help)</a></label>`
+
 
 
 OVERLAP:
@@ -126,6 +134,10 @@ DELTA:
 [8] There are three normative sources. #1, [IANA](https://www.iana.org/assignments/link-relations/link-relations.xhtml) registry defined by [RFC 8288](https://www.rfc-editor.org/rfc/rfc8288.html) listing 121 values at the time of this writing; #2 the WHATWG HTML5 list of [link types](https://html.spec.whatwg.org/multipage/links.html#link-type-external) that lists 24; and #3 the Microformats Wiki list of [existing rel values](https://microformats.org/wiki/existing-rel-values) that lists 39. 33 of the values are listed on more than one of these sources. These 33 are  alternate, appendix, author, bookmark, canonical, chapter, contents, copyright, dns-prefetch, external, glossary, help, icon, license, manifest, modulepreload, next, nofollow, noopener, noreferrer, opener, pingback, preconnect, prefetch, preload, prev, previous, search, section, start, stylesheet, subsection, tag. 
 
 [9] [Web Almanac Survey 2022](https://almanac.httparchive.org/en/2022/markup#fig-15) reports 98% of pages have a rel attribute. A cursory examination of three [top sites](https://www.similarweb.com/top-websites/) shows the following rel tags in use: alternate, apple-touch-icon, canonical, dns-prefetch, noopener noreferrer, noopener, preload, publisher, search, shortcut icon, stylesheet. Note that neither "publisher" nor "shortcut icon" appear on any of the lists. 
+
+[12] https://html.spec.whatwg.org/multipage/links.html#link-type-help
+
+[15] With minor adjustments: 'service' and 'terms-of-service' are defined for rel.
 
 ### Autocomplete
 
