@@ -67,8 +67,11 @@ DELTA:
 
 
 [1] https://github.com/w3c/adapt/wiki/Related-vocabularies
+
 [2] http://microformats.org/wiki/about, http://microformats.org/wiki/microformats2
+
 [3] https://en.wikipedia.org/wiki/Microformat
+
 [11] h-calendar markup sample:
 `< font color="#ff0000">< div class=”vevent”>
  <a href=”http://www.wireless.co.uk/” class=”url summary”>Wireless 2010</a>
