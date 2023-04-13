@@ -50,7 +50,7 @@ OVERLAP:
 
 DELTA: 
 * no fixed versioning
-* relies on generic HTML 
+* relies on overloading the 'class' attribute. 
 * downstream tooling like AT may need versioning
 * does not use semantic elements
 
