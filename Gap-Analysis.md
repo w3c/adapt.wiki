@@ -41,48 +41,16 @@ Microformats are a set of defined HTML classes created to serve as consistent an
 
 The microformat [h-event](http://microformats.org/wiki/microformats2#h-event), formerly known as h-calendar, is a good example of the mature and rich semantics that microformats can provide. The [sample MDN markup](https://moz.com/blog/markup-events-hcalendar-microformat) shows this non-marked up event, 
 
-`\<font color="#ff0000">\<div>
- \<a href="http://www.wirelessfestival.co.uk/lineup/">Wireless 2010\</a>
- \<img src="wireless.jpg" />World class acts playing across four stages - 
+`< font color="#ff0000">< div>
+ <a href="http://www.wirelessfestival.co.uk/lineup/">Wireless 2010</a>
+ <img src="wireless.jpg" />World class acts playing across four stages - 
  but Wireless is about so much more than just amazing music...
  When: Saturday 3rd July, 12:00pm - 11:00pm
  Where: Hyde Park, London
  Category: Concert
- \<div>\</font>`
+ < div>< /font>`
 
-Followed by this marked up with h-calendar,
-
-`\<font color="#ff0000">\<div class=”vevent”>
- \<a href=”http://www.wireless.co.uk/” class=”url summary”>Wireless 2010\</a>
- \<img src=”wireless.jpg” class=”photo” />
- \<span class=”description”>World class acts playing across four stages - 
- but Wireless is about so much more than just amazing music\</span>
- When:
- \<span class="dtstart">
- July 3rd, 2:00PM\<span class="value-title" title="2010-07-03T1200Z00">\</span>
- \</span>-
- \<span class="dtend">
- ~11:00PM\<span class="value-title" title="2010-07-03T2300Z00">\</span>
- \</span>
- Where:
- \<div class="location vcard">
- \<span class="fn org">Hyde Park\</span>,
- \<span class="adr">
- \<span class="street-address">Hyde Park\</span>,
- \<span class="locality">Paddington\</span>,
- \<span class="region">London\</span>
- \</span>
- \<span class="geo">
- \<span class="latitude">
- \<span class="value-title" title="51.50716" >\</span>
- \</span>
- \<span class="longitude">
- \<span class="value-title" title="-0.17066">\</span>
- \</span>
- \</span>
- \</div>
- Category: \<span class="category">Concert\</span>
- \</div>\</font>`
+... marked up as follows with h-calendar [11]. 
 
 Google on the other hand recommends [JSON-LD](https://developers.google.com/search/docs/appearance/structured-data/event) for the same effect. 
 
@@ -101,14 +69,47 @@ DELTA:
 [1] https://github.com/w3c/adapt/wiki/Related-vocabularies
 [2] http://microformats.org/wiki/about, http://microformats.org/wiki/microformats2
 [3] https://en.wikipedia.org/wiki/Microformat
+[11] h-calendar markup sample:
+`< font color="#ff0000">< div class=”vevent”>
+ <a href=”http://www.wireless.co.uk/” class=”url summary”>Wireless 2010</a>
+ <img src=”wireless.jpg” class=”photo” />
+ < span class=”description”>World class acts playing across four stages - 
+ but Wireless is about so much more than just amazing music< /span>
+ When:
+ < span class="dtstart">
+ July 3rd, 2:00PM\<span class="value-title" title="2010-07-03T1200Z00">< /span>
+ < /span>-
+ < span class="dtend">
+ ~11:00PM< span class="value-title" title="2010-07-03T2300Z00">< /span>
+ < /span>
+ Where:
+ < div class="location vcard">
+ < span class="fn org">Hyde Park< /span>,
+ < span class="adr">
+ < span class="street-address">Hyde Park< /span>,
+ < span class="locality">Paddington< /span>,
+ < span class="region">London< /span>
+ < /span>
+ < span class="geo">
+ < span class="latitude">
+ < span class="value-title" title="51.50716" >< /span>
+ < /span>
+ < span class="longitude">
+ < span class="value-title" title="-0.17066">< /span>
+ < /span>
+ < /span>
+ < /div>
+ Category: \<span class="category">Concert< /span>
+ < /div>< /font>`
+
 
 ### @REL
 
-The rel attribute defines the relationship between a linked resource and the current document [1]. 142 various values are defined in the various sources [8], and this attribute is used on most web pages today[9]. 
+The rel attribute defines the relationship between a linked resource and the current document [4]. 142 various values are defined in the various sources [8], and this attribute is used on most web pages today[9]. 
 
 [The rel attribute 'help' ](https://html.spec.whatwg.org/multipage/links.html#link-type-help) is provided with the following example, 
 
-`\<p>\<label> Topic: \<input name=topic> \<a href="help/topic.html" rel="help">(Help)\</a>\</label>\</p>`
+`<p><label> Topic: <input name=topic> <a href="help/topic.html" rel="help">(Help)</a></label></p>`
 
 
 OVERLAP:
@@ -118,13 +119,15 @@ DELTA:
 * rel has many potential values which can deluge and confuse authors.
 * rel restricts which values can apply to which types of tags. For example, [external may not be used with the link tag](https://html.spec.whatwg.org/multipage/links.html#link-type-external). 
 
-[1] https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/rel
+[4] https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/rel
+
 [8] There are three normative sources. #1, [IANA](https://www.iana.org/assignments/link-relations/link-relations.xhtml) registry defined by [RFC 8288](https://www.rfc-editor.org/rfc/rfc8288.html) listing 121 values at the time of this writing; #2 the WHATWG HTML5 list of [link types](https://html.spec.whatwg.org/multipage/links.html#link-type-external) that lists 24; and #3 the Microformats Wiki list of [existing rel values](https://microformats.org/wiki/existing-rel-values) that lists 39. 33 of the values are listed on more than one of these sources. These 33 are  alternate, appendix, author, bookmark, canonical, chapter, contents, copyright, dns-prefetch, external, glossary, help, icon, license, manifest, modulepreload, next, nofollow, noopener, noreferrer, opener, pingback, preconnect, prefetch, preload, prev, previous, search, section, start, stylesheet, subsection, tag. 
+
 [9] [Web Almanac Survey 2022](https://almanac.httparchive.org/en/2022/markup#fig-15) reports 98% of pages have a rel attribute. A cursory examination of three [top sites](https://www.similarweb.com/top-websites/) shows the following rel tags in use: alternate, apple-touch-icon, canonical, dns-prefetch, noopener noreferrer, noopener, preload, publisher, search, shortcut icon, stylesheet. Note that neither "publisher" nor "shortcut icon" appear on any of the lists. 
 
 ### Autocomplete
 
-Autocomplete works in tandem with browsers and enables.... [1]
+Autocomplete works in tandem with browsers and enables.... [10]
 
 DELTA:
 * autocomplete is only for form fields. WAI-Adapt can go on any element, not just form fields.
@@ -132,7 +135,7 @@ DELTA:
 OPEN QUESTIONS:
 * Can we ask WHATWG can we put autocomplete on more things? 
 
-[1] https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/autocomplete
+[10] https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/autocomplete
 
 
 ### CSS Media Queries
