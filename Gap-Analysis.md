@@ -104,7 +104,7 @@ DELTA:
 
 ### @REL
 
-The rel attribute defines the relationship between a linked resource and the current document [1]. 142 various values are sourced from the [IANA](https://www.iana.org/assignments/link-relations/link-relations.xhtml) registry defined by [RFC 8288](https://www.rfc-editor.org/rfc/rfc8288.html) listing 121 values at the time of this writing; the WHATWG HTML5 list of [link types](https://html.spec.whatwg.org/multipage/links.html#link-type-external) that lists 24; and the Microformats Wiki list of [existing rel values](https://microformats.org/wiki/existing-rel-values) that lists 39. 33 of the values are listed on more than one of these sources. These 33 are  alternate, appendix, author, bookmark, canonical, chapter, contents, copyright, dns-prefetch, external, glossary, help, icon, license, manifest, modulepreload, next, nofollow, noopener, noreferrer, opener, pingback, preconnect, prefetch, preload, prev, previous, search, section, start, stylesheet, subsection, tag. 
+The rel attribute defines the relationship between a linked resource and the current document [1]. 142 various values are defined in the various sources [8], and this attribute is used on most web pages today[9]. 
 
 [The rel attribute 'help' ](https://html.spec.whatwg.org/multipage/links.html#link-type-help) is provided with the following example, 
 
@@ -119,6 +119,8 @@ DELTA:
 * rel restricts which values can apply to which types of tags. For example, [external may not be used with the link tag](https://html.spec.whatwg.org/multipage/links.html#link-type-external). 
 
 [1] https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/rel
+[8] There are three normative sources. #1, [IANA](https://www.iana.org/assignments/link-relations/link-relations.xhtml) registry defined by [RFC 8288](https://www.rfc-editor.org/rfc/rfc8288.html) listing 121 values at the time of this writing; #2 the WHATWG HTML5 list of [link types](https://html.spec.whatwg.org/multipage/links.html#link-type-external) that lists 24; and #3 the Microformats Wiki list of [existing rel values](https://microformats.org/wiki/existing-rel-values) that lists 39. 33 of the values are listed on more than one of these sources. These 33 are  alternate, appendix, author, bookmark, canonical, chapter, contents, copyright, dns-prefetch, external, glossary, help, icon, license, manifest, modulepreload, next, nofollow, noopener, noreferrer, opener, pingback, preconnect, prefetch, preload, prev, previous, search, section, start, stylesheet, subsection, tag. 
+[9] [Web Almanac Survey 2022](https://almanac.httparchive.org/en/2022/markup#fig-15) reports 98% of pages have a rel attribute. A cursory examination of three [top sites](https://www.similarweb.com/top-websites/) shows the following rel tags in use: alternate, apple-touch-icon, canonical, dns-prefetch, noopener noreferrer, noopener, preload, publisher, search, shortcut icon, stylesheet. Note that neither "publisher" nor "shortcut icon" appear on any of the lists. 
 
 ### Autocomplete
 
