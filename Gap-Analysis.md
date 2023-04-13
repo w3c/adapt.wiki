@@ -127,6 +127,7 @@ OVERLAP:
 
 DELTA:
 * rel has many potential values which can deluge and confuse authors.
+* Adapt ensures that the same approach that rel partially embodies is brought to bear on other interactive widgets that beg similar enrichment to assist users, such as buttons.
 * rel restricts which values can apply to which types of tags. For example, [external may not be used with the link tag](https://html.spec.whatwg.org/multipage/links.html#link-type-external). 
 
 [4] https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/rel
