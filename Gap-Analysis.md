@@ -107,7 +107,7 @@ DELTA:
 
 ### @REL
 
-The rel attribute defines the relationship between a linked resource and the current document[4]. Rel can have an effect on <link>, <a>, <area> or <form>. Rel is used on most web pages today[9] in association with <link>. 
+The rel attribute defines the relationship between a linked resource and the current document[4]. Rel can have an effect on < link>, < a>, < area> or < form>. Rel is used on most web pages today[9] in association with < link>. 
 
 WAI-Adapt's [destination](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#destination-explanation) is likewise intended to clarify the relationship between a linked resource and the current document. Destination currently proposes 21 attributes, of which 6 are listed as valid for rel such as about, contact, help, related, services and terms. [15]
 
