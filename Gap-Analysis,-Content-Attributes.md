@@ -87,13 +87,13 @@ DELTA:
 
 The HTML autocomplete attribute lets web developers specify what (if any) permission the user agent has to provide automated assistance in filling out form field values, as well as guidance to the browser as to the type of information expected in the field. [5]. Browsers call this feature 'autofill', and their implementations differ slightly [6]. The autocomplete attribute is available on < input> elements that take a text or numeric value as input, < textarea>, < select>, and < form>. The user-agent then populates the field with pre-configured or past values entered by the user. For instance, a browser might let the user save their name, address, phone number, and email addresses for autocomplete purposes. If an <input>, <select> or <textarea> element has no autocomplete attribute, then browsers use the autocomplete attribute of the element's form owner, which is either the <form> element that the element is a descendant of, or the <form> whose id is specified by the form attribute of the element.
 
+WAI-Adapt's [purpose](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#description-1) used autocomplete values as the basis for defining its values, and includes all major autofill values such as 'address-line-1', "address-level1", and so on.
 
 DELTA:
 * autocomplete is only for form fields. WAI-Adapt can go on any element, not just form fields.
 
 OPEN QUESTIONS:
 * Can we ask WHATWG can we put autocomplete on more things? 
-
 
 
 ### CSS Media Queries
