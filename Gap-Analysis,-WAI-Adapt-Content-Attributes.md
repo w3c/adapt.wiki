@@ -59,7 +59,6 @@ DELTA:
 IMPACT ASSESSMENT:
 The lack of veresioning, or a normative microformats specification, is a show-stopper for WAI-Adapt. W3C only publishes normative specifications.
 
-
 ### @REL
 
 The @rel attribute defines the relationship between the current document and a linked resource [4]. @Rel can have an effect on < link>, < a>, < area> or < form>. @Rel is used on most web pages today in association with < link>[9][10]. 
@@ -87,6 +86,8 @@ DELTA:
 
 The HTML autocomplete attribute lets web developers specify what (if any) permission the user agent has to provide automated assistance in filling out form field values, as well as guidance to the browser as to the type of information expected in the field. [5]. Browsers call this feature 'autofill', and their implementations differ slightly [6]. The autocomplete attribute is available on < input> elements that take a text or numeric value as input, < textarea>, < select>, and < form>. The user-agent then populates the field with pre-configured or past values entered by the user. For instance, a browser might let the user save their name, address, phone number, and email addresses for autocomplete purposes. If an <input>, <select> or <textarea> element has no autocomplete attribute, then browsers use the autocomplete attribute of the element's form owner, which is either the <form> element that the element is a descendant of, or the <form> whose id is specified by the form attribute of the element.
 
+
+OVERLAP:
 WAI-Adapt's [purpose](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#description-1) used autocomplete values as the basis for defining its values, and includes all major autofill values such as 'address-line-1', "address-level1", and so on.
 
 DELTA:
@@ -95,10 +96,17 @@ DELTA:
 OPEN QUESTIONS:
 * Can we ask WHATWG can we put autocomplete on more things? 
 
-
 ### CSS Media Queries
 
-CSS Media Queries Media allow authors to conditionally apply styles.... 
+HTML provides the semantic structure of web content, while CSS controls the presentation of that content. One powerful feature of CSS is media queries, which allow designers to modify the presentation of content based on specific conditions, such as screen size or device orientation. By using media queries, designers can create responsive web designs that adapt to different viewing contexts.
+
+WAI-Adapt's [simplification](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#description-2) attribute differentiates between critical features and less important features for user interface simplification. This facilitates simplified interfaces that emphasize critical features by offering fewer options. Adaptations can be based on personalization settings. 
+
+OVERLAP:
+The fact that simplification results in less information presented on screen has seemed, to some people, similar to the use of media-queries to present less information on smaller screens and more limited devices. 
+
+DELTA:
+WAI-Adapt attributes are typically used to provide additional information for adaptive technology, while CSS media queries are used to adapt the visual presentation of the content based on the viewing context.
 
 ### DPUB
 
