@@ -88,6 +88,7 @@ The HTML autocomplete attribute lets web developers specify what (if any) permis
 
 
 OVERLAP:
+
 WAI-Adapt's [purpose](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#description-1) used autocomplete values as the basis for defining its values, and includes all major autofill values such as 'address-line-1', "address-level1", and so on.
 
 DELTA:
