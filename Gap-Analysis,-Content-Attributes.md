@@ -60,7 +60,7 @@ The lack of veresioning, or a normative microformats specification, is a show-st
 
 ### @REL
 
-The rel attribute defines the relationship between a linked resource and the current document[4]. Rel can have an effect on < link>, < a>, < area> or < form>. Rel is used on most web pages today[9] in association with < link>. 
+The rel attribute defines the relationship between the current document and a linked resource [4]. Rel can have an effect on < link>, < a>, < area> or < form>. Rel is used on most web pages today in association with < link>[9][10]. 
 
 WAI-Adapt's [destination](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#destination-explanation) is likewise intended to clarify the relationship between a linked resource and the current document. Destination currently proposes 21 attributes, of which 6 are listed as valid for rel such as about, contact, help, related, services and terms. [15]
 
@@ -120,7 +120,9 @@ Should WAI-Adapt decide to accept one of the existing alternatives, and do not p
 
 [8] There are three normative sources. #1, [IANA](https://www.iana.org/assignments/link-relations/link-relations.xhtml) registry defined by [RFC 8288](https://www.rfc-editor.org/rfc/rfc8288.html) listing 121 values at the time of this writing; #2 the WHATWG HTML5 list of [link types](https://html.spec.whatwg.org/multipage/links.html#link-type-external) that lists 24; and #3 the Microformats Wiki list of [existing rel values](https://microformats.org/wiki/existing-rel-values) that lists 39. 33 of the values are listed on more than one of these sources. These 33 are  alternate, appendix, author, bookmark, canonical, chapter, contents, copyright, dns-prefetch, external, glossary, help, icon, license, manifest, modulepreload, next, nofollow, noopener, noreferrer, opener, pingback, preconnect, prefetch, preload, prev, previous, search, section, start, stylesheet, subsection, tag. 
 
-[9] [Web Almanac Survey 2022](https://almanac.httparchive.org/en/2022/markup#fig-15) reports 98% of pages have a rel attribute. A cursory examination of three [top sites](https://www.similarweb.com/top-websites/) shows the following rel tags in use: alternate, apple-touch-icon, canonical, dns-prefetch, noopener noreferrer, noopener, preload, publisher, search, shortcut icon, stylesheet. Note that neither "publisher" nor "shortcut icon" appear on any of the lists. 
+[9] [Web Almanac Survey 2022](https://almanac.httparchive.org/en/2022/markup#fig-15) reports 98% of pages have a rel attribute. The results show that 7.8 out of 7.9 million mobile pages (98%) contain the rel attribute. And of the 12.6 billion attributes seen in total, 0.2 billion (2%) are the rel attribute. 
+
+[10] A cursory examination of three [top websites](https://www.similarweb.com/top-websites/) shows the following rel tags in use: alternate, apple-touch-icon, canonical, dns-prefetch, noopener noreferrer, noopener, preload, publisher, search, shortcut icon, stylesheet. Note that neither "publisher" nor "shortcut icon" appear on any of the lists. 
 
 [10] https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/autocomplete
 
