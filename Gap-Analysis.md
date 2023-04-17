@@ -9,17 +9,19 @@ The [WAI-Adapt specifications](https://www.w3.org/WAI/adapt/) enable web authors
 * [simplification](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#simplification-explanation)
 * [distraction](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#distraction-explanation)
 
-In our work at WAI-Adapt we often compare our proposals with existing specifications. Some of these were listed in this [wiki page](https://github.com/w3c/adapt/wiki/Related-vocabularies). Following the FPWD publication and socializing the proposal, new questions were raised regarding the need for new attributes, and whether current or planned HTML attributes already delivered such benefits. [The WAI-Adapt Task Force](https://www.w3.org/WAI/APA/task-forces/adapt/) decided to undertake a detailed gap analysis, comparing the proposed WAI_Adapt attribute with any other markup that may be perceived delivering the same or similar benefit. 
+In our work at WAI-Adapt we often compare our proposals with existing specifications. Some of these were listed in this [wiki page](https://github.com/w3c/adapt/wiki/Related-vocabularies). Following the FPWD publication and socializing the proposal, new questions were raised regarding our justification for standardizing new attributes. Similar questions asked whether there already existed current or planned HTML attributes that meet the needs we have identified. Several attributes and standards were pointed to, that seemed similar to the new WAI-Adapt proposals. 
 
-This wiki page presents the gap analysis undertaken. 
+[The WAI-Adapt Task Force](https://www.w3.org/WAI/APA/task-forces/adapt/) decided to undertake a detailed gap analysis, comparing the proposed WAI_Adapt attribute with any other markup that may be perceived delivering the same or similar benefit. This wiki page presents the gap analysis undertaken. 
 
-The target audience for this page is professionals who are responsible for evaluating organizational processes and identifying areas for improvement.
+The target audience for this page is professionals who are responsible for evaluating organizational processes and identifying areas for improvement. If you wish to get involved, see below.
 
 ## Methodology
 
-The gap analysis methodology is a useful tool for identifying the differences between two items. This technique involves comparing the current item (this item, from our proposed specification) with a reference item (that item, from another source) to identify similarities and differences. The analysis can be used to identify areas of overlap, and take decisions regarding whether current item's abilities exceed the reference item's.
+Gap analysis is a method of inquiry useful for identifying the differences between two items. The technique involves comparing a current item ('this' item, from our proposed specification) with a reference item ('that' item, from another source) and spelling out both similarities and differences. The group can then review the gap analysis, the identified areas of overlap between 'this' and 'that', and take decisions regarding the adoption of the item under analysis.
 
 ### Gap Analysis Table
+
+A sample gap analysis table:
 
 | This item | That item | Similarities | Delta |
 |-----------|-----------|--------------|-------|
@@ -37,16 +39,14 @@ Decision: The WAI-Adapt TF then memorializes its decision regarding the items co
 
 ### Microformat
 
-Microformats are a set of defined HTML classes created to serve as consistent and descriptive metadata about an element, designating it as representing a certain type of data (such as contact information geographic coordinates, events, blog posts, products, recipes, etc.).[3] They allow software to process the information reliably by marking up the HTML with set classes such as [h-adr](http://microformats.org/wiki/microformats2#h-adr) for physical and postal addresses.
-
-The microformat [h-event](http://microformats.org/wiki/microformats2#h-event), formerly known as h-calendar, is a good example of the mature and rich semantics that microformats can provide. MDN shows a sample event, before and after [h-calendar markup](https://moz.com/blog/markup-events-hcalendar-microformat) [11]. 
+Microformats are a set of defined HTML classes created to serve as consistent and descriptive metadata about an element, designating it as representing a certain type of data (such as contact information, geographic coordinates, events, blog posts, products, recipes, etc.).[3] They allow software to process the information reliably by marking up the HTML with set classes such as [h-event](http://microformats.org/wiki/microformats2#h-event) for event information. H-event, formerly known as h-calendar, is a good example of the mature and rich semantics that microformats can provide. MDN shows a sample event, before and after [h-calendar markup](https://moz.com/blog/markup-events-hcalendar-microformat) [11]. 
 
 Google on the other hand recommends [JSON-LD](https://developers.google.com/search/docs/appearance/structured-data/event) for the same effect. 
 
 OVERLAP:
 * can express element-level semantics 
 * can express the types of semantics that we want to convey in WAI-Adapt
-* they are very flexible. 
+* very flexible. 
 
 DELTA: 
 * no fixed versioning
@@ -54,12 +54,75 @@ DELTA:
 * downstream tooling like AT may need versioning
 * does not use semantic elements
 
+IMPACT ASSESSMENT:
+The lack of veresioning, or a normative microformats specification, is a show-stopper for WAI-Adapt. W3C only publishes normative specifications.
+
+
+### @REL
+
+The rel attribute defines the relationship between a linked resource and the current document[4]. Rel can have an effect on < link>, < a>, < area> or < form>. Rel is used on most web pages today[9] in association with < link>. 
+
+WAI-Adapt's [destination](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#destination-explanation) is likewise intended to clarify the relationship between a linked resource and the current document. Destination currently proposes 21 attributes, of which 6 are listed as valid for rel such as about, contact, help, related, services and terms. [15]
+
+
+Let's look at 'help' as it would be implemented with rel and Adapt. 
+
+Help, using rel [12] 
+`<label> Topic: <input name=topic> <a href="help/topic.html" rel="help">(Help)</a></label>`
+
+Help, using Adapt
+`<label> Topic: <input name=topic> <a href="help/topic.html" adapt-destination="help">(Help)</a></label>`
+
+
+
+OVERLAP:
+* can express element-level semantics 
+
+DELTA:
+* rel has many potential values which can deluge and confuse authors.
+* Adapt ensures that the same approach that rel partially embodies is brought to bear on other interactive widgets that beg similar enrichment to assist users, such as buttons.
+* rel restricts which values can apply to which types of tags. For example, [external may not be used with the link tag](https://html.spec.whatwg.org/multipage/links.html#link-type-external). 
+
+
+### Autocomplete
+
+Autocomplete works in tandem with browsers and enables.... [10]
+
+DELTA:
+* autocomplete is only for form fields. WAI-Adapt can go on any element, not just form fields.
+
+OPEN QUESTIONS:
+* Can we ask WHATWG can we put autocomplete on more things? 
+
+
+
+### CSS Media Queries
+
+CSS Media Queries Media allow authors to conditionally apply styles.... 
+
+### DPUB
+
+Definition....
+
+## Conclusion
+
+Should WAI-Adapt decide to accept one of the existing alternatives, and do not pass a new specification, the TF should consider publishing a note advocating for these attributes being used in the ways intended by WAI-Adapt, as they assist people to personalize web sites in general, and particularly for people with certain types of disabilities. 
+
+## References
 
 [1] https://github.com/w3c/adapt/wiki/Related-vocabularies
 
 [2] http://microformats.org/wiki/about, http://microformats.org/wiki/microformats2
 
 [3] https://en.wikipedia.org/wiki/Microformat
+
+[4] https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/rel
+
+[8] There are three normative sources. #1, [IANA](https://www.iana.org/assignments/link-relations/link-relations.xhtml) registry defined by [RFC 8288](https://www.rfc-editor.org/rfc/rfc8288.html) listing 121 values at the time of this writing; #2 the WHATWG HTML5 list of [link types](https://html.spec.whatwg.org/multipage/links.html#link-type-external) that lists 24; and #3 the Microformats Wiki list of [existing rel values](https://microformats.org/wiki/existing-rel-values) that lists 39. 33 of the values are listed on more than one of these sources. These 33 are  alternate, appendix, author, bookmark, canonical, chapter, contents, copyright, dns-prefetch, external, glossary, help, icon, license, manifest, modulepreload, next, nofollow, noopener, noreferrer, opener, pingback, preconnect, prefetch, preload, prev, previous, search, section, start, stylesheet, subsection, tag. 
+
+[9] [Web Almanac Survey 2022](https://almanac.httparchive.org/en/2022/markup#fig-15) reports 98% of pages have a rel attribute. A cursory examination of three [top sites](https://www.similarweb.com/top-websites/) shows the following rel tags in use: alternate, apple-touch-icon, canonical, dns-prefetch, noopener noreferrer, noopener, preload, publisher, search, shortcut icon, stylesheet. Note that neither "publisher" nor "shortcut icon" appear on any of the lists. 
+
+[10] https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/autocomplete
 
 [11] h-calendar markup sample: Before, 
 `< font color="#ff0000">< div>
@@ -104,69 +167,10 @@ DELTA:
  Category: \<span class="category">Concert< /span>
  < /div>< /font>`
 
-
-### @REL
-
-The rel attribute defines the relationship between a linked resource and the current document[4]. Rel can have an effect on < link>, < a>, < area> or < form>. Rel is used on most web pages today[9] in association with < link>. 
-
-WAI-Adapt's [destination](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#destination-explanation) is likewise intended to clarify the relationship between a linked resource and the current document. Destination currently proposes 21 attributes, of which 6 are listed as valid for rel such as about, contact, help, related, services and terms. [15]
-
-
-Let's look at 'help' as it would be implemented with rel and Adapt. 
-
-Help, using rel [12] 
-`<label> Topic: <input name=topic> <a href="help/topic.html" rel="help">(Help)</a></label>`
-
-Help, using Adapt
-`<label> Topic: <input name=topic> <a href="help/topic.html" adapt-destination="help">(Help)</a></label>`
-
-
-
-OVERLAP:
-* can express element-level semantics 
-
-DELTA:
-* rel has many potential values which can deluge and confuse authors.
-* Adapt ensures that the same approach that rel partially embodies is brought to bear on other interactive widgets that beg similar enrichment to assist users, such as buttons.
-* rel restricts which values can apply to which types of tags. For example, [external may not be used with the link tag](https://html.spec.whatwg.org/multipage/links.html#link-type-external). 
-
-[4] https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/rel
-
-[8] There are three normative sources. #1, [IANA](https://www.iana.org/assignments/link-relations/link-relations.xhtml) registry defined by [RFC 8288](https://www.rfc-editor.org/rfc/rfc8288.html) listing 121 values at the time of this writing; #2 the WHATWG HTML5 list of [link types](https://html.spec.whatwg.org/multipage/links.html#link-type-external) that lists 24; and #3 the Microformats Wiki list of [existing rel values](https://microformats.org/wiki/existing-rel-values) that lists 39. 33 of the values are listed on more than one of these sources. These 33 are  alternate, appendix, author, bookmark, canonical, chapter, contents, copyright, dns-prefetch, external, glossary, help, icon, license, manifest, modulepreload, next, nofollow, noopener, noreferrer, opener, pingback, preconnect, prefetch, preload, prev, previous, search, section, start, stylesheet, subsection, tag. 
-
-[9] [Web Almanac Survey 2022](https://almanac.httparchive.org/en/2022/markup#fig-15) reports 98% of pages have a rel attribute. A cursory examination of three [top sites](https://www.similarweb.com/top-websites/) shows the following rel tags in use: alternate, apple-touch-icon, canonical, dns-prefetch, noopener noreferrer, noopener, preload, publisher, search, shortcut icon, stylesheet. Note that neither "publisher" nor "shortcut icon" appear on any of the lists. 
-
 [12] https://html.spec.whatwg.org/multipage/links.html#link-type-help
 
 [15] With minor adjustments: 'service' and 'terms-of-service' are defined for rel.
 
-### Autocomplete
-
-Autocomplete works in tandem with browsers and enables.... [10]
-
-DELTA:
-* autocomplete is only for form fields. WAI-Adapt can go on any element, not just form fields.
-
-OPEN QUESTIONS:
-* Can we ask WHATWG can we put autocomplete on more things? 
-
-[10] https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/autocomplete
-
-
-### CSS Media Queries
-
-CSS Media Queries Media allow authors to conditionally apply styles.... 
-
-
-### DPUB
-
-Definition....
-
-## Conclusion
-
-Should WAI-Adapt decide to accept one of the existing alternatives, and do not pass a new specification, the TF should consider publishing a note advocating for these attributes being used in the ways intended by WAI-Adapt, as they assist people to personalize web sites in general, and particularly for people with certain types of disabilities. 
-
-## References
 
 [A] [Sample implementations](http://matatk.agrip.org.uk/personalization-semantics-explorations/module1-2020-01.html) of [action](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#action-explanation), [destination](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#destination-explanation) and [purpose](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#purpose-explanation)
 
