@@ -41,7 +41,9 @@ Decision: The WAI-Adapt TF then memorializes its decision regarding the items co
 
 Microformats are a set of defined HTML classes created to serve as consistent and descriptive metadata about an element, designating it as representing a certain type of data (such as contact information, geographic coordinates, events, blog posts, products, recipes, etc.).[3] They allow software to process the information reliably by marking up the HTML with set classes such as [h-event](http://microformats.org/wiki/microformats2#h-event) for event information. H-event, formerly known as h-calendar, is a good example of the mature and rich semantics that microformats can provide. MDN shows a sample event, before and after [h-calendar markup](https://moz.com/blog/markup-events-hcalendar-microformat) [11]. 
 
-Google on the other hand recommends [JSON-LD](https://developers.google.com/search/docs/appearance/structured-data/event) for the same effect. 
+(Google on the other hand recommends [JSON-LD](https://developers.google.com/search/docs/appearance/structured-data/event) for the same effect.)
+
+WAI-Adapt's [purpose](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#description-1) values 'date-start', 'date-end', 'address-line-1' and so on are likewise intended to clarify the semantics of events.  
 
 OVERLAP:
 * can express element-level semantics 
@@ -60,19 +62,17 @@ The lack of veresioning, or a normative microformats specification, is a show-st
 
 ### @REL
 
-The rel attribute defines the relationship between the current document and a linked resource [4]. Rel can have an effect on < link>, < a>, < area> or < form>. Rel is used on most web pages today in association with < link>[9][10]. 
+The @rel attribute defines the relationship between the current document and a linked resource [4]. @Rel can have an effect on < link>, < a>, < area> or < form>. @Rel is used on most web pages today in association with < link>[9][10]. 
 
 WAI-Adapt's [destination](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#destination-explanation) is likewise intended to clarify the relationship between a linked resource and the current document. Destination currently proposes 21 attributes, of which 6 are listed as valid for rel such as about, contact, help, related, services and terms. [15]
 
+Let's look at 'help' as it would be implemented with Adapt as opposed to @rel. 
 
-Let's look at 'help' as it would be implemented with rel and Adapt. 
-
-Help, using rel [12] 
+Help, using @rel [12] 
 `<label> Topic: <input name=topic> <a href="help/topic.html" rel="help">(Help)</a></label>`
 
 Help, using Adapt
 `<label> Topic: <input name=topic> <a href="help/topic.html" adapt-destination="help">(Help)</a></label>`
-
 
 
 OVERLAP:
@@ -83,10 +83,10 @@ DELTA:
 * Adapt ensures that the same approach that rel partially embodies is brought to bear on other interactive widgets that beg similar enrichment to assist users, such as buttons.
 * rel restricts which values can apply to which types of tags. For example, [external may not be used with the link tag](https://html.spec.whatwg.org/multipage/links.html#link-type-external). 
 
-
 ### Autocomplete
 
-Autocomplete works in tandem with browsers and enables.... [10]
+The HTML autocomplete attribute lets web developers specify what (if any) permission the user agent has to provide automated assistance in filling out form field values, as well as guidance to the browser as to the type of information expected in the field. [5]. Browsers call this feature 'autofill', and their implementations differ slightly [6]. The autocomplete attribute is available on < input> elements that take a text or numeric value as input, < textarea>, < select>, and < form>. The user-agent then populates the field with pre-configured or past values entered by the user. For instance, a browser might let the user save their name, address, phone number, and email addresses for autocomplete purposes. If an <input>, <select> or <textarea> element has no autocomplete attribute, then browsers use the autocomplete attribute of the element's form owner, which is either the <form> element that the element is a descendant of, or the <form> whose id is specified by the form attribute of the element.
+
 
 DELTA:
 * autocomplete is only for form fields. WAI-Adapt can go on any element, not just form fields.
@@ -124,7 +124,9 @@ Should WAI-Adapt decide to accept one of the existing alternatives, and do not p
 
 [10] A cursory examination of three [top websites](https://www.similarweb.com/top-websites/) shows the following rel tags in use: alternate, apple-touch-icon, canonical, dns-prefetch, noopener noreferrer, noopener, preload, publisher, search, shortcut icon, stylesheet. Note that neither "publisher" nor "shortcut icon" appear on any of the lists. 
 
-[10] https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/autocomplete
+[5] https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/autocomplete
+
+[6] Different browsers implement the autocomplete feature in slightly different ways resulting in variations in user experience, autofill suggestions, and settings management. (a) Google Chrome https://support.google.com/chrome/answer/142893 (b) Mozilla Firefox https://support.mozilla.org/en-US/kb/control-whether-firefox-automatically-fills-forms (c) Apple Safari https://support.apple.com/guide/safari/autofill-ibrwa005/mac (d) Microsoft Edge https://support.microsoft.com/en-us/help/4468242/microsoft-edge-browsing-data-and-privacy-microsoft-privacy. 
 
 [11] h-calendar markup sample: Before, 
 `< font color="#ff0000">< div>
