@@ -8,8 +8,6 @@ In our work at WAI-Adapt we often compare our proposals with [related vocabulari
 
 [The WAI-Adapt Task Force](https://www.w3.org/WAI/APA/task-forces/adapt/) decided to undertake a detailed gap analysis, comparing proposed WAI_Adapt attributes with any other markup that may be perceived delivering the same or similar benefit. This wiki page presents the gap analysis undertaken. 
 
-The target audience for this page is professionals who are responsible for evaluating organizational processes and identifying areas for improvement. If you wish to get involved, see below.
-
 ## Methodology
 
 Gap analysis is a method of inquiry useful for identifying the differences between two items. The technique involves comparing a current item ('this' item, from our proposed specification) with a reference item ('that' item, from another source) and spelling out both similarities and differences. The group can then review the gap analysis, the identified areas of overlap between 'this' and 'that', and take decisions regarding the adoption of the item under analysis.
