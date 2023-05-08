@@ -6,7 +6,7 @@ The [WAI-Adapt specifications](https://www.w3.org/WAI/adapt/) enable web authors
 
 In our work at WAI-Adapt we often compare our proposals with [related vocabularies](https://github.com/w3c/adapt/wiki/Related-vocabularies). Publication of WAI-Adapt's First Public Working Draft resulted in greater exposure, with new questions raised regarding our justification for standardizing new attributes. Similar questions asked whether there already existed current or planned HTML attributes that meet the needs we have identified. Several attributes and standards were pointed to, that seemed similar to the new WAI-Adapt proposals. 
 
-[The WAI-Adapt Task Force](https://www.w3.org/WAI/APA/task-forces/adapt/) decided to undertake a detailed gap analysis, comparing the proposed WAI_Adapt attribute with any other markup that may be perceived delivering the same or similar benefit. This wiki page presents the gap analysis undertaken. 
+[The WAI-Adapt Task Force](https://www.w3.org/WAI/APA/task-forces/adapt/) decided to undertake a detailed gap analysis, comparing proposed WAI_Adapt attributes with any other markup that may be perceived delivering the same or similar benefit. This wiki page presents the gap analysis undertaken. 
 
 The target audience for this page is professionals who are responsible for evaluating organizational processes and identifying areas for improvement. If you wish to get involved, see below.
 
