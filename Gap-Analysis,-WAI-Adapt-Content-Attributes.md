@@ -50,7 +50,7 @@ DELTA:
 * does not use semantic elements
 
 IMPACT ASSESSMENT:
-The lack of veresioning, or a normative microformats specification, is a show-stopper for WAI-Adapt. W3C only publishes normative specifications.
+The lack of versioning, or a normative microformats specification, is a show-stopper for WAI-Adapt. W3C only publishes normative specifications.
 
 ### @REL
 
