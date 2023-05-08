@@ -34,7 +34,7 @@ Decision: The WAI-Adapt TF then memorializes its decision regarding the items co
 
 Microformats are a set of defined HTML classes created to serve as consistent and descriptive metadata about an element, designating it as representing a certain type of data (such as contact information, geographic coordinates, events, blog posts, products, recipes, etc.).[3] They allow software to process the information reliably by marking up the HTML with set classes such as [h-event](http://microformats.org/wiki/microformats2#h-event) for event information. H-event, formerly known as h-calendar, is a good example of the mature and rich semantics that microformats can provide. MDN shows a sample event, before and after [h-calendar markup](https://moz.com/blog/markup-events-hcalendar-microformat) [11]. 
 
-(Google on the other hand recommends [JSON-LD](https://developers.google.com/search/docs/appearance/structured-data/event) for the same effect.)
+(Google on the other hand recommends [JSON-LD](https://developers.google.com/search/docs/appearance/structured-data/event) for the same effect. Also note that microdata no longer exists, and is largely rolled into the current microformat specifications)[13] 
 
 WAI-Adapt's [purpose](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#description-1) values 'date-start', 'date-end', 'address-line-1' and so on are likewise intended to clarify the semantics of events.  
 
@@ -181,9 +181,10 @@ Should WAI-Adapt decide to accept one of the existing alternatives, and do not p
 
 [12] https://html.spec.whatwg.org/multipage/links.html#link-type-help
 
+[13] microdata was explicitly dropped by the W3C in 2013 (and therefore not part of W3C Microformats in HTML5 due to a lack of interest by anyone to edit the spec and keep it up to date. It was later briefly re-adopted by W3C in 2017, updated a few times as recently as 2018, and then re-abandoned again in less than a year. See https://microformats.org/wiki/microdata
+
 [15] With minor adjustments: 'service' and 'terms-of-service' are defined for rel.
 
 [A] [Sample implementations](http://matatk.agrip.org.uk/personalization-semantics-explorations/module1-2020-01.html) of [action](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#action-explanation), [destination](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#destination-explanation) and [purpose](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#purpose-explanation)
-
 
 
