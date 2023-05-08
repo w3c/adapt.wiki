@@ -2,12 +2,7 @@
 
 ## Introduction and Audience
 
-The [WAI-Adapt specifications](https://www.w3.org/WAI/adapt/) enable web authors to personalize how content is presented in order to meet their needs and preferences. A working draft of attributes proposed includes
-* [action](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#action-explanation)
-* [destination](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#destination-explanation)
-* [purpose](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#purpose-explanation)
-* [simplification](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#simplification-explanation)
-* [distraction](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#distraction-explanation)
+The [WAI-Adapt specifications](https://www.w3.org/WAI/adapt/) enable web authors to personalize how content is presented in order to meet their needs and preferences. A working draft of attributes proposed includes [action](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#action-explanation), [destination](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#destination-explanation), [purpose](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#purpose-explanation), [simplification](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#simplification-explanation) and [distraction](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#distraction-explanation).
 
 In our work at WAI-Adapt we often compare our proposals with existing specifications. Some of these were listed in this [wiki page](https://github.com/w3c/adapt/wiki/Related-vocabularies). Following the FPWD publication and socializing the proposal, new questions were raised regarding our justification for standardizing new attributes. Similar questions asked whether there already existed current or planned HTML attributes that meet the needs we have identified. Several attributes and standards were pointed to, that seemed similar to the new WAI-Adapt proposals. 
 
@@ -183,7 +178,6 @@ Should WAI-Adapt decide to accept one of the existing alternatives, and do not p
 [12] https://html.spec.whatwg.org/multipage/links.html#link-type-help
 
 [15] With minor adjustments: 'service' and 'terms-of-service' are defined for rel.
-
 
 [A] [Sample implementations](http://matatk.agrip.org.uk/personalization-semantics-explorations/module1-2020-01.html) of [action](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#action-explanation), [destination](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#destination-explanation) and [purpose](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#purpose-explanation)
 
