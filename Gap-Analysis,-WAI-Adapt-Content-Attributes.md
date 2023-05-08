@@ -94,12 +94,18 @@ OPEN QUESTIONS:
 
 HTML provides the semantic structure of web content, while CSS controls the presentation of that content. One powerful feature of CSS is media queries, which allow designers to modify the presentation of content based on specific conditions, such as screen size or device orientation. By using media queries, designers can create responsive web designs that adapt to different viewing contexts.
 
-WAI-Adapt's [simplification](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#description-2) attribute differentiates between critical features and less important features for user interface simplification. This facilitates simplified interfaces that emphasize critical features by offering fewer options. Adaptations can be based on personalization settings. 
 
 OVERLAP:
-The fact that simplification results in less information presented on screen has seemed, to some people, similar to the use of media-queries to present less information on smaller screens and more limited devices. 
+
+Media queries can be compared with these WAI-Adapt attributes:
+
+WAI-Adapt's [distraction](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#distraction-explanation) attribute could be used to pause distracting animations and/or videos. Media queries can perform the same function. 
+
+WAI-Adapt's [simplification](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#description-2) attribute differentiates between critical features and less important features for user interface simplification. This facilitates simplified interfaces that emphasize critical features by offering fewer options. Adaptations can be based on personalization settings.  The fact that simplification results in less information presented on screen has seemed, to some people, similar to the use of media-queries to present less information on smaller screens and more limited devices. 
 
 DELTA:
+Pause animation via media query operates on a per-page basis. WAI-Adapt's distraction attribute could be applied, by the author, on an element by element basis. 
+
 WAI-Adapt attributes are typically used to provide additional information for adaptive technology, while CSS media queries are used to adapt the visual presentation of the content based on the viewing context.
 
 ### DPUB
