@@ -12,7 +12,14 @@ In our work at WAI-Adapt we often compare our proposals with [related vocabulari
 
 Gap analysis is a method of inquiry useful for identifying the differences between two items. The technique involves comparing a current item ('this' item, from our proposed specification) with a reference item ('that' item, from another source) and spelling out both similarities and differences. The group can then review the gap analysis, the identified areas of overlap between 'this' and 'that', and take decisions regarding the adoption of the item under analysis.
 
-### Gap Analysis Table
+For each related vocabulary below, following some discussion we feature the following headings:
+[1] Relevant parts of the Adapt Spec to be compared 
+[2] Gap Analysis: Overlap and Delta
+[3] Impact assessment: Once the gap has been established, an impact assessment articulates the impact that the gap has on the user's experience. 
+[4] Decision: The WAI-Adapt TF then memorializes its decision regarding the items compared.
+
+
+### Sample Gap Analysis Table
 
 A sample gap analysis table:
 
@@ -22,11 +29,6 @@ A sample gap analysis table:
 | Process X | Process Y | Both involve customer interactions | Process X is manual, while Process Y is automated |
 | Attribute O | Attribute P | Both turn the element blue | P cannot turn a single letter blue; O enables more granular control |
 
-### Impact assessment and decision
-
-Impact assessment: Once the gap has been established, an impact assessment articulates the impact that the gap has on the user's experience. 
-
-Decision: The WAI-Adapt TF then memorializes its decision regarding the items compared.
 
 ## Gap Analyses 
 
