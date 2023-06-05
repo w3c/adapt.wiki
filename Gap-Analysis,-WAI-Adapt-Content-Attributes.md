@@ -34,7 +34,7 @@ A sample gap analysis table:
 
 ### Microformat
 
-Microformats are a set of defined HTML classes created to serve as consistent and descriptive metadata about an element, designating it as representing a certain type of data (such as contact information, geographic coordinates, events, blog posts, products, recipes, etc.).[3] They allow software to process the information reliably by marking up the HTML with set classes such as [h-event](http://microformats.org/wiki/microformats2#h-event) for event information. H-event, formerly known as h-calendar, is a good example of the mature and rich semantics that microformats can provide. MDN shows a sample event, before and after [h-calendar markup](https://moz.com/blog/markup-events-hcalendar-microformat) [11]. 
+Microformats are a set of conventional arrangements of HTML elements with specific CSS classes, created to serve as consistent and descriptive metadata about an element, designating it as representing a certain type of data (such as contact information, geographic coordinates, events, blog posts, products, recipes, etc.).[3] They allow software to process the information reliably by marking up the HTML with set classes such as [h-event](http://microformats.org/wiki/microformats2#h-event) for event information. H-event, formerly known as h-calendar, is a good example of the mature and rich semantics that microformats can provide. MDN shows a sample event, before and after [h-calendar markup](https://moz.com/blog/markup-events-hcalendar-microformat) [11]. 
 
 (Google on the other hand recommends [JSON-LD](https://developers.google.com/search/docs/appearance/structured-data/event) for the same effect. Also note that microdata no longer exists, and is largely rolled into the current microformat specifications)[13] 
 
@@ -53,6 +53,9 @@ DELTA:
 
 IMPACT ASSESSMENT:
 The lack of versioning, or a normative microformats specification, is a show-stopper for WAI-Adapt. W3C only publishes normative specifications.
+
+BACKGROUND INFORMATION:
+* [Microformats and Microformats2 usage; 2022 Web Almanac](https://almanac.httparchive.org/en/2022/structured-data#microformats-and-microformats2)
 
 ### @REL
 
