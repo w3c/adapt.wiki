@@ -113,6 +113,12 @@ Pause animation via media query operates on a per-page basis. WAI-Adapt's distra
 
 WAI-Adapt attributes are typically used to provide additional information for adaptive technology, while CSS media queries are used to adapt the visual presentation of the content based on the viewing context.
 
+### Well-Known URL 
+
+A well-known URI is a Uniform Resource Identifier for URL path prefixes that start with /.well-known/. They are implemented in web servers so that requests to the servers for well-known services or information are available at URLs consistent well-known locations across servers, as defined by the IETF in RFC 8615 [18].
+
+Accessibility advocates see the potential in well-known URIs making help, login, password recovery and similar common functions more easily accessible. This seems at first glance similar to the scope addressed by destination.
+
 ### DPUB
 
 Definition....
@@ -192,4 +198,4 @@ Should WAI-Adapt decide to accept one of the existing alternatives, and do not p
 
 [A] [Sample implementations](http://matatk.agrip.org.uk/personalization-semantics-explorations/module1-2020-01.html) of [action](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#action-explanation), [destination](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#destination-explanation) and [purpose](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#purpose-explanation)
 
-
+[18] https://datatracker.ietf.org/doc/html/rfc8615
