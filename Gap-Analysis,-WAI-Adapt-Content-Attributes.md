@@ -2,7 +2,7 @@
 
 ## Introduction and Audience
 
-The [WAI-Adapt specifications](https://www.w3.org/WAI/adapt/) enable web authors to personalize how content is presented in order to meet their needs and preferences. A working draft of attributes proposed includes [action](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#action-explanation), [destination](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#destination-explanation), [purpose](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#purpose-explanation), [simplification](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#simplification-explanation) and [distraction](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#distraction-explanation).
+The [WAI-Adapt specifications](https://www.w3.org/WAI/adapt/) enable web authors to personalize how content is presented in order to meet their needs and preferences. A working draft of attributes proposed includes [action](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#action-explanation), [destination](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#destination-explanation), [purpose](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#purpose-explanation), [simplification](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#simplification-explanation) and [distraction](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#distraction-explanation) [16].
 
 In our work at WAI-Adapt we often compare our proposals with [related vocabularies](https://github.com/w3c/adapt/wiki/Related-vocabularies). Publication of WAI-Adapt's First Public Working Draft resulted in greater exposure, with new questions raised regarding our justification for standardizing new attributes. Similar questions asked whether there already existed current or planned HTML attributes that meet the needs we have identified. Several attributes and standards were pointed to, that seemed similar to the new WAI-Adapt proposals. 
 
@@ -137,15 +137,15 @@ Should WAI-Adapt decide to accept one of the existing alternatives, and do not p
 
 [4] https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/rel
 
+[5] https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/autocomplete
+
+[6] Different browsers implement the autocomplete feature in slightly different ways resulting in variations in user experience, autofill suggestions, and settings management. (a) Google Chrome https://support.google.com/chrome/answer/142893 (b) Mozilla Firefox https://support.mozilla.org/en-US/kb/control-whether-firefox-automatically-fills-forms (c) Apple Safari https://support.apple.com/guide/safari/autofill-ibrwa005/mac (d) Microsoft Edge https://support.microsoft.com/en-us/help/4468242/microsoft-edge-browsing-data-and-privacy-microsoft-privacy. 
+
 [8] There are three normative sources. #1, [IANA](https://www.iana.org/assignments/link-relations/link-relations.xhtml) registry defined by [RFC 8288](https://www.rfc-editor.org/rfc/rfc8288.html) listing 121 values at the time of this writing; #2 the WHATWG HTML5 list of [link types](https://html.spec.whatwg.org/multipage/links.html#link-type-external) that lists 24; and #3 the Microformats Wiki list of [existing rel values](https://microformats.org/wiki/existing-rel-values) that lists 39. 33 of the values are listed on more than one of these sources. These 33 are  alternate, appendix, author, bookmark, canonical, chapter, contents, copyright, dns-prefetch, external, glossary, help, icon, license, manifest, modulepreload, next, nofollow, noopener, noreferrer, opener, pingback, preconnect, prefetch, preload, prev, previous, search, section, start, stylesheet, subsection, tag. 
 
 [9] [Web Almanac Survey 2022](https://almanac.httparchive.org/en/2022/markup#fig-15) reports 98% of pages have a rel attribute. The results show that 7.8 out of 7.9 million mobile pages (98%) contain the rel attribute. And of the 12.6 billion attributes seen in total, 0.2 billion (2%) are the rel attribute. 
 
 [10] A cursory examination of three [top websites](https://www.similarweb.com/top-websites/) shows the following rel tags in use: alternate, apple-touch-icon, canonical, dns-prefetch, noopener noreferrer, noopener, preload, publisher, search, shortcut icon, stylesheet. Note that neither "publisher" nor "shortcut icon" appear on any of the lists. 
-
-[5] https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/autocomplete
-
-[6] Different browsers implement the autocomplete feature in slightly different ways resulting in variations in user experience, autofill suggestions, and settings management. (a) Google Chrome https://support.google.com/chrome/answer/142893 (b) Mozilla Firefox https://support.mozilla.org/en-US/kb/control-whether-firefox-automatically-fills-forms (c) Apple Safari https://support.apple.com/guide/safari/autofill-ibrwa005/mac (d) Microsoft Edge https://support.microsoft.com/en-us/help/4468242/microsoft-edge-browsing-data-and-privacy-microsoft-privacy. 
 
 [11] h-calendar markup sample: Before, 
 `< font color="#ff0000">< div>
@@ -196,6 +196,6 @@ Should WAI-Adapt decide to accept one of the existing alternatives, and do not p
 
 [15] With minor adjustments: 'service' and 'terms-of-service' are defined for rel.
 
-[A] [Sample implementations](http://matatk.agrip.org.uk/personalization-semantics-explorations/module1-2020-01.html) of [action](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#action-explanation), [destination](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#destination-explanation) and [purpose](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#purpose-explanation)
+[16] [Sample implementations](http://matatk.agrip.org.uk/personalization-semantics-explorations/module1-2020-01.html) of [action](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#action-explanation), [destination](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#destination-explanation) and [purpose](https://raw.githack.com/w3c/adapt/CR-content-2022-07-26/content/index.html#purpose-explanation)
 
 [18] https://datatracker.ietf.org/doc/html/rfc8615
