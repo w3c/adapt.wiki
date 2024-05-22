@@ -9,17 +9,17 @@ Welcome to the personalization-semantics wiki! Feel free to see our [[Getting st
 
 **Drafts we are currently working on (editors drafts)**
 * [[Explainer-for-Personalization-Semantics]] - old verion at (https://www.w3.org/TR/personalization-semantics-1.0/)
-* Module 1 [Adaptable Content](https://w3c.github.io/personalization-semantics/content/index.html)
-* Module 2 [Adaptable Help and Support](https://w3c.github.io/personalization-semantics/help/index.html)
-* Module 3 [Adaptable Tools](https://w3c.github.io/personalization-semantics/tools/index.html)
+* Module 1 [Adaptable Content](https://w3c.github.io/adapt/content/index.html)
+* Module 2 [Adaptable Help and Support](https://w3c.github.io/adapt/help/index.html)
+* Module 3 [Adaptable Tools](https://w3c.github.io/adapt/tools/index.html)
 
 Latest branches and supporting versions of the same information
-* [Vocabulary values in sortable tables](https://raw.githack.com/w3c/personalization-semantics/rewrite-prototype/content/index.html#values)
-* [Requirements](https://w3c.github.io/personalization-semantics/requirements/)
+* [Vocabulary values in sortable tables](https://raw.githack.com/w3c/adapt/rewrite-prototype/content/index.html#values)
+* [Requirements](https://w3c.github.io/adapt/requirements/)
 
 GitHub Repository
 
-* [Main Github Repo](https://github.com/w3c/personalization-semantics)
+* [Main Github Repo](https://github.com/w3c/adapt)
 
 **Support**
 
@@ -40,7 +40,7 @@ We explore ideas in this wiki. Current pages are
 
 
 Older scratchpads pages are
-old [[explainer]] (https://w3c.github.io/personalization-semantics/)
+old [[explainer]] (https://w3c.github.io/adapt/)
 * [[Comparison of ways to use vocabulary in content]]
 
 
@@ -69,7 +69,7 @@ old [[explainer]] (https://w3c.github.io/personalization-semantics/)
 * priority   2   do we need to look at  architectures beyond what we have
 
 ## Timelines
-Please find timeline in [page of personalization timeline](https://github.com/w3c/personalization-semantics/wiki/Timeline), note we want to make a publication every three months if possible.
+Please find timeline in [page of personalization timeline](https://github.com/w3c/adapt/wiki/Timeline), note we want to make a publication every three months if possible.
 
 
 
@@ -84,9 +84,9 @@ See also [open actions](https://www.w3.org/WAI/APA/task-forces/personalization/t
 ## Some useful links 
 
 
-https://github.com/w3c/personalization-semantics
+https://github.com/w3c/adapt
 
-https://w3c.github.io/personalization-semantics/
+https://w3c.github.io/adapt/
 
 https://www.w3.org/WAI/ARIA/task-forces/personalization/
 
