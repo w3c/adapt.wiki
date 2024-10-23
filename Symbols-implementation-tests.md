@@ -20,10 +20,10 @@ This section will document examples of making the mapping between Unicode code p
 
 ...
 
-## In languages that already use ruby
+### In languages that already use ruby
 
 ...
 
-## Hiding ruby elements containing symbol content
+### Hiding ruby elements containing symbol content
 
 This is needed so that users who are not using symbols do not see such content.
