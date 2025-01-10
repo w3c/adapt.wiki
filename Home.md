@@ -1,4 +1,17 @@
 Welcome to the personalization-semantics wiki! Feel free to see our [[Getting started with personalization semantics]] page and [Personalization homepage in W3C](https://www.w3.org/WAI/APA/task-forces/personalization/).
+
+## Agenda of next meeting
+
+```
+agenda+ Introductions. Updates.
+agenda+ UK Face to Face meeting
+agenda+ Well Known Destinations
+agenda+ Symbols
+agenda+ Recruitment
+```
+
+
+
 ## Documents
 **Last published drafts**
 * [[Explainer-for-Personalization-Semantics]]
