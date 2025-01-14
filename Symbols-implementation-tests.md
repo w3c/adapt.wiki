@@ -28,7 +28,7 @@ An AAC symbol user who prefers ARASAAC symbols, for example, could have the same
 
 2) Less simple case: Annotating the word "tea".
 
-The Bliss-word "tea" is identified by the BCI-ID 17511. It is composed of two Bliss-characters, "drink" followed by "leaf". Using U+E451 as the code point for leaf, the Unicode representation of "tea" is a two character string of the code points U+E20E and U+E451. In HTML it can be represented as "&#xE20E;&#xE451;".
+The Bliss-word "tea" is identified by the BCI-ID 17511. It is composed of two Bliss-characters, "drink" followed by "leaf". Using U+E451 as the code point for leaf, the Unicode representation of "tea" is a two character string of the code points U+E20E and U+E451. In HTML it can be represented as "&amp;#xE20E;&amp;#xE451;".
 
 The ARASAAC symbol set ‍— in common with all AAC symbol sets other than Bliss ‍— has a single pictographic symbol for tea. As an aside, there are often multiple alternate symbols for the same concept in non-Bliss AAC symbol sets but a particular one would normally be selected for a particular user. So in an ARASAAC font, how do we map a single image to a sequence of two or more code points?
 
@@ -40,7 +40,7 @@ There are about 1,200 Bliss-characters and currently about 6,400 Blissymbols. So
 
 3) More troublesome case: Annotating the expression "chocolate drink".
 
-In Blissymbolics there is a Bliss-word for "chocolate drink" with BCI-ID 20772 that is made up of characters "drink" + "bean" + "up". Using HTML hexadecimal notation this would be written as "&#xE20E;&#x200D;&#xE44A;&#x200D;&#xE265;" where x200D is the hex value of the ZWJ non-spacing code point.
+In Blissymbolics there is a Bliss-word for "chocolate drink" with BCI-ID 20772 that is made up of characters "drink" + "bean" + "up". Using HTML hexadecimal notation this would be written as "&amp;#xE20E;&amp;#x200D;&amp;#xE44A;&amp;#x200D;&amp;#xE265;" where x200D is the hex value of the ZWJ non-spacing code point.
 
 So, other than having an extra character in the string, why is this a more troublesome case? The reason is not that it is more difficult to create a ligature with a single glyph to be displayed in place of the string of glyphs. The reason is to do with the nature of Bliss as a living language. The symbol for "chocolate drink" illustrates a relatively common occurrence with Bliss that will cause problems in the future. The problem is that Bliss spellings can change over time. In this case, "chocolate" was formerly spelled completely differently as "powder" + "brown". The language undergoes constant review and revision by users, teachers, and other participants in its development. For backward compatibility the previous spellings are retained and marked with _OLD to indicate that they are deprecated. However, the implications of this for non-Bliss symbol set developers is that whenever a Bliss spelling changes, they would have to modify their font to support the new spelling in addition to the deprecated one. Also, due to the nature of Bliss, there would be a cascading effect where every other symbol that includes "chocolate" such as "chocolate sauce", "chocolate spread", etc, would also have to be modified.
 
