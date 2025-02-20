@@ -56,7 +56,7 @@ Why is this a more troublesome case? The reason is not that it is more difficult
 
 However, the implications of this for non-Bliss symbol set developers is that whenever a Bliss spelling changes, they may have to modify their font to support the new spelling in addition to the deprecated one. Also, due to the nature of Bliss, there would be a cascading effect where every other symbol that includes "chocolate" such as "chocolate sauce", "chocolate spread", etc, would also have to be modified.
 
-However, if an alternate approach were used where the identifier for each concept is independent of a particular representation of that concept, then no symbol set will be dependent on ‍— or, in software design terminology "coupled to" ‍— any other symbol set. Coupling all other AAC symbol sets to Blissymbolics ‍— or any other AAC symbol set ‍— is not the ideal approach, in this writer's opinion.
+Having the identifier for each concept independent of a particular representation of that concept, so that no symbol set is dependent on ‍— or, in software design terminology "coupled to" ‍— any other symbol set would be preferrable. 
 
 #### 4) Most troublesome case: Annotating a word that does not exist in the BCI AV
 
@@ -72,9 +72,11 @@ A quick comparison of the set of proposed Unicode Bliss characters with Ogden's 
 
 #### Conclusion
 
-At face value it seems attractive to use the proposed Blissymbol Unicode encoding as a registry reference for AAC symbol annotation. 
+At face value it seems attractive to use the proposed Blissymbol Unicode encoding as a registry reference for AAC symbol annotation. There is a definite positive in that the registry would effectively be moved into Unicode and thus would not have to be maintained by W3C.
 
-The advantage of using the proposed Bliss Unicode encoding along with a Ruby-like mechanism and fonts for display is that most of the work is already done. SVG fonts with ligatures would have to be created but for the AAC annotation display mechanism that's about it.
+The other advantage of using the proposed Bliss Unicode encoding along with a Ruby-like mechanism and fonts for display is that most of the work is already done. SVG fonts with ligatures would have to be created by AAC symbol set vendors but for the browser AAC annotation display mechanism, very minimal work would be required.
+
+The main negative for this approach is the coupling of all other AAC symbol sets to Blissymbols. But with the goal being support of just a core vocabulary, this becomes less of a barrier.
 
 ## Rendering: use of ruby element
 
