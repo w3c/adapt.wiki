@@ -74,7 +74,7 @@ A quick comparison of the set of proposed Unicode Bliss characters with Ogden's 
 
 At face value it seems attractive to use the proposed Blissymbol Unicode encoding as a registry reference for AAC symbol annotation. There is a definite positive in that the registry would effectively be moved into Unicode and thus would not have to be maintained by W3C.
 
-The other advantage of using the proposed Bliss Unicode encoding along with a Ruby-like mechanism and fonts for display is that most of the work is already done. SVG fonts with ligatures would have to be created by AAC symbol set vendors but for the browser AAC annotation display mechanism, very minimal work would be required.
+The other advantage of using the proposed Bliss Unicode encoding along with a Ruby-like mechanism and fonts for display is that most of the work is already done. SVG fonts with ligatures would have to be created by AAC symbol set vendors but for the browser AAC annotation display mechanism, very minimal work by browser vendors would be required.
 
 The main negative for this approach is the coupling of all other AAC symbol sets to Blissymbols. But with the goal being support of just a core vocabulary, this becomes less of a barrier.
 
