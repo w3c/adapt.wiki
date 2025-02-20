@@ -22,13 +22,17 @@ The pros and cons of using (proposed) Blissymbol Unicode code points as the meth
 
 #### 1) Simplest case: Annotating the word "drink"
 
-The Bliss-word "drink" is identified by the BCI-ID 13881. For the Unicode identifier we use the PUA code point of U+E20E. A font containing glyphs for all Bliss-characters would correctly display the Blissymbol for drink. In this case, the Blissymbol for drink is both a Bliss-character and a Bliss-word. An analogy would be the letter "a" in English which is also a meaningful word on its own.
+The Bliss-word "drink" 
+![image](https://github.com/user-attachments/assets/78fb0628-8704-4818-a95f-79669b5683f8)
+ is identified by the BCI-ID 13881. For the Unicode identifier we use the PUA code point of U+E20E. A font containing glyphs for all Bliss-characters would correctly display the Blissymbol for drink. In this case, the Blissymbol for drink is both a Bliss-character and a Bliss-word. An analogy would be the letter "a" in English which is also a meaningful word on its own.
 
 An AAC symbol user who prefers ARASAAC symbols, for example, would have the same ruby annotation displayed as an ARASAAC symbol simply by using a font with the glyph for the Bliss character "drink" replaced by the ARASAAC symbol for "drink". So far, so good.
 
 #### 2) Less simple case: Annotating the word "tea"
 
-The Bliss-word "tea" is identified by the BCI-ID 17511. It is composed of two Bliss-characters, "drink" followed by "leaf". Using U+E451 as the code point for leaf, the Unicode representation of "tea" is a two character string of the code points U+E20E and U+E451. In HTML it can be represented as "&amp;#xE20E;&amp;#xE451;".
+The Bliss-word "tea" 
+![image](https://github.com/user-attachments/assets/886cf802-83f3-4358-95ae-fabb15a47411)
+ is identified by the BCI-ID 17511. It is composed of two Bliss-characters, "drink" followed by "leaf". Using U+E451 as the code point for leaf, the Unicode representation of "tea" is a two character string of the code points U+E20E and U+E451. In HTML it can be represented as "&amp;#xE20E;&amp;#xE451;".
 
 The ARASAAC symbol set ‍— in common with all AAC symbol sets other than Bliss ‍— has a single pictographic symbol for tea. As an aside, there are often multiple alternate symbols for the same concept in non-Bliss AAC symbol sets but a particular one would normally be selected for a particular user. So in an ARASAAC font, how do we map a single image to a sequence of two or more code points?
 
@@ -42,11 +46,17 @@ There are about 1,200 Bliss-characters and currently about 6,400 Blissymbols. Ap
 
 #### 3) More troublesome case: Annotating the expression "chocolate drink"
 
-In Blissymbolics there is a Bliss-word for "chocolate drink" with BCI-ID 20772 that is made up of characters "drink" + "bean" + "up". Using HTML hexadecimal notation this would be written as "&amp;#xE20E;&amp;#x200D;&amp;#xE44A;&amp;#x200D;&amp;#xE265;" where x200D is the hex value of the ZWJ non-spacing code point.
+In Blissymbolics there is a Bliss-word for "chocolate drink" 
+![image](https://github.com/user-attachments/assets/67ce3b01-ce7d-490b-80a1-3f8adb574165)
+ with BCI-ID 20772 that is made up of characters "drink" + "bean" + "up". Using HTML hexadecimal notation this would be written as "&amp;#xE20E;&amp;#x200D;&amp;#xE44A;&amp;#x200D;&amp;#xE265;" where x200D is the hex value of the ZWJ non-spacing code point.
 
-Why is this a more troublesome case? The reason is not that it is more difficult to create a ligature with a single glyph to be displayed in place of the string of glyphs. The reason is to do with the nature of Bliss as a living language. The symbol for "chocolate drink" illustrates a relatively common occurrence with Bliss that may cause problems in the future. The problem is that Bliss spellings can change over time. In this case, "chocolate" was formerly spelled completely differently as "powder" + "brown". The language undergoes constant review and revision by users, teachers, and other participants in its development. For backward compatibility the previous spellings are retained and marked with _OLD to indicate that they are deprecated. However, the implications of this for non-Bliss symbol set developers is that whenever a Bliss spelling changes, they would have to modify their font to support the new spelling in addition to the deprecated one. Also, due to the nature of Bliss, there would be a cascading effect where every other symbol that includes "chocolate" such as "chocolate sauce", "chocolate spread", etc, would also have to be modified.
+Why is this a more troublesome case? The reason is not that it is more difficult to create a ligature with a single glyph to be displayed in place of the string of glyphs. The reason is to do with the nature of Bliss as a living language. The symbol for "chocolate drink" illustrates a relatively common occurrence with Bliss that may cause problems in the future. The problem is that Bliss spellings can change over time. In this case, "chocolate" was formerly spelled completely differently as "powder" + "brown" which actually resolves to "powder" + "colour" + "ground" and thus "chocolate drink" was 
+![image](https://github.com/user-attachments/assets/b7636275-d969-4fc8-965b-5f747a261621)
+ with hex string "&amp;#xE20E;&amp;#x200D;&amp;#E3D7;&amp;#x200D;&amp;#E29F;&amp;#E4A4;". The language undergoes constant review and revision by users, teachers, and other participants in its development. For backward compatibility the previous spellings are retained and marked with _OLD to indicate that they are deprecated. 
 
-If an alternate approach were used where the identifier for each concept is independent of a particular representation of that concept, then no symbol set will be dependent on ‍— or, in software design terminology "coupled to" ‍— any other symbol set. Coupling all other AAC symbol sets to Blissymbolics ‍— or any other AAC symbol set ‍— would be a design mistake, in this writer's opinion.
+However, the implications of this for non-Bliss symbol set developers is that whenever a Bliss spelling changes, they may have to modify their font to support the new spelling in addition to the deprecated one. Also, due to the nature of Bliss, there would be a cascading effect where every other symbol that includes "chocolate" such as "chocolate sauce", "chocolate spread", etc, would also have to be modified.
+
+However, if an alternate approach were used where the identifier for each concept is independent of a particular representation of that concept, then no symbol set will be dependent on ‍— or, in software design terminology "coupled to" ‍— any other symbol set. Coupling all other AAC symbol sets to Blissymbolics ‍— or any other AAC symbol set ‍— is not the ideal approach, in this writer's opinion.
 
 #### 4) Most troublesome case: Annotating a word that does not exist in the BCI AV
 
