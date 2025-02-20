@@ -68,7 +68,7 @@ So...what happens when an ARASAAC symbol is required for a user and a correspond
 
 The preceding discussion has progressed from the simplest cases to more difficult ones. However, it may be that the vocabulary required for a WAI Adapt Symbols implementation is restricted to the simplest cases and thus the issues raised above are for the most part not going to come into play. At the very least, it is safe to say that a very useful core vocabulary could be defined and implemented using the Bliss Unicode encoding, WOFF/WOFF2 fonts, and <ruby>. 
 
-A quick comparison of the set of proposed Unicode Bliss characters with Ogden's Basic English shows an exact match of 372 Bliss characters ‍— not a bad start although many ligature glyphs, i.e. multi-character strings will still be required for many symbols.
+A quick comparison of the set of proposed Unicode Bliss characters with Ogden's Basic English shows an exact match of 372 Bliss characters ‍— not a bad start although many ligature glyphs, i.e. multi-character strings, will still be required for many symbols.
 
 #### Conclusion
 
