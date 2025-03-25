@@ -41,6 +41,6 @@ Dinner: TBD
 
 Dinner: TBD
 
-### Day 3 - 2025-05-05 (Wednesday)
+### Day 3 - 2025-05-07 (Wednesday)
 
 TBD if we are going to use this day (morning at least) for group work, or whether we will use this for local networking.
