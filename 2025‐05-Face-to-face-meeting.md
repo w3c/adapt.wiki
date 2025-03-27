@@ -1,7 +1,4 @@
-We will hold a face to face meeting in May 2025. This page will be updated as the logistics are settled.
-
-* Dates: 2025-05-05 to 2025-05-07
-* Location: Staines-upon-Thames, UK
+We will hold a face to face meeting on the 5th and 6th of May 2025. This page will be updated as the logistics are settled.
 
 ## Homework
 
@@ -9,6 +6,20 @@ We will hold a face to face meeting in May 2025. This page will be updated as th
 * Everyone to read the Explainer.
 * Everyone to read [the test scenarios wiki page](https://github.com/w3c/adapt/wiki/Symbols-implementation-tests).
 * Everyone to try the demo browser extension.
+
+## Venue
+
+Samsung R&D Institute UK, [Communications House, Staines-upon-Thames, UK](https://maps.app.goo.gl/XY4qzdVceypySWeYA)
+
+Dates: Monday 5th and Tuesday 6th of May, 2025.
+
+Note that Monday is a bank holiday, so we expect any external guests to attend on the Tuesday only.
+
+## Hotels
+
+* [Premier Inn, Staines-upon-Thames](https://www.premierinn.com/gb/en/hotels/england/surrey/staines/staines-upon-thames.html)
+* [Travelodge, Staines-upon-Thames](https://www.travelodge.co.uk/hotels/246/Staines-hotel)
+* [The Swan Hotel (and pub), Staines-upon-Thames](https://www.swanstaines.co.uk/)
 
 ## Agenda
 
