@@ -23,7 +23,7 @@ Note that Monday is a bank holiday, so we expect any external guests to attend o
 
 ## Agenda
 
-**Note: This is under development and will be updated with specific topics from the [Symbols Implementation Tests](https://github.com/w3c/adapt/wiki/Symbols-implementation-tests) page soon.
+**Note: This is under development and will be updated with specific topics from the [Symbols Implementation Tests](https://github.com/w3c/adapt/wiki/Symbols-implementation-tests) page soon.**
 
 ### Day 0 - 2025-05-04 (Sunday)
 
