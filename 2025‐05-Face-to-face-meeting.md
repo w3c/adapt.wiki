@@ -25,6 +25,13 @@ Note that Monday is a bank holiday, so we expect any external guests to attend o
 
 **Note: This is under development and will be updated with specific topics from the [Symbols Implementation Tests](https://github.com/w3c/adapt/wiki/Symbols-implementation-tests) page soon.**
 
+For each of those topics, we will discuss:
+
+* Spec work needed to support that use case
+* What symbol providers need to do
+* What content authors need to do
+* What the user needs to do
+
 ### Day 0 - 2025-05-04 (Sunday)
 
 For those arriving on the Sunday, we will meet in the evening for a meal. Details TBD.
