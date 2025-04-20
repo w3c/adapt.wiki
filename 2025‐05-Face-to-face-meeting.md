@@ -32,6 +32,8 @@ For each of those topics, we will discuss:
 * What content authors need to do
 * What the user needs to do
 
+The output of the workshop will be to fill in those things for each use case.
+
 ### Day 0 - 2025-05-04 (Sunday)
 
 For those arriving on the Sunday, we will meet in the evening for a meal. Details TBD.
