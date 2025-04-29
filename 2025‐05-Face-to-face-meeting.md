@@ -52,14 +52,14 @@ Dinner: TBD
 ### Day 2 - 2025-05-06 (Tuesday)
 
 * 09:00 to 10:30 - Planning individual Note doc updates; starting individual work
-* 11:00 to 12:00 - Individual work time; can split if need be.
-   - Note doc
-   - Continuing work on slide deck
-* 13:00 to 15:00 - Individual work time; can split if need be.
+* 11:00 to 12:00 - Remote meeting with symbol experts
+* 13:00 to 15:00 - Individual work time; can split if need be
    - Note doc
    - Changes to extension as a result of Note changes
    - Continuing work on slide deck
-* 15:30 to 17:00 - Recap of work done; next steps.
+* 15:30 to 16:00 - TBD
+* 16:00 to 17:00 - Remote meeting with colleagues representing other W3C groups and WHATWG
+* 17:00 to 17:30 - Recap of work done; next steps
 
 Dinner: TBD
 
