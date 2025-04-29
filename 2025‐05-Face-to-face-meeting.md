@@ -30,6 +30,7 @@ For each of those topics, we will discuss:
 * Spec work needed to support that use case
 * What symbol providers need to do
 * What content authors need to do
+* What the user agent / assistive technology need to do
 * What the user needs to do
 
 The output of the workshop will be to fill in those things for each use case.
