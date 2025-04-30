@@ -1,15 +1,13 @@
-We will hold a face to face meeting on the 5th and 6th of May 2025. This page will be updated as the logistics are settled.
-
 ## Homework
 
-* Matthew to finish the Explainer draft (transition away from TR doc).
-* Everyone to read the Explainer.
 * Everyone to read [the test scenarios wiki page](https://github.com/w3c/adapt/wiki/Symbols-implementation-tests).
-* Everyone to try the demo browser extension.
+* Everyone to try the [demo authoring tool](https://matatk.agrip.org.uk/adaptable-content-authoring-tool/editor/).
 
 ## Venue
 
 Samsung R&D Institute UK, [Communications House, Staines-upon-Thames, UK](https://maps.app.goo.gl/XY4qzdVceypySWeYA)
+
+[BBC Weather info and forecast for Staines-upon-Thames](https://www.bbc.co.uk/weather/2637126)
 
 Dates: Monday 5th and Tuesday 6th of May, 2025.
 
