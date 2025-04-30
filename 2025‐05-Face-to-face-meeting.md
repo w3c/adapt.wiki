@@ -3,7 +3,7 @@
 * Everyone to read [the test scenarios wiki page](https://github.com/w3c/adapt/wiki/Symbols-implementation-tests).
 * Everyone to try the [demo authoring tool](https://matatk.agrip.org.uk/adaptable-content-authoring-tool/editor/).
 
-## Venue
+## Workshop venue
 
 Samsung R&D Institute UK, [Communications House, Staines-upon-Thames, UK](https://maps.app.goo.gl/XY4qzdVceypySWeYA)
 
@@ -35,7 +35,9 @@ The output of the workshop will be to fill in those things for each use case.
 
 ### Day 0 - 2025-05-04 (Sunday)
 
-For those arriving on the Sunday, we will meet in the evening for a meal. Details TBD.
+We have a dining table booking at [The Swan Hotel (and pub), Staines-upon-Thames](https://www.swanstaines.co.uk/) ([The Swan's menu (use the "Sunday" tab)](https://www.swanstaines.co.uk/food/menus); [The Swan on Google Maps](https://maps.app.goo.gl/YTBqmZsqs8JyYUtM9)) for 1830 to 2030. They do traditional Sunday roast dinners.
+
+Please note: this dinner is not sponsored.
 
 ### Day 1 - 2025-05-05 (Monday)
 
@@ -46,7 +48,7 @@ For those arriving on the Sunday, we will meet in the evening for a meal. Detail
    - Starting work on a slide deck in W3C format
 * 15:30 to 17:00 - Registry spec: reviewing updates; group sign-off
 
-Dinner: TBD
+Dinner, sponsored by Samsung: 1830 at [Nostrano Lounge](https://thelounges.co.uk/nostrano/) ([Nostrano Lounge menu](https://thelounges.co.uk/nostrano/#menu); [Nostrano Lounge on Google Maps](https://maps.app.goo.gl/YvDuToMANMLCm8MJ7))
 
 ### Day 2 - 2025-05-06 (Tuesday)
 
@@ -60,8 +62,4 @@ Dinner: TBD
 * 16:00 to 17:00 - Remote meeting with colleagues representing other W3C groups and WHATWG
 * 17:00 to 17:30 - Recap of work done; next steps
 
-Dinner: TBD
-
-### Day 3 - 2025-05-07 (Wednesday)
-
-TBD if we are going to use this day (morning at least) for group work, or whether we will use this for local networking.
+Dinner, sponsored by Samsung: 1830 at [Sushi Nara](https://sushinara.co/#/home?branch=Staines) ([Sushi Nara menu (takeaway - but representative of sit-in menu)](https://showmethemenu.net/restaurant/10/takeaway); [Sushi Nara on Google Maps](https://maps.app.goo.gl/pJrB581KF88ftMsY8))
