@@ -3,7 +3,7 @@
 * Read the [Symbols Explainer](https://github.com/w3c/adapt/blob/main/explainers/symbols.md)
 * Read the [test scenarios wiki page](https://github.com/w3c/adapt/wiki/Symbols-implementation-tests).
 * Try the [demo authoring tool](https://matatk.agrip.org.uk/adaptable-content-authoring-tool/editor/).
-* Check out the [draft matrix](https://docs.google.com/spreadsheets/d/1vxD630Y94QPFMaP1s-oW8PK3Q3P2cXqVLk9aaoB2OQE/edit?usp=sharing)
+* Check out the [draft matrix](https://docs.google.com/spreadsheets/d/e/2PACX-1vRnVrtVoSVPcY6pMQkj0nsWz16wxzgt_ayy3ZKDRi0dCZKZ8bX0BNb7qwVop06XLKqoJckLOWPl4T_c/pubhtml?gid=1902662397&single=true) (note: for some reason, sharing via link is not working currently)
 
 ## Workshop venue
 
