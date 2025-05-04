@@ -42,26 +42,26 @@ Please note: this dinner is not sponsored.
 ### Day 1 - 2025-05-05 (Monday)
 
 * 08:30 to 09:00 - Set-up (no tea/coffee/biscuits at this point - they will come later)
-* 09:00 to 10:30 - Agenda review; planning needed work on documents (Note; Registry)
+* 09:00 to 10:30 - Welcome (10min); agenda review (15min); recap project and workshop goals (15min); work on [Symbols Explainer](https://github.com/w3c/adapt/blob/main/explainers/symbols.md) (50min)
 * 10:30 to 11:00 - Tea/Coffee break (delivered from outside - will take orders on Sunday)
-* 11:00 to 12:00 - Registry spec: planning needed updates
+* 11:00 to 12:00 - Explainer wrap-up (10min); Registry (20min); Matrix category review (30min)
 * 12:00 to 13:00 - Lunch break (delivered from outside - will take orders on Sunday)
-* 13:00 to 15:00 - Individual working time; can split into two groups if needed:
+* 13:00 to 15:00 - Matrix work time
 * 15:00 to 15:30 - Tea/Coffee break (delivered from outside - will take orders on Sunday)
-* 15:30 to 17:30 - Registry spec: reviewing updates; group sign-off
+* 15:30 to 17:30 - Matrix work time (60min); Reviewing questions for experts (30min); Reviewing implementation barriers (30min)
 
 Dinner, sponsored by Samsung: 1830 at [Nostrano Lounge](https://thelounges.co.uk/nostrano/) ([Nostrano Lounge menu](https://thelounges.co.uk/nostrano/#menu); [Nostrano Lounge on Google Maps](https://maps.app.goo.gl/YvDuToMANMLCm8MJ7))
 
 ### Day 2 - 2025-05-06 (Tuesday)
 
 * 08:30 to 09:00 - Set-up (without biscuits)
-* 09:00 to 10:30 - Planning individual Note doc updates; starting individual work
+* 09:00 to 10:30 - Recap of document status (20min); Matrix review (20min); Planning communications (20min)
 * 10:30 to 11:00 - Tea/Coffee break (already ordered)
 * 11:00 to 12:00 - Remote meeting with symbol experts
 * 12:00 to 13:00 - Lunch break (already ordered)
-* 13:00 to 15:00 - Individual work time; can split if need be
+* 13:00 to 15:00 - Further matrix work time
 * 15:00 to 15:30 - Tea/Coffee break (already ordered)
-* 15:30 to 16:00 - TBD
+* 15:30 to 16:00 - Reviewing key matrix barriers and proposed solutions
 * 16:00 to 17:00 - Remote meeting with colleagues representing other W3C groups and WHATWG
 * 17:00 to 17:30 - Recap of work done; next steps
 
