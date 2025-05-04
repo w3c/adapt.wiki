@@ -1,7 +1,9 @@
 ## Homework
 
-* Everyone to read [the test scenarios wiki page](https://github.com/w3c/adapt/wiki/Symbols-implementation-tests).
-* Everyone to try the [demo authoring tool](https://matatk.agrip.org.uk/adaptable-content-authoring-tool/editor/).
+* Read the [Symbols Explainer](https://github.com/w3c/adapt/blob/main/explainers/symbols.md)
+* Read the [test scenarios wiki page](https://github.com/w3c/adapt/wiki/Symbols-implementation-tests).
+* Try the [demo authoring tool](https://matatk.agrip.org.uk/adaptable-content-authoring-tool/editor/).
+* Check out the [draft matrix](https://docs.google.com/spreadsheets/d/1vxD630Y94QPFMaP1s-oW8PK3Q3P2cXqVLk9aaoB2OQE/edit?usp=sharing)
 
 ## Workshop venue
 
@@ -21,17 +23,9 @@ Note that Monday is a bank holiday, so we expect any external guests to attend o
 
 ## Agenda
 
-**Note: This is under development and will be updated with specific topics from the [Symbols Implementation Tests](https://github.com/w3c/adapt/wiki/Symbols-implementation-tests) page soon.**
+The main output of the workshop will be to fill in the matrix of use cases/requirements, so we can spot where barriers may lie (e.g. in authoring, AAC symbol set production, rendering, or other areas).
 
-For each of those topics, we will discuss:
-
-* Spec work needed to support that use case
-* What symbol providers need to do
-* What content authors need to do
-* What the user agent / assistive technology need to do
-* What the user needs to do
-
-The output of the workshop will be to fill in those things for each use case.
+We will also be updating some key documents, and planning which documents will be needed next.
 
 ### Day 0 - 2025-05-04 (Sunday)
 
@@ -55,7 +49,7 @@ Dinner, sponsored by Samsung: 1830 at [Nostrano Lounge](https://thelounges.co.uk
 ### Day 2 - 2025-05-06 (Tuesday)
 
 * 08:30 to 09:00 - Set-up (without biscuits)
-* 09:00 to 10:30 - Recap of document status (20min); Matrix review (20min); Planning communications (20min)
+* 09:00 to 10:30 - Recap of document status and needs (30min); Planning further communications (20min); Matrix review (10min)
 * 10:30 to 11:00 - Tea/Coffee break (already ordered)
 * 11:00 to 12:00 - Remote meeting with symbol experts
 * 12:00 to 13:00 - Lunch break (already ordered)
