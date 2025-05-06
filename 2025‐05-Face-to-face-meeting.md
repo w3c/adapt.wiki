@@ -40,9 +40,7 @@ Please note: this dinner is not sponsored.
 * 10:30 to 11:00 - Tea/Coffee break (delivered from outside - will take orders on Sunday)
 * 11:00 to 12:00 - Explainer wrap-up (10min); Registry (20min); Matrix category review (30min)
 * 12:00 to 13:00 - Lunch break (delivered from outside - will take orders on Sunday)
-* 13:00 to 14:00 - Reflecting on what was learnt; Clarifying priorities; Reviewing latest ideas
-* 14:00 to 14:30 - Practice run of implementation meeting
-* 14:30 to 15:00 - Enumerating terms to include in glossary
+* 13:00 to 15:00 - Matrix work time
 * 15:00 to 15:30 - Tea/Coffee break (delivered from outside - will take orders on Sunday)
 * 15:30 to 17:30 - Matrix work time (60min); Reviewing questions for experts (30min); Reviewing implementation barriers (30min)
 
@@ -55,7 +53,9 @@ Dinner, sponsored by Samsung: 1830 at [Nostrano Lounge](https://thelounges.co.uk
 * 10:30 to 11:00 - Tea/Coffee break (already ordered)
 * 11:00 to 12:00 - Remote meeting with symbol experts
 * 12:00 to 13:00 - Lunch break (already ordered)
-* 13:00 to 15:00 - Further matrix work time
+* 13:00 to 14:00 - Reflecting on what was learnt; Clarifying priorities; Reviewing latest ideas
+* 14:00 to 14:30 - Practice run of implementation meeting
+* 14:30 to 15:00 - Enumerating terms to include in glossary
 * 15:00 to 15:30 - Tea/Coffee break (already ordered)
 * 15:30 to 16:00 - Reviewing key matrix barriers and proposed solutions
 * 16:00 to 17:00 - Remote meeting with colleagues representing other W3C groups and WHATWG
