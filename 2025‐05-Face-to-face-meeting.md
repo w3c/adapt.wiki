@@ -59,4 +59,4 @@ Dinner, sponsored by Samsung: 1830 at [Nostrano Lounge](https://thelounges.co.uk
 * 16:00 to 17:00 - Remote meeting with colleagues representing other W3C groups and WHATWG
 * 17:00 to 17:30 - Recap of work done; next steps
 
-Dinner, sponsored by Samsung: 1830 at [Sushi Nara](https://sushinara.co/#/home?branch=Staines) ([Sushi Nara menu (takeaway - but representative of sit-in menu)](https://showmethemenu.net/restaurant/10/takeaway); [Sushi Nara on Google Maps](https://maps.app.goo.gl/xkV8qBw3qtQGtBqb9))
+Dinner, sponsored by Samsung: 1800 at [Sushi Nara](https://sushinara.co/#/home?branch=Staines) ([Sushi Nara menu (takeaway - but representative of sit-in menu)](https://showmethemenu.net/restaurant/10/takeaway); [Sushi Nara on Google Maps](https://maps.app.goo.gl/xkV8qBw3qtQGtBqb9))
